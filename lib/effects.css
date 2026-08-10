@@ -1,0 +1,141 @@
+/* AliveDocs AI — shared animation effects.
+   Apply a class to any wrapper around an asset (a <g> in inline SVG, or a
+   <div>/<img> in HTML) to animate it. All effects are self-contained,
+   GPU-friendly (transform/opacity), and safe to combine on different
+   elements in the same scene.
+
+   Usage (inline SVG):
+     <g class="fx-fade-in fx-delay-2">
+       <use href="#router"/>
+     </g>
+
+   Usage (HTML):
+     <img src="assets/networking/router.svg" class="fx-pulse">
+
+   Timing helpers: fx-delay-1..fx-delay-6 (150ms steps), fx-fast / fx-slow
+   to scale duration, and fx-loop to repeat infinitely instead of once. */
+
+:root{
+  --fx-duration: .6s;
+  --fx-ease: cubic-bezier(.4,.0,.2,1);
+}
+
+.fx-fast{ --fx-duration: .3s; }
+.fx-slow{ --fx-duration: 1.2s; }
+.fx-loop{ animation-iteration-count: infinite !important; }
+.fx-delay-1{ animation-delay: .15s; }
+.fx-delay-2{ animation-delay: .3s; }
+.fx-delay-3{ animation-delay: .45s; }
+.fx-delay-4{ animation-delay: .6s; }
+.fx-delay-5{ animation-delay: .75s; }
+.fx-delay-6{ animation-delay: .9s; }
+
+/* ---------------------------------------------------------------- fade -- */
+@keyframes fxFadeIn{ from{ opacity:0; } to{ opacity:1; } }
+@keyframes fxFadeOut{ from{ opacity:1; } to{ opacity:0; } }
+.fx-fade-in{ animation: fxFadeIn var(--fx-duration) var(--fx-ease) both; }
+.fx-fade-out{ animation: fxFadeOut var(--fx-duration) var(--fx-ease) both; }
+
+/* --------------------------------------------------------------- slide -- */
+@keyframes fxSlideLeft{ from{ opacity:0; transform: translateX(40px); } to{ opacity:1; transform: translateX(0); } }
+@keyframes fxSlideRight{ from{ opacity:0; transform: translateX(-40px); } to{ opacity:1; transform: translateX(0); } }
+@keyframes fxSlideUp{ from{ opacity:0; transform: translateY(30px); } to{ opacity:1; transform: translateY(0); } }
+@keyframes fxSlideDown{ from{ opacity:0; transform: translateY(-30px); } to{ opacity:1; transform: translateY(0); } }
+.fx-slide-left{ animation: fxSlideLeft var(--fx-duration) var(--fx-ease) both; }
+.fx-slide-right{ animation: fxSlideRight var(--fx-duration) var(--fx-ease) both; }
+.fx-slide-up{ animation: fxSlideUp var(--fx-duration) var(--fx-ease) both; }
+.fx-slide-down{ animation: fxSlideDown var(--fx-duration) var(--fx-ease) both; }
+
+/* ---------------------------------------------------------------- zoom -- */
+@keyframes fxZoomIn{ from{ opacity:0; transform: scale(.6); } to{ opacity:1; transform: scale(1); } }
+@keyframes fxZoomOut{ from{ opacity:1; transform: scale(1); } to{ opacity:0; transform: scale(.6); } }
+.fx-zoom-in{ animation: fxZoomIn var(--fx-duration) var(--fx-ease) both; transform-origin: center; }
+.fx-zoom-out{ animation: fxZoomOut var(--fx-duration) var(--fx-ease) both; transform-origin: center; }
+
+/* ------------------------------------------------------- pulse / bounce -- */
+@keyframes fxPulse{ 0%,100%{ transform: scale(1); } 50%{ transform: scale(1.08); } }
+@keyframes fxBounce{ 0%,100%{ transform: translateY(0); } 30%{ transform: translateY(-14px); } 55%{ transform: translateY(0); } 70%{ transform: translateY(-6px); } 85%{ transform: translateY(0); } }
+.fx-pulse{ animation: fxPulse 1.1s var(--fx-ease) infinite; transform-origin: center; }
+.fx-bounce{ animation: fxBounce 1s var(--fx-ease) 1; transform-origin: bottom center; }
+
+/* --------------------------------------------------------------- rotate -- */
+@keyframes fxRotate{ from{ transform: rotate(0deg); } to{ transform: rotate(360deg); } }
+.fx-rotate{ animation: fxRotate 2.4s linear infinite; transform-origin: center; }
+
+/* ------------------------------------------------------- glow / highlight-- */
+@keyframes fxGlow{ 0%,100%{ filter: drop-shadow(0 0 2px currentColor) drop-shadow(0 0 0 currentColor); } 50%{ filter: drop-shadow(0 0 6px currentColor) drop-shadow(0 0 16px currentColor); } }
+@keyframes fxHighlight{ 0%{ background-color: transparent; } 30%{ background-color: rgba(224,85,159,.35); } 100%{ background-color: rgba(224,85,159,.12); } }
+.fx-glow{ animation: fxGlow 1.6s ease-in-out infinite; }
+.fx-highlight{ animation: fxHighlight 1s var(--fx-ease) both; border-radius: 6px; }
+
+/* ------------------------------------------------- active / dim (focus) -- */
+/* Used by renderer.js to make the "currently relevant" object pop and
+   everything else recede, per the "highlight active / dim inactive" rule. */
+.adr-active{ opacity: 1; filter: saturate(1) drop-shadow(0 0 8px rgba(255,255,255,.08)); transition: opacity .5s var(--fx-ease), filter .5s var(--fx-ease); }
+.adr-dim{ opacity: .35; filter: saturate(.5) blur(.2px); transition: opacity .5s var(--fx-ease), filter .5s var(--fx-ease); }
+
+/* ------------------------------------------------------------- floating -- */
+/* Gentle idle bob so a scene never looks totally frozen. Applied to the
+   inner fx group, not the position group, so it never fights a move(). */
+@keyframes fxFloat{ 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-4px); } }
+.fx-float{ animation: fxFloat 3.2s ease-in-out infinite; }
+
+/* ----------------------------------------------------------------- shake -- */
+@keyframes fxShake{ 0%,100%{ transform: translateX(0); } 20%{ transform: translateX(-6px); } 40%{ transform: translateX(6px); } 60%{ transform: translateX(-4px); } 80%{ transform: translateX(4px); } }
+.fx-shake{ animation: fxShake .5s ease-in-out 1; }
+
+/* ---------------------------------------------------------------- ripple -- */
+@keyframes fxRipple{ 0%{ transform: scale(.4); opacity:.6; } 100%{ transform: scale(2.2); opacity:0; } }
+.fx-ripple{ animation: fxRipple 1.1s var(--fx-ease) infinite; transform-origin: center; }
+
+/* ------------------------------------------------------------- draw-line -- */
+/* Apply directly to an SVG <path>/<line>. Set --len to the element's total
+   length (path.getTotalLength() in JS, or just an intentionally large
+   number like 1000 — dasharray longer than the path has no visible effect
+   on the starting state, only on how much of the timeline is "empty"). */
+.fx-draw-line{
+  stroke-dasharray: var(--len, 1000);
+  stroke-dashoffset: var(--len, 1000);
+  animation: fxDrawLine var(--fx-duration, 1.2s) linear forwards;
+}
+@keyframes fxDrawLine{ to{ stroke-dashoffset: 0; } }
+
+/* -------------------------------------------------------------- typing -- */
+/* Apply to a text container with a fixed number of characters (--chars). */
+@keyframes fxTyping{ from{ width:0; } to{ width: 100%; } }
+@keyframes fxCaret{ 50%{ border-color: transparent; } }
+.fx-typing{
+  display:inline-block; overflow:hidden; white-space:nowrap;
+  border-right: 2px solid currentColor;
+  animation: fxTyping calc(var(--chars, 20) * 0.06s) steps(var(--chars, 20)) forwards,
+             fxCaret .8s step-end infinite;
+}
+
+/* --------------------------------------------------- flow-along-path ---- */
+/* Modern-browser CSS motion path. `--path` should be a `path("M ...")`
+   string matching the guide path's `d`. Falls back to no motion in browsers
+   without offset-path support — the element just stays put. */
+.fx-flow-along-path{
+  offset-path: var(--path, none);
+  animation: fxFlow var(--fx-duration, 2s) linear infinite;
+}
+@keyframes fxFlow{ from{ offset-distance: 0%; } to{ offset-distance: 100%; } }
+
+/* -------------------------------------------------- flowing connectors -- */
+/* Applied by renderer.js to a dashed connector once its draw-in animation
+   finishes, so the line looks like it's actively carrying signal/data
+   ("marching ants") instead of sitting static once drawn. */
+@keyframes fxFlowDash{ to{ stroke-dashoffset: -22; } }
+.adr-connector-flow{ animation: fxFlowDash 1s linear infinite; }
+
+/* ---------------------------------------------------------------- morph -- */
+/* CSS cannot reliably interpolate SVG path `d` across browsers — use SMIL
+   or a JS animation library for morph. Example SMIL pattern:
+
+   <path d="M10 50 ...">
+     <animate attributeName="d"
+       values="M10 50 ...; M10 50 ...other-shape...; M10 50 ..."
+       dur="1.4s" repeatCount="1" fill="freeze"/>
+   </path>
+
+   See assets/effects/README.md for a runnable example. */

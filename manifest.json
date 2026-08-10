@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "DiagramAI — Explain Any Diagram",
+  "version": "2.0.0",
+  "description": "A friendly on-page AI study buddy avatar that explains, animates, and quizzes you on any diagram, chart, or figure — no sidebar needed.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "DiagramAI — show/hide study buddy",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "downloads"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["avatar.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "options_page": "options.html",
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/effects.css", "avatar.css", "assets/avatar.png", "assets/mascot/waiting.png", "assets/mascot/thinking.png", "assets/mascot/happy.png", "assets/mascot/listening.png", "assets/mascot/sad.png", "assets/mascot/error.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

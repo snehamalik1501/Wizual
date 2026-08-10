@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>DiagramAI Settings</title>
+<style>
+  :root {
+    --ink: #ffffff; --ink-2: #faf5fd; --ink-3: #f4e7f8;
+    --hairline: rgba(157,96,189,0.22); --paper: #4a3459; --muted: #9b87ac;
+    --amber: #e0559f; --amber-dim: rgba(224,85,159,0.13);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: linear-gradient(160deg, #fdf6ff, #fbeef6); color: var(--paper);
+    font-family: -apple-system, "Segoe UI", Inter, sans-serif;
+    padding: 32px; max-width: 520px;
+  }
+  h1 { font-size: 18px; display:flex; align-items:center; gap:8px; }
+  h1 .mark { color: var(--amber); }
+  p.lead { color: var(--muted); font-size: 13px; line-height: 1.6; }
+  label { display:block; font-size: 11.5px; letter-spacing:0.06em; text-transform:uppercase; color: var(--muted); margin: 18px 0 6px; font-family: ui-monospace, monospace; }
+  input, select {
+    width: 100%; background: var(--ink-3); border: 1px solid var(--hairline); color: var(--paper);
+    border-radius: 8px; padding: 10px 12px; font-size: 13.5px;
+  }
+  input:focus, select:focus { outline: none; border-color: var(--amber); }
+  .row { display:flex; gap:10px; align-items:center; margin-top: 22px; }
+  button {
+    background: var(--amber); color:#ffffff; border:none; border-radius:999px;
+    padding: 10px 20px; font-weight:600; font-size:13px; cursor:pointer;
+  }
+  button.ghost { background: transparent; color: var(--paper); border: 1px solid var(--hairline); }
+  #status { font-size: 12.5px; color: var(--amber); min-height: 18px; }
+  a { color: var(--amber); }
+  .hint { font-size: 11.5px; color: var(--muted); margin-top: 6px; }
+  hr { border: none; border-top: 1px solid var(--hairline); margin: 28px 0; }
+</style>
+</head>
+<body>
+  <h1><span class="mark">◆</span> DiagramAI Settings</h1>
+  <p class="lead">DiagramAI shows a small avatar in the corner of every page. Click it to explain, animate, or ask questions about any diagram — it calls Google's Gemini API directly using your own key, stored only in this browser's local extension storage.</p>
+
+  <label for="api-key">Gemini API key</label>
+  <input id="api-key" type="password" placeholder="AIza…" autocomplete="off" />
+  <div class="hint">Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></div>
+
+  <label for="model">Model</label>
+  <select id="model">
+    <option value="gemini-3.1-flash-lite">gemini-3.1-flash-lite (recommended — fast & cheap)</option>
+    <option value="gemini-3.1-flash">gemini-3.1-flash (more thorough)</option>
+    <option value="gemini-flash-latest">gemini-flash-latest (auto-updating)</option>
+  </select>
+
+  <div class="row">
+    <button id="btn-save">Save settings</button>
+    <button id="btn-clear" class="ghost">Clear key</button>
+    <span id="status"></span>
+  </div>
+
+  <hr />
+  <p class="lead">This extension is fully self-contained: no backend server, no analytics, no data collection. Diagrams you save stay in this browser's local storage. Swap the art in <code>assets/mascot/</code> (<code>waiting.png</code>, <code>thinking.png</code>, <code>listening.png</code>, <code>happy.png</code> for explaining/celebrating) with your own artwork any time — no code changes needed.</p>
+
+  <script src="options.js"></script>
+</body>
+</html>
