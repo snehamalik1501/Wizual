@@ -1,0 +1,61 @@
+id,category,question,dense,bm25,hybrid,reranked,rewritten
+AC-01,factual,What other name does the author give an AC generator?,0.5,0.0,0.0,0.25,0.25
+AC-02,factual,What is the usual US power frequency in cycles per second?,1.0,1.0,1.0,1.0,1.0
+AC-03,factual,Expand RMS in the discussion of heating effects.,0.0,0.25,0.25,0.5,0.5
+AC-04,factual,What symbol and unit does the review use for reactance?,0.25,0.0,0.2,0.3333333333333333,0.3333333333333333
+AC-05,conceptual,Why can the horizontal axis in Figure 1.9 represent either time or angle?,0.0,1.0,0.0,1.0,1.0
+AC-06,conceptual,Why are the two A notes an octave apart despite different frequencies?,1.0,1.0,1.0,1.0,1.0
+AC-07,conceptual,Why use RMS to compare AC with DC for heating a resistor?,1.0,0.3333333333333333,0.5,1.0,1.0
+AC-08,conceptual,Why is the sine conversion factor unreliable for the irregular trace?,0.0,0.2,0.3333333333333333,0.5,0.5
+AC-09,visual,Which numbered alternator positions show no load current?,1.0,0.5,1.0,1.0,1.0
+AC-10,visual,Which angle corresponds to the negative peak in Table 1.1?,0.3333333333333333,1.0,1.0,1.0,1.0
+AC-11,visual,Read the frequency of middle C from the note table.,1.0,1.0,1.0,1.0,1.0
+AC-12,visual,Which of the three drawn waves has RMS equal to its peak?,1.0,0.25,1.0,0.5,0.5
+AC-13,multi-page,Combine the angle table with the cycle diagram. How many degrees after the positive peak is the next negative peak and what fraction of a cycle is that?,0.5,0.0,0.5,0.0,0.0
+AC-14,multi-page,"For the 10 V RMS heating example, what peak voltage would a pure sine require?",0.3333333333333333,1.0,0.5,0.2,0.2
+AC-15,multi-page,How many more cycles per second does the 440 Hz A complete than the usual US power signal?,1.0,1.0,1.0,1.0,1.0
+AC-16,follow-up,How is the north pole oriented in each of those positions?,0.0,0.0,0.0,0.0,1.0
+AC-17,follow-up,What does the table give for the next C above it?,0.0,0.5,0.0,0.5,1.0
+AC-18,unanswerable,What was the asset tag of the physical alternator used to draw Figure 1.2?,,,,,
+AC-19,unanswerable,Which pianist recorded the middle C sample for Figure 1.11?,,,,,
+AC-20,unanswerable,What calibration date is stamped on the meter from laboratory run MTR-8831?,,,,,
+DC-01,factual,Which fabrics were used to rub the glass and wax respectively?,1.0,1.0,1.0,1.0,1.0
+DC-02,factual,"In the horsepower equation, what does S measure?",1.0,1.0,1.0,0.25,0.25
+DC-03,factual,What wattage does the text assign to one horsepower?,1.0,1.0,1.0,1.0,1.0
+DC-04,factual,Which two node numbers does the SPICE resistor connect?,0.0,0.0,0.0,1.0,1.0
+DC-05,conceptual,Why can a loop sustain flow without two infinitely large buckets of charge?,1.0,1.0,1.0,1.0,1.0
+DC-06,conceptual,Why does point 3 change polarity between the two drawings?,0.2,1.0,1.0,1.0,1.0
+DC-07,conceptual,Why can a source have voltage across an open circuit yet dissipate no power in the circuit?,0.0,0.2,1.0,1.0,1.0
+DC-08,conceptual,Why is total resistance below the smallest individual branch resistance?,0.0,0.0,0.0,0.25,0.25
+DC-09,visual,Which of the three pairs has arrows pointing toward each other?,0.0,0.0,0.0,0.0,0.0
+DC-10,visual,Follow the arrows on the rectangular loop. Which way do electrons circulate?,1.0,0.0,0.3333333333333333,1.0,1.0
+DC-11,visual,Where is the gap in the lower circuit and which side of it is positive?,0.0,0.0,0.0,0.0,0.0
+DC-12,visual,Which resistor column carries the largest current and what is its value?,0.0,0.0,0.0,0.0,0.0
+DC-13,multi-page,"Using the power conversion and the engine example, what wattage do both 100 hp engines deliver despite different speeds?",1.0,1.0,1.0,1.0,1.0
+DC-14,multi-page,Use the total values in the completed parallel table and the electrical power formula. What power is dissipated?,0.2,0.0,0.0,0.2,0.2
+DC-15,multi-page,How does the continuous loop explain why neither broken circuit shows any flow?,0.5,0.3333333333333333,0.2,0.25,0.25
+DC-16,follow-up,What resistance does that branch have?,0.0,0.0,0.0,0.0,0.0
+DC-17,follow-up,What resistance does that component have?,0.0,0.0,0.0,0.0,0.5
+DC-18,unanswerable,Which electrode was replaced during service visit VC-1847?,,,,,
+DC-19,unanswerable,What runtime did the lab log for this netlist on machine SP-2025X?,,,,,
+DC-20,unanswerable,How much did the supplier charge for the resistor set on invoice RQ-6629?,,,,,
+SEMI-01,factual,Who added the third electrode to the vacuum device?,1.0,1.0,1.0,1.0,1.0
+SEMI-02,factual,What voltage gain results from 2 V RMS in and 30 V RMS out?,1.0,1.0,1.0,1.0,1.0
+SEMI-03,factual,What logarithm base defines the bel for power ratios?,0.5,1.0,0.5,1.0,1.0
+SEMI-04,factual,How many neighbours bond to an atom within the diamond structure?,1.0,1.0,1.0,1.0,1.0
+SEMI-05,conceptual,Why is the realistic machine less than 100 percent efficient?,1.0,1.0,1.0,1.0,1.0
+SEMI-06,conceptual,Why does gain expressed as a voltage ratio have no units?,1.0,0.0,0.3333333333333333,0.0,0.0
+SEMI-07,conceptual,Why distinguish AC gain from DC gain?,1.0,0.3333333333333333,1.0,1.0,1.0
+SEMI-08,conceptual,Why does a bridge rectifier incur two forward voltage drops per half-cycle?,1.0,1.0,1.0,1.0,1.0
+SEMI-09,visual,Which panel in Figure 1.1 shows a control electrode?,0.0,1.0,0.25,0.5,0.5
+SEMI-10,visual,In Figure 1.5 what feeds the amplifier from above?,0.0,0.0,0.0,0.0,0.0
+SEMI-11,visual,Which power ratio in the loss column corresponds to minus three bels?,0.3333333333333333,1.0,0.5,1.0,1.0
+SEMI-12,visual,How many diodes form the diamond in Figure 3.20?,0.0,1.0,0.0,1.0,1.0
+SEMI-13,multi-page,How can an amplifier increase signal power while respecting the machine efficiency limit?,0.5,1.0,1.0,1.0,1.0
+SEMI-14,multi-page,Compare the single amplifier with 2 V in and 30 V out to the two-stage chain. Which has greater gain?,0.0,1.0,0.0,0.0,0.0
+SEMI-15,multi-page,"Using the bel table and decibel conversion, express a 100-fold power increase in both units.",0.0,0.0,0.0,0.0,0.0
+SEMI-16,follow-up,"If that gain stays constant and the input is 4 V RMS, what is the output?",1.0,1.0,1.0,0.5,1.0
+SEMI-17,follow-up,What is the corresponding gain in bels if that ratio is inverted?,1.0,0.3333333333333333,0.5,0.3333333333333333,0.5
+SEMI-18,unanswerable,What was the winning auction price of the valve pictured in panel b?,,,,,
+SEMI-19,unanswerable,Which installer signed the inspection certificate for this external supply?,,,,,
+SEMI-20,unanswerable,Which diode failed first in the bridge during trial BR-419X?,,,,,
