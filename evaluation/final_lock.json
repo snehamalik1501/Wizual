@@ -1,0 +1,43 @@
+{
+  "hashes": {
+    "real_benchmark.json": "92b6c2ec13b79743ece3b5d33a77fc4554e15c28aa55c24219d02147c95bd156",
+    "real_inventory.json": "2bc2174b42f56492301fdcb4f7e237d3afa4ce95d4835a6c156d82ed141e4a1c",
+    "frozen.json": "949eea79218d331fbebc7d6df98a07fe2a5f58684985d84fe28fec0e208c43a1",
+    "week10_settings.json": "497054495087d2397e8be05a403c3c8899702c691e3d451e721390d086ed5d11",
+    "../backend/services/ranking.py": "a1823219f3be60083506be87cbc67ff24189f16d1c254239bd38c663a9f05fd0",
+    "../backend/services/retriever.py": "28e7c272e94f33ab2a923631e81cb00d4417f66486ec41ddfc956bbca3960531",
+    "../backend/services/embeddings.py": "7e1c78654b57780d18e1bb5fce87706be4dae1133ce32063dfae6a57080a226b",
+    "../backend/services/chunker.py": "c60038ebbc41e75a60765776bdaa1fd4e28ced9da335d21176f172ba0cb5665e",
+    "../backend/services/vector_store.py": "4a16f58cf6a54e3fa1a6fd7df63733737f7fa2d604800973fcbb6904b2fde8ad",
+    "../backend/services/settings.py": "14e6ac26c3b0d02a6021803081220c7d3c9dc40ac8ecc2aa3741a99668a8ec14"
+  },
+  "methods": [
+    "dense",
+    "bm25",
+    "hybrid",
+    "reranked",
+    "rewritten"
+  ],
+  "settings": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "size": 200,
+    "overlap": 40,
+    "top_k": 5,
+    "threshold": 0.43626222014427185
+  },
+  "profile": {
+    "selected": "rewritten",
+    "thresholds": {
+      "dense": 0.44967716932296753,
+      "bm25": 8.95739898938965,
+      "hybrid": 0.02857142857142857,
+      "reranked": 0.007056554313749075,
+      "rewritten": 0.00866885669529438
+    }
+  },
+  "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "seed": 13,
+  "live_budget_usd": 0
+}
