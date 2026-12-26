@@ -1,4 +1,4 @@
-/* DiagramAI — floating avatar widget styles (lives inside a shadow root,
+/* Wizual — floating avatar widget styles (lives inside a shadow root,
    so none of this leaks onto the host page and none of the host page's
    CSS leaks in). */
 
@@ -363,3 +363,27 @@
   box-shadow: 0 0 0 2000px rgba(10, 12, 18, 0.45), 0 0 18px rgba(224,85,159, 0.55);
   pointer-events: none;
 }
+
+.da-library {
+  display:grid; grid-template-columns:1fr auto; align-items:center; gap:7px;
+  margin:10px 0; padding:10px 12px; border:1px solid #dfc9e6;
+  border-radius:12px; background:#faf5fd; color:#4a3459; font-size:13px;
+}
+.da-library label { display:flex; align-items:center; gap:6px; font-weight:600 }
+.da-library input { accent-color:#ad3783 }
+.da-library select, .da-library small { grid-column:1 / -1; min-width:0 }
+.da-library select { width:100%; padding:6px; border:1px solid #dfc9e6; border-radius:6px; color:inherit; background:white }
+.da-library button { background:none; border:0; color:#963173; cursor:pointer; font-size:12px }
+.da-library small { font-size:12px; line-height:1.4 }
+.da-passage { font-size:13px; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.5; padding:5px 8px }
+.da-passage summary { color:#963173; cursor:pointer; font-weight:600 }
+
+.da-chat-msg.a, .da-review details { white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.55 }
+.da-review { padding:12px; background:#fff7fc; border:1px solid #dec6e4; border-radius:14px; font-size:13px; line-height:1.45; color:#4a3459 }
+.da-study-mode { width:100%; padding:9px; color:#4a3459; background:white; border:1px solid #dfc9e6; border-radius:9px; margin-bottom:10px }
+.da-tool-trace { font:11px/1.6 ui-monospace,monospace; white-space:pre-wrap; color:#5a466e; background:#f7f3fa; padding:8px; border-radius:8px }
+.da-review p { margin:6px 0 }
+.da-review img { display:block; width:100%; max-height:160px; object-fit:contain; background:white; border-radius:8px }
+.da-review summary { cursor:pointer; margin-top:8px }
+.da-review .da-btn { margin:10px 6px 0 0 }
+.da-review .da-btn:first-of-type { color:white; background:#963173 }
