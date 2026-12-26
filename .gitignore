@@ -1,0 +1,14 @@
+.venv/
+.env*
+__pycache__/
+.pytest_cache/
+*.sqlite*
+*.db
+uploads/
+indexes/
+*.faiss
+*.key
+credentials*.json
+.demo-tools/
+Wizual-offline-demo.mp4
+.idea/
