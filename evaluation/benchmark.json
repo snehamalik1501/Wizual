@@ -1,0 +1,1087 @@
+[
+  {
+    "id": "Museum-1-001",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies fossil casting?",
+    "reference": "pale blue",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Museum-1-002",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In fossil casting, why should the team mark the base?",
+    "reference": "the original and the copy look alike",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Museum-1-003",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "What comes directly after clay model in the diagram?",
+    "reference": "mould bench",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Museum-1-004",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for fossil casting.",
+    "reference": "mould bench",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Museum-1-005",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For fossil casting, give the card colour and the last box.",
+    "reference": "pale blue; replica shelf",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Museum-1-006",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "How many minutes does fossil casting take?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Museum-2-007",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies coin display?",
+    "reference": "bronze",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Museum-2-008",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In coin display, why should the team sort by year?",
+    "reference": "visitors compare designs across decades",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Museum-2-009",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Where does the coin display route end?",
+    "reference": "glass case",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Museum-2-010",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for coin display.",
+    "reference": "date sorter",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Museum-2-011",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "Which check comes before the coin display handoff and where does the sequence begin?",
+    "reference": "sort by year; coin tray",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "Museum-2-012",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "Who designed the coin display workflow?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Museum-3-013",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies map repair?",
+    "reference": "green",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Museum-3-014",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In map repair, why should the team align the edges?",
+    "reference": "a shifted coastline changes the route",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Museum-3-015",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which box feeds into paper press?",
+    "reference": "torn atlas",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "Museum-3-016",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For map repair, pair the identification colour with the transfer point.",
+    "reference": "green; paper press",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Museum-3-017",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "What is the budget for map repair supplies?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Museum-4-018",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies portrait scanning?",
+    "reference": "violet",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Museum-4-019",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In portrait scanning, why should the team remove the frame?",
+    "reference": "glass reflections hide brush strokes",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Museum-4-020",
+    "pdf": "Museum.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which stage connects framed print to image archive?",
+    "reference": "camera stand",
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": "Garden-1-021",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies seed exchange?",
+    "reference": "orange",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Garden-1-022",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In seed exchange, why should the team record the variety?",
+    "reference": "similar seeds grow into different plants",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Garden-1-023",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "What comes directly after seed packet in the diagram?",
+    "reference": "counting board",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Garden-1-024",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for seed exchange.",
+    "reference": "counting board",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Garden-1-025",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For seed exchange, give the card colour and the last box.",
+    "reference": "orange; swap box",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Garden-1-026",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "How many minutes does seed exchange take?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Garden-2-027",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies rain collection?",
+    "reference": "blue",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Garden-2-028",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In rain collection, why should the team clear the mesh?",
+    "reference": "fallen leaves slow water flow",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Garden-2-029",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Where does the rain collection route end?",
+    "reference": "storage barrel",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Garden-2-030",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for rain collection.",
+    "reference": "leaf screen",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Garden-2-031",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "Which check comes before the rain collection handoff and where does the sequence begin?",
+    "reference": "clear the mesh; roof gutter",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "Garden-2-032",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "Who designed the rain collection workflow?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Garden-3-033",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies flower drying?",
+    "reference": "pink",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Garden-3-034",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In flower drying, why should the team separate the petals?",
+    "reference": "overlapping petals trap moisture",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Garden-3-035",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which box feeds into drying rack?",
+    "reference": "fresh bloom",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "Garden-3-036",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For flower drying, pair the identification colour with the transfer point.",
+    "reference": "pink; drying rack",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Garden-3-037",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "What is the budget for flower drying supplies?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Garden-4-038",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies compost sorting?",
+    "reference": "brown",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Garden-4-039",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In compost sorting, why should the team remove plastic tags?",
+    "reference": "plastic remains after the scraps break down",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Garden-4-040",
+    "pdf": "Garden.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which stage connects garden scraps to compost bin?",
+    "reference": "sorting fork",
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": "Theatre-1-041",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies costume fitting?",
+    "reference": "red",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Theatre-1-042",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In costume fitting, why should the team label each hanger?",
+    "reference": "actors change clothes in the dark",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Theatre-1-043",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "What comes directly after wardrobe rail in the diagram?",
+    "reference": "fitting room",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Theatre-1-044",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for costume fitting.",
+    "reference": "fitting room",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Theatre-1-045",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For costume fitting, give the card colour and the last box.",
+    "reference": "red; stage rack",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Theatre-1-046",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "How many minutes does costume fitting take?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Theatre-2-047",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies sound rehearsal?",
+    "reference": "gold",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Theatre-2-048",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In sound rehearsal, why should the team mute unused channels?",
+    "reference": "open microphones pick up backstage noise",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Theatre-2-049",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Where does the sound rehearsal route end?",
+    "reference": "monitor speaker",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Theatre-2-050",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Name the transfer point for sound rehearsal.",
+    "reference": "mixing desk",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Theatre-2-051",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "Which check comes before the sound rehearsal handoff and where does the sequence begin?",
+    "reference": "mute unused channels; microphone",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "Theatre-2-052",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "Who designed the sound rehearsal workflow?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Theatre-3-053",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies prop painting?",
+    "reference": "indigo",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Theatre-3-054",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In prop painting, why should the team test the colour?",
+    "reference": "the stage lights change its appearance",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Theatre-3-055",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which box feeds into paint booth?",
+    "reference": "wooden prop",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "Theatre-3-056",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "multi-page",
+    "question": "For prop painting, pair the identification colour with the transfer point.",
+    "reference": "indigo; paint booth",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Theatre-3-057",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "unanswerable",
+    "question": "What is the budget for prop painting supplies?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Theatre-4-058",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "factual",
+    "question": "Which colour card identifies ticket printing?",
+    "reference": "teal",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Theatre-4-059",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "conceptual",
+    "question": "In ticket printing, why should the team check seat numbers?",
+    "reference": "duplicate seats lead to disputes",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Theatre-4-060",
+    "pdf": "Theatre.pdf",
+    "split": "dev",
+    "category": "diagram",
+    "question": "Which stage connects booking list to box office?",
+    "reference": "ticket printer",
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": "Library-1-061",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies book returns?",
+    "reference": "purple",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Library-1-062",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In book returns, why should the team scan each volume?",
+    "reference": "a missed scan leaves the loan active",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Library-1-063",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "What comes directly after return slot in the diagram?",
+    "reference": "barcode reader",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Library-1-064",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Name the transfer point for book returns.",
+    "reference": "barcode reader",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Library-1-065",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "For book returns, give the card colour and the last box.",
+    "reference": "purple; sorting cart",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Library-1-066",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "How many minutes does book returns take?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Library-2-067",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies journal binding?",
+    "reference": "navy",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Library-2-068",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In journal binding, why should the team check issue numbers?",
+    "reference": "a gap leaves an incomplete volume",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Library-2-069",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Where does the journal binding route end?",
+    "reference": "periodical shelf",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Library-2-070",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Name the transfer point for journal binding.",
+    "reference": "binding press",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Library-2-071",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "Which check comes before the journal binding handoff and where does the sequence begin?",
+    "reference": "check issue numbers; loose issues",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "Library-2-072",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "Who designed the journal binding workflow?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Library-3-073",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies audio lending?",
+    "reference": "yellow",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Library-3-074",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In audio lending, why should the team check the track list?",
+    "reference": "bonus tracks differ across editions",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Library-3-075",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Which box feeds into listening desk?",
+    "reference": "disc case",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "Library-3-076",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "For audio lending, pair the identification colour with the transfer point.",
+    "reference": "yellow; listening desk",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Library-3-077",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the budget for audio lending supplies?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Library-4-078",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies poster storage?",
+    "reference": "grey",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Library-4-079",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In poster storage, why should the team measure the sheet?",
+    "reference": "oversized posters crease in small drawers",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Library-4-080",
+    "pdf": "Library.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Which stage connects rolled poster to map cabinet?",
+    "reference": "flattening table",
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": "Observatory-1-081",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies star tracing?",
+    "reference": "silver",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Observatory-1-082",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In star tracing, why should the team mark north?",
+    "reference": "rotated charts reverse the apparent direction",
+    "pages": [
+      1
+    ]
+  },
+  {
+    "id": "Observatory-1-083",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "What comes directly after sky chart in the diagram?",
+    "reference": "tracing table",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Observatory-1-084",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Name the transfer point for star tracing.",
+    "reference": "tracing table",
+    "pages": [
+      2
+    ]
+  },
+  {
+    "id": "Observatory-1-085",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "For star tracing, give the card colour and the last box.",
+    "reference": "silver; constellation board",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "Observatory-1-086",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "How many minutes does star tracing take?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Observatory-2-087",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies lunar sketching?",
+    "reference": "white",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Observatory-2-088",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In lunar sketching, why should the team record the phase?",
+    "reference": "shadows change the visible crater shapes",
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": "Observatory-2-089",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Where does the lunar sketching route end?",
+    "reference": "sketch pad",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Observatory-2-090",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Name the transfer point for lunar sketching.",
+    "reference": "grid overlay",
+    "pages": [
+      4
+    ]
+  },
+  {
+    "id": "Observatory-2-091",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "Which check comes before the lunar sketching handoff and where does the sequence begin?",
+    "reference": "record the phase; moon image",
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": "Observatory-2-092",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "Who designed the lunar sketching workflow?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Observatory-3-093",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies meteor counting?",
+    "reference": "lime",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Observatory-3-094",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In meteor counting, why should the team synchronise clocks?",
+    "reference": "observers may record the same streak twice",
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": "Observatory-3-095",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Which box feeds into time sorter?",
+    "reference": "event log",
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": "Observatory-3-096",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "multi-page",
+    "question": "For meteor counting, pair the identification colour with the transfer point.",
+    "reference": "lime; time sorter",
+    "pages": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": "Observatory-3-097",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "unanswerable",
+    "question": "What is the budget for meteor counting supplies?",
+    "reference": "Not stated in this handbook.",
+    "pages": []
+  },
+  {
+    "id": "Observatory-4-098",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "factual",
+    "question": "Which colour card identifies spectral plotting?",
+    "reference": "amber",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Observatory-4-099",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "conceptual",
+    "question": "In spectral plotting, why should the team dim the room?",
+    "reference": "stray light hides faint bands",
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": "Observatory-4-100",
+    "pdf": "Observatory.pdf",
+    "split": "test",
+    "category": "diagram",
+    "question": "Which stage connects light sample to colour strip?",
+    "reference": "prism stand",
+    "pages": [
+      8
+    ]
+  }
+]
