@@ -1,0 +1,47 @@
+{
+  "id": 21,
+  "category": "search",
+  "question": "Find the Aster station in the handbook. How many spare batteries does it store?",
+  "expected": [
+    1
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Aster station spare batteries"
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 531,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 2593
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 941,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 656
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Aster station stores 17 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+        "page_number": 1,
+        "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+        "score": 0.778624415397644
+      }
+    ],
+    "cards": []
+  }
+}

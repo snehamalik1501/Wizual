@@ -1,0 +1,90 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "direct": {
+    "selection": 20,
+    "complete": 20,
+    "citations": 20,
+    "exact": 20,
+    "supported": 20,
+    "attempts": 21,
+    "tokens": 8132
+  },
+  "agent": {
+    "selection": 24,
+    "complete": 23,
+    "citations": 0,
+    "exact": 0,
+    "supported": 0,
+    "attempts": 58,
+    "tokens": 41025
+  },
+  "statuses": {
+    "200": 76,
+    "ReadTimeout": 3
+  },
+  "categories": {
+    "compare": {
+      "selection": 4,
+      "complete": 4,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 8,
+      "tokens": 5488
+    },
+    "direct": {
+      "selection": 20,
+      "complete": 20,
+      "citations": 20,
+      "exact": 20,
+      "supported": 20,
+      "attempts": 21,
+      "tokens": 8132
+    },
+    "multi": {
+      "selection": 4,
+      "complete": 4,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 12,
+      "tokens": 10489
+    },
+    "page": {
+      "selection": 4,
+      "complete": 4,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 9,
+      "tokens": 4872
+    },
+    "quiz": {
+      "selection": 4,
+      "complete": 3,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 8,
+      "tokens": 6825
+    },
+    "recovery": {
+      "selection": 4,
+      "complete": 4,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 13,
+      "tokens": 7463
+    },
+    "search": {
+      "selection": 4,
+      "complete": 4,
+      "citations": 0,
+      "exact": 0,
+      "supported": 0,
+      "attempts": 8,
+      "tokens": 5888
+    }
+  }
+}

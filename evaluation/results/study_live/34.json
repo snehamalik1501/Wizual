@@ -1,0 +1,52 @@
+{
+  "id": 34,
+  "category": "page",
+  "question": "Read PDF page 7. How many spare batteries are stored there?",
+  "expected": [
+    7
+  ],
+  "tools": [
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 7
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 524,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 562
+    },
+    {
+      "attempt": 1,
+      "status": "ReadTimeout",
+      "ms": 45031
+    },
+    {
+      "attempt": 2,
+      "status": 200,
+      "tokens": 694,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 672
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Grove station stores 78 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:7",
+        "page_number": 7,
+        "text": "The Grove station stores 78 spare batteries. Its inspection day is Tuesday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

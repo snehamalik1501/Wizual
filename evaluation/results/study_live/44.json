@@ -1,0 +1,61 @@
+{
+  "id": 44,
+  "category": "recovery",
+  "question": "Read page 21 first. Only if that page has no text, read page 20 instead. How many spare batteries does the readable page list?",
+  "expected": [
+    20
+  ],
+  "tools": [
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 21
+      },
+      "outcome": "empty"
+    },
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 20
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 543,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 547
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 577,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 766
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 746,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 625
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Willow station stores 205 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:20",
+        "page_number": 20,
+        "text": "The Willow station stores 205 spare batteries. Its inspection day is Friday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

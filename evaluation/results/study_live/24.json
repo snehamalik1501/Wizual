@@ -1,0 +1,70 @@
+{
+  "id": 24,
+  "category": "multi",
+  "question": "Find the page for Iris station by topic, then compare it with page 13. Give both battery counts.",
+  "expected": [
+    9,
+    13
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Iris station"
+      },
+      "outcome": "ok"
+    },
+    {
+      "name": "compare_sections",
+      "args": {
+        "first_page": 9,
+        "second_page": 13
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 536,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 9735
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 886,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1219
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1186,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 703
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Iris station stores 94 spare batteries.\n\nTextbook [2] \u00b7 The Maple station stores 139 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:9",
+        "page_number": 9,
+        "text": "The Iris station stores 94 spare batteries. Its inspection day is Thursday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:13",
+        "page_number": 13,
+        "text": "The Maple station stores 139 spare batteries. Its inspection day is Wednesday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

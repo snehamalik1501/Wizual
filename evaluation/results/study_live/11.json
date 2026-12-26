@@ -1,0 +1,84 @@
+{
+  "id": 11,
+  "category": "direct",
+  "question": "How many spare batteries does the Kestrel station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    11
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 415,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1766
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:10",
+      "page_number": 11,
+      "text": "The Kestrel station stores 117 spare batteries. Its inspection day is Monday.",
+      "score": 0.7203146815299988
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6267882585525513
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:13",
+      "page_number": 14,
+      "text": "The Nova station stores 145 spare batteries. Its inspection day is Thursday.",
+      "score": 0.618609607219696
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:14",
+      "page_number": 15,
+      "text": "The Olive station stores 156 spare batteries. Its inspection day is Friday.",
+      "score": 0.5964189767837524
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:3",
+      "page_number": 4,
+      "text": "The Dune station stores 28 spare batteries. Its inspection day is Thursday.",
+      "score": 0.594591498374939
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Kestrel station stores 117 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:10",
+        "page_number": 11,
+        "text": "The Kestrel station stores 117 spare batteries. Its inspection day is Monday.",
+        "score": 0.7203146815299988
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Kestrel station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Kestrel station stores 117 spare batteries.",
+          "text": "The Kestrel station stores 117 spare batteries."
+        }
+      ]
+    }
+  }
+}

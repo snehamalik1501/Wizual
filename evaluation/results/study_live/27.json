@@ -1,0 +1,47 @@
+{
+  "id": 27,
+  "category": "search",
+  "question": "Find the Birch station in the handbook. How many spare batteries does it store?",
+  "expected": [
+    2
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Birch station spare batteries"
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 532,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 4375
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 939,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 875
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Birch station stores 36 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+        "page_number": 2,
+        "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+        "score": 0.8020867705345154
+      }
+    ],
+    "cards": []
+  }
+}

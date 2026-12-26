@@ -1,0 +1,47 @@
+{
+  "id": 40,
+  "category": "page",
+  "question": "Read PDF page 8. How many spare batteries are stored there?",
+  "expected": [
+    8
+  ],
+  "tools": [
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 8
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 524,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 2328
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 694,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 2516
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Hazel station stores 83 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:8",
+        "page_number": 8,
+        "text": "The Hazel station stores 83 spare batteries. Its inspection day is Wednesday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

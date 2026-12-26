@@ -1,0 +1,84 @@
+{
+  "id": 2,
+  "category": "direct",
+  "question": "How many spare batteries does the Birch station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    2
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 405,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 922
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.750489354133606
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+      "page_number": 16,
+      "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+      "score": 0.6648015975952148
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:9",
+      "page_number": 10,
+      "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+      "score": 0.6558253169059753
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:2",
+      "page_number": 3,
+      "text": "The Cedar station stores 49 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.653692901134491
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:19",
+      "page_number": 20,
+      "text": "The Willow station stores 205 spare batteries. Its inspection day is Friday.",
+      "score": 0.6349643468856812
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Birch station stores 36 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+        "page_number": 2,
+        "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+        "score": 0.750489354133606
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at the Birch station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Birch station stores 36 spare batteries.",
+          "text": "The Birch station stores 36 spare batteries."
+        }
+      ]
+    }
+  }
+}

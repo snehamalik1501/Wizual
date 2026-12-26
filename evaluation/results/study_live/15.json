@@ -1,0 +1,84 @@
+{
+  "id": 15,
+  "category": "direct",
+  "question": "How many spare batteries does the Olive station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    15
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 407,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 750
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:14",
+      "page_number": 15,
+      "text": "The Olive station stores 156 spare batteries. Its inspection day is Friday.",
+      "score": 0.7350656986236572
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:9",
+      "page_number": 10,
+      "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+      "score": 0.6124664545059204
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6098884344100952
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6091152429580688
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:16",
+      "page_number": 17,
+      "text": "The Quartz station stores 178 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.593533992767334
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Olive station stores 156 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:14",
+        "page_number": 15,
+        "text": "The Olive station stores 156 spare batteries. Its inspection day is Friday.",
+        "score": 0.7350656986236572
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at the Olive station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Olive station stores 156 spare batteries.",
+          "text": "The Olive station stores 156 spare batteries."
+        }
+      ]
+    }
+  }
+}

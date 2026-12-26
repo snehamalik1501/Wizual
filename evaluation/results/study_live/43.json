@@ -1,0 +1,72 @@
+{
+  "id": 43,
+  "category": "quiz",
+  "question": "Compare pages 8 and 12, give both battery counts and make three quiz cards about these pages.",
+  "expected": [
+    8,
+    12
+  ],
+  "tools": [
+    {
+      "name": "compare_sections",
+      "args": {
+        "second_page": 12,
+        "first_page": 8
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 555,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 344
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1160,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1656
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Hazel station stores 83 spare batteries.\n\nTextbook [2] \u00b7 The Linden station stores 128 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:8",
+        "page_number": 8,
+        "text": "The Hazel station stores 83 spare batteries. Its inspection day is Wednesday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:12",
+        "page_number": 12,
+        "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+        "score": null
+      }
+    ],
+    "cards": [
+      {
+        "question": "Which station stores 83 spare batteries and when is its inspection day?",
+        "answer": "The Hazel station stores 83 spare batteries and its inspection day is Wednesday.",
+        "ref": 1
+      },
+      {
+        "question": "Which station stores 128 spare batteries and when is its inspection day?",
+        "answer": "The Linden station stores 128 spare batteries and its inspection day is Tuesday.",
+        "ref": 2
+      },
+      {
+        "question": "How many more batteries does the Linden station have compared to the Hazel station?",
+        "answer": "The Linden station has 128 batteries and the Hazel station has 83, meaning Linden has 45 more batteries.",
+        "ref": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": 28,
+  "category": "page",
+  "question": "Read PDF page 6. How many spare batteries are stored there?",
+  "expected": [
+    6
+  ],
+  "tools": [
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 6
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 524,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 719
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 694,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1188
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Fern station stores 61 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:6",
+        "page_number": 6,
+        "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

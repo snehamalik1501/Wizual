@@ -1,0 +1,70 @@
+{
+  "id": 30,
+  "category": "multi",
+  "question": "Find the page for Juniper station by topic, then compare it with page 14. Give both battery counts.",
+  "expected": [
+    10,
+    14
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Juniper station"
+      },
+      "outcome": "ok"
+    },
+    {
+      "name": "compare_sections",
+      "args": {
+        "first_page": 10,
+        "second_page": 14
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 537,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1093
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 888,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1172
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1194,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 984
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Juniper station stores 106 spare batteries.\n\nTextbook [2] \u00b7 The Nova station stores 145 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:10",
+        "page_number": 10,
+        "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:14",
+        "page_number": 14,
+        "text": "The Nova station stores 145 spare batteries. Its inspection day is Thursday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": 37,
+  "category": "quiz",
+  "question": "Compare pages 7 and 11, give both battery counts and make three quiz cards about these pages.",
+  "expected": [
+    7,
+    11
+  ],
+  "tools": [
+    {
+      "name": "compare_sections",
+      "args": {
+        "second_page": 11,
+        "first_page": 7
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 555,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 5313
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1200,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1688
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Grove station stores 78 spare batteries.\n\nTextbook [2] \u00b7 The Kestrel station stores 117 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:7",
+        "page_number": 7,
+        "text": "The Grove station stores 78 spare batteries. Its inspection day is Tuesday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:11",
+        "page_number": 11,
+        "text": "The Kestrel station stores 117 spare batteries. Its inspection day is Monday.",
+        "score": null
+      }
+    ],
+    "cards": [
+      {
+        "question": "Which station has more spare batteries, Grove or Kestrel?",
+        "answer": "Kestrel station has more, with 117 batteries compared to Grove's 78.",
+        "ref": 1
+      },
+      {
+        "question": "What is the inspection day for the Grove station?",
+        "answer": "Tuesday.",
+        "ref": 1
+      },
+      {
+        "question": "What is the inspection day for the Kestrel station?",
+        "answer": "Monday.",
+        "ref": 2
+      }
+    ]
+  }
+}

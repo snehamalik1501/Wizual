@@ -1,0 +1,84 @@
+{
+  "id": 6,
+  "category": "direct",
+  "question": "How many spare batteries does the Fern station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    6
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 407,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 641
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:5",
+      "page_number": 6,
+      "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+      "score": 0.757366955280304
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6381504535675049
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+      "page_number": 12,
+      "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6290146708488464
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6118184328079224
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:9",
+      "page_number": 10,
+      "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+      "score": 0.6046399474143982
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Fern station stores 61 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:5",
+        "page_number": 6,
+        "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+        "score": 0.757366955280304
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Fern station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Fern station stores 61 spare batteries.",
+          "text": "The Fern station stores 61 spare batteries."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": 14,
+  "category": "direct",
+  "question": "How many spare batteries does the Nova station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    14
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 411,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 875
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:13",
+      "page_number": 14,
+      "text": "The Nova station stores 145 spare batteries. Its inspection day is Thursday.",
+      "score": 0.7393038272857666
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6597145199775696
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+      "page_number": 12,
+      "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6339297294616699
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:10",
+      "page_number": 11,
+      "text": "The Kestrel station stores 117 spare batteries. Its inspection day is Monday.",
+      "score": 0.6286221742630005
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:5",
+      "page_number": 6,
+      "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+      "score": 0.6212555170059204
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Nova station stores 145 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:13",
+        "page_number": 14,
+        "text": "The Nova station stores 145 spare batteries. Its inspection day is Thursday.",
+        "score": 0.7393038272857666
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Nova station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Nova station stores 145 spare batteries.",
+          "text": "The Nova station stores 145 spare batteries."
+        }
+      ]
+    }
+  }
+}

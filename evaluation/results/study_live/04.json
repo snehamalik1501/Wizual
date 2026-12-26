@@ -1,0 +1,84 @@
+{
+  "id": 4,
+  "category": "direct",
+  "question": "How many spare batteries does the Dune station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    4
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 402,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 844
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:3",
+      "page_number": 4,
+      "text": "The Dune station stores 28 spare batteries. Its inspection day is Thursday.",
+      "score": 0.7656882405281067
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6241627931594849
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6197606921195984
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:9",
+      "page_number": 10,
+      "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+      "score": 0.6146227121353149
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:2",
+      "page_number": 3,
+      "text": "The Cedar station stores 49 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.6099008917808533
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Dune station stores 28 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:3",
+        "page_number": 4,
+        "text": "The Dune station stores 28 spare batteries. Its inspection day is Thursday.",
+        "score": 0.7656882405281067
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Dune station stores 28 spare batteries.",
+          "text": "The Dune station stores 28 spare batteries."
+        }
+      ]
+    }
+  }
+}

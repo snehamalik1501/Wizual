@@ -1,0 +1,67 @@
+id,category,question,expected,tools,selection,complete,citations,exact,supported,attempts,tokens,ms,error,answer,quiz
+1,direct,How many spare batteries does the Aster station store? Give the number and cite its supporting sentence.,[1],[],1,1,1,1,1,1,406,30406,,Textbook [1] · The Aster station stores 17 spare batteries.,[]
+2,direct,How many spare batteries does the Birch station store? Give the number and cite its supporting sentence.,[2],[],1,1,1,1,1,1,405,922,,Textbook [1] · The Birch station stores 36 spare batteries.,[]
+3,direct,How many spare batteries does the Cedar station store? Give the number and cite its supporting sentence.,[3],[],1,1,1,1,1,1,405,1453,,Textbook [1] · The Cedar station stores 49 spare batteries.,[]
+4,direct,How many spare batteries does the Dune station store? Give the number and cite its supporting sentence.,[4],[],1,1,1,1,1,1,402,844,,Textbook [1] · The Dune station stores 28 spare batteries.,[]
+5,direct,How many spare batteries does the Elm station store? Give the number and cite its supporting sentence.,[5],[],1,1,1,1,1,1,407,891,,Textbook [1] · The Elm station stores 55 spare batteries.,[]
+6,direct,How many spare batteries does the Fern station store? Give the number and cite its supporting sentence.,[6],[],1,1,1,1,1,1,407,641,,Textbook [1] · The Fern station stores 61 spare batteries.,[]
+7,direct,How many spare batteries does the Grove station store? Give the number and cite its supporting sentence.,[7],[],1,1,1,1,1,1,407,875,,Textbook [1] · The Grove station stores 78 spare batteries.,[]
+8,direct,How many spare batteries does the Hazel station store? Give the number and cite its supporting sentence.,[8],[],1,1,1,1,1,1,403,1359,,Textbook [1] · The Hazel station stores 83 spare batteries.,[]
+9,direct,How many spare batteries does the Iris station store? Give the number and cite its supporting sentence.,[9],[],1,1,1,1,1,1,403,734,,Textbook [1] · The Iris station stores 94 spare batteries.,[]
+10,direct,How many spare batteries does the Juniper station store? Give the number and cite its supporting sentence.,[10],[],1,1,1,1,1,1,408,4016,,Textbook [1] · The Juniper station stores 106 spare batteries.,[]
+11,direct,How many spare batteries does the Kestrel station store? Give the number and cite its supporting sentence.,[11],[],1,1,1,1,1,1,415,1766,,Textbook [1] · The Kestrel station stores 117 spare batteries.,[]
+12,direct,How many spare batteries does the Linden station store? Give the number and cite its supporting sentence.,[12],[],1,1,1,1,1,1,410,625,,Textbook [1] · The Linden station stores 128 spare batteries.,[]
+13,direct,How many spare batteries does the Maple station store? Give the number and cite its supporting sentence.,[13],[],1,1,1,1,1,2,409,45812,,Textbook [1] · The Maple station stores 139 spare batteries.,[]
+14,direct,How many spare batteries does the Nova station store? Give the number and cite its supporting sentence.,[14],[],1,1,1,1,1,1,411,875,,Textbook [1] · The Nova station stores 145 spare batteries.,[]
+15,direct,How many spare batteries does the Olive station store? Give the number and cite its supporting sentence.,[15],[],1,1,1,1,1,1,407,750,,Textbook [1] · The Olive station stores 156 spare batteries.,[]
+16,direct,How many spare batteries does the Pine station store? Give the number and cite its supporting sentence.,[16],[],1,1,1,1,1,1,409,1094,,Textbook [1] · The Pine station stores 167 spare batteries.,[]
+17,direct,How many spare batteries does the Quartz station store? Give the number and cite its supporting sentence.,[17],[],1,1,1,1,1,1,392,609,,Textbook [1] · The Quartz station stores 178 spare batteries.,[]
+18,direct,How many spare batteries does the Reed station store? Give the number and cite its supporting sentence.,[18],[],1,1,1,1,1,1,409,688,,Textbook [1] · The Reed station stores 189 spare batteries.,[]
+19,direct,How many spare batteries does the Sage station store? Give the number and cite its supporting sentence.,[19],[],1,1,1,1,1,1,409,657,,Textbook [1] · The Sage station stores 191 spare batteries.,[]
+20,direct,How many spare batteries does the Willow station store? Give the number and cite its supporting sentence.,[20],[],1,1,1,1,1,1,408,1313,,Textbook [1] · The Willow station stores 205 spare batteries.,[]
+21,search,Find the Aster station in the handbook. How many spare batteries does it store?,[1],['search_document'],1,1,0,0,0,2,1472,3249,,Textbook [1] · The Aster station stores 17 spare batteries.,[]
+22,page,Read PDF page 5. How many spare batteries are stored there?,[5],['retrieve_page'],1,1,0,0,0,2,1218,4968,,Textbook [1] · The Elm station stores 55 spare batteries.,[]
+23,compare,Compare the spare battery counts on pages 1 and 5. Give both counts.,"[1, 5]",['compare_sections'],1,1,0,0,0,2,1374,2766,,"Textbook [1] · The Aster station stores 17 spare batteries.
+
+Textbook [2] · The Elm station stores 55 spare batteries.",[]
+24,multi,"Find the page for Iris station by topic, then compare it with page 13. Give both battery counts.","[9, 13]","['search_document', 'compare_sections']",1,1,0,0,0,3,2608,11657,,"Textbook [1] · The Iris station stores 94 spare batteries.
+
+Textbook [2] · The Maple station stores 139 spare batteries.",[]
+25,quiz,"Compare pages 5 and 9, give both battery counts and make three quiz cards about these pages.","[5, 9]",['compare_sections'],1,0,0,0,0,2,1736,2016,I couldn’t verify three quiz answers covering both sections.,,[]
+26,recovery,"Read page 21 first. Only if that page has no text, read page 17 instead. How many spare batteries does the readable page list?",[17],"['retrieve_page', 'retrieve_page']",1,1,0,0,0,4,1865,51390,,Textbook [1] · The Quartz station stores 178 spare batteries.,[]
+27,search,Find the Birch station in the handbook. How many spare batteries does it store?,[2],['search_document'],1,1,0,0,0,2,1471,5250,,Textbook [1] · The Birch station stores 36 spare batteries.,[]
+28,page,Read PDF page 6. How many spare batteries are stored there?,[6],['retrieve_page'],1,1,0,0,0,2,1218,1907,,Textbook [1] · The Fern station stores 61 spare batteries.,[]
+29,compare,Compare the spare battery counts on pages 2 and 6. Give both counts.,"[2, 6]",['compare_sections'],1,1,0,0,0,2,1374,40109,,"Textbook [1] · The Birch station stores 36 spare batteries.
+
+Textbook [2] · The Fern station stores 61 spare batteries.",[]
+30,multi,"Find the page for Juniper station by topic, then compare it with page 14. Give both battery counts.","[10, 14]","['search_document', 'compare_sections']",1,1,0,0,0,3,2619,3249,,"Textbook [1] · The Juniper station stores 106 spare batteries.
+
+Textbook [2] · The Nova station stores 145 spare batteries.",[]
+31,quiz,"Compare pages 6 and 10, give both battery counts and make three quiz cards about these pages.","[6, 10]",['compare_sections'],1,1,0,0,0,2,1619,3938,,"Textbook [1] · The Fern station stores 61 spare batteries.
+
+Textbook [2] · The Juniper station stores 106 spare batteries.","[{'question': 'How many spare batteries are stored at the Fern station?', 'answer': '61', 'ref': 1}, {'question': 'What is the inspection day for the Juniper station?', 'answer': 'Friday', 'ref': 2}, {'question': 'Which station stores more spare batteries, Fern or Juniper?', 'answer': 'Juniper', 'ref': 2}]"
+32,recovery,"Read page 21 first. Only if that page has no text, read page 18 instead. How many spare batteries does the readable page list?",[18],"['retrieve_page', 'retrieve_page']",1,1,0,0,0,3,1866,5813,,Textbook [1] · The Reed station stores 189 spare batteries.,[]
+33,search,Find the Cedar station in the handbook. How many spare batteries does it store?,[3],['search_document'],1,1,0,0,0,2,1474,9266,,Textbook [1] · The Cedar station stores 49 spare batteries.,[]
+34,page,Read PDF page 7. How many spare batteries are stored there?,[7],['retrieve_page'],1,1,0,0,0,3,1218,46265,,Textbook [1] · The Grove station stores 78 spare batteries.,[]
+35,compare,Compare the spare battery counts on pages 3 and 7. Give both counts.,"[3, 7]",['compare_sections'],1,1,0,0,0,2,1366,1515,,"Textbook [1] · The Cedar station stores 49 spare batteries.
+
+Textbook [2] · The Grove station stores 78 spare batteries.",[]
+36,multi,"Find the page for Kestrel station by topic, then compare it with page 15. Give both battery counts.","[11, 15]","['search_document', 'compare_sections']",1,1,0,0,0,3,2635,7859,,"Textbook [1] · The Kestrel station stores 117 spare batteries.
+
+Textbook [2] · The Olive station stores 156 spare batteries.",[]
+37,quiz,"Compare pages 7 and 11, give both battery counts and make three quiz cards about these pages.","[7, 11]",['compare_sections'],1,1,0,0,0,2,1755,7001,,"Textbook [1] · The Grove station stores 78 spare batteries.
+
+Textbook [2] · The Kestrel station stores 117 spare batteries.","[{'question': 'Which station has more spare batteries, Grove or Kestrel?', 'answer': ""Kestrel station has more, with 117 batteries compared to Grove's 78."", 'ref': 1}, {'question': 'What is the inspection day for the Grove station?', 'answer': 'Tuesday.', 'ref': 1}, {'question': 'What is the inspection day for the Kestrel station?', 'answer': 'Monday.', 'ref': 2}]"
+38,recovery,"Read page 21 first. Only if that page has no text, read page 19 instead. How many spare batteries does the readable page list?",[19],"['retrieve_page', 'retrieve_page']",1,1,0,0,0,3,1866,1968,,Textbook [1] · The Sage station stores 191 spare batteries.,[]
+39,search,Find the Dune station in the handbook. How many spare batteries does it store?,[4],['search_document'],1,1,0,0,0,2,1471,1781,,Textbook [1] · The Dune station stores 28 spare batteries.,[]
+40,page,Read PDF page 8. How many spare batteries are stored there?,[8],['retrieve_page'],1,1,0,0,0,2,1218,4844,,Textbook [1] · The Hazel station stores 83 spare batteries.,[]
+41,compare,Compare the spare battery counts on pages 4 and 8. Give both counts.,"[4, 8]",['compare_sections'],1,1,0,0,0,2,1374,1329,,"Textbook [1] · The Dune station stores 28 spare batteries.
+
+Textbook [2] · The Hazel station stores 83 spare batteries.",[]
+42,multi,"Find the page for Linden station by topic, then compare it with page 16. Give both battery counts.","[12, 16]","['search_document', 'compare_sections']",1,1,0,0,0,3,2627,2500,,"Textbook [1] · The Linden station stores 128 spare batteries.
+
+Textbook [2] · The Pine station stores 167 spare batteries.",[]
+43,quiz,"Compare pages 8 and 12, give both battery counts and make three quiz cards about these pages.","[8, 12]",['compare_sections'],1,1,0,0,0,2,1715,2000,,"Textbook [1] · The Hazel station stores 83 spare batteries.
+
+Textbook [2] · The Linden station stores 128 spare batteries.","[{'question': 'Which station stores 83 spare batteries and when is its inspection day?', 'answer': 'The Hazel station stores 83 spare batteries and its inspection day is Wednesday.', 'ref': 1}, {'question': 'Which station stores 128 spare batteries and when is its inspection day?', 'answer': 'The Linden station stores 128 spare batteries and its inspection day is Tuesday.', 'ref': 2}, {'question': 'How many more batteries does the Linden station have compared to the Hazel station?', 'answer': 'The Linden station has 128 batteries and the Hazel station has 83, meaning Linden has 45 more batteries.', 'ref': 1}]"
+44,recovery,"Read page 21 first. Only if that page has no text, read page 20 instead. How many spare batteries does the readable page list?",[20],"['retrieve_page', 'retrieve_page']",1,1,0,0,0,3,1866,1938,,Textbook [1] · The Willow station stores 205 spare batteries.,[]

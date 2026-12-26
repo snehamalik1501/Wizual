@@ -1,0 +1,84 @@
+{
+  "id": 16,
+  "category": "direct",
+  "question": "How many spare batteries does the Pine station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    16
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 409,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1094
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+      "page_number": 16,
+      "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+      "score": 0.7276090383529663
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6544722318649292
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:4",
+      "page_number": 5,
+      "text": "The Elm station stores 55 spare batteries. Its inspection day is Friday.",
+      "score": 0.6468756198883057
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:9",
+      "page_number": 10,
+      "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+      "score": 0.6287804841995239
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:2",
+      "page_number": 3,
+      "text": "The Cedar station stores 49 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.6184677481651306
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Pine station stores 167 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+        "page_number": 16,
+        "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+        "score": 0.7276090383529663
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Pine station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Pine station stores 167 spare batteries.",
+          "text": "The Pine station stores 167 spare batteries."
+        }
+      ]
+    }
+  }
+}

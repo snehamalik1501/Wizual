@@ -1,0 +1,37 @@
+{
+  "id": 25,
+  "category": "quiz",
+  "question": "Compare pages 5 and 9, give both battery counts and make three quiz cards about these pages.",
+  "expected": [
+    5,
+    9
+  ],
+  "tools": [
+    {
+      "name": "compare_sections",
+      "args": {
+        "first_page": 5,
+        "second_page": 9
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 553,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 407
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1183,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1609
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "error": "I couldn\u2019t verify three quiz answers covering both sections."
+}
