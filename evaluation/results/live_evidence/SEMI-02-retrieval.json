@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:62",
+    "page_number": 15,
+    "text": ", or current out / current in), gain is naturally a unitless\nmeasurement. Mathematically, gain is symbolized by the capital letter \u201cA\u201d.\n    For example, if an ampli\ufb01er takes in an AC voltage signal measuring 2 volts RMS and\noutputs an AC voltage of 30 volts RMS, it has an AC voltage gain of 30 divided by 2, or 15:\n            Voutput\n     AV =\n             Vinput\n\n     AV =   30 V\n             2 V\n     AV = 15\n    Correspondingly, if we know the gain of an ampli\ufb01er and the magnitude of the input signal,\nwe can calculate the magnitude of the output. For example, if an ampli\ufb01er with an AC current",
+    "score": 0.4990948736667633
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1234",
+    "page_number": 369,
+    "text": "for the \u201ddual\u201d or single units. Consult the manufacturer datasheet(s) for details.\n   Practical operational ampli\ufb01er voltage gains are in the range of 200,000 or more, which\n\u2212\n+",
+    "score": 0.4847741723060608
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:63",
+    "page_number": 16,
+    "text": "1.4.     AMPLIFIER GAIN                                                                                                                               7\n\ngain of 3.5 is given an AC input signal of 28 mA RMS, the output will be 3.5 times 28 mA, or\n98 mA:\n\n      Ioutput = (AI)(Iinput)\n\n      Ioutput = (3.5)(28 mA)\n\n      Ioutput = 98 mA\n\n     In the last two examples I speci\ufb01cally identi\ufb01ed the gains and signal magnitudes in terms\nof \u201cAC.\u201d This was intentional, and illustrates an important concept: electronic ampli\ufb01ers often\nrespond differently to AC and DC input signals, and may amplify them to different extents.\nAnother way of saying this is that ampli\ufb01ers often amplify changes or variations in input\nsignal magnitude (AC) at a different ratio than steady input signal magnitudes (DC). The\nspeci\ufb01c reasons for this are too complex to explain at this time, but the fact of the matter is\nworth mentioning.",
+    "score": 0.46962273120880127
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:87",
+    "page_number": 23,
+    "text": "multiplication factor of 2 for the logarithm value corresponding to an\n                 exponent of 2 for the voltage or current gain ratio:\n\n                    AV(Bel) = 2 log AV(ratio)                                   AV(dB) = 20 log AV(ratio)\n\n                    AI(Bel) = 2 log AI(ratio)                                   AI(dB) = 20 log AI(ratio)\n         \u2022\n\n         \u2022 To convert a decibel gain into a unitless ratio gain, use one of these equations:\n\n                                              AV(dB)\n                                                20\n                    AV(ratio) = 10\n                                             AI(dB)\n                                               20\n                    AI(ratio) = 10\n                                              AP(dB)\n                                                10\n                    AP(ratio) = 10\n         \u2022\n\n         \u2022 A gain (ampli\ufb01cation) is expressed as a positive bel or decibel \ufb01gure. A loss (attenuation)\n                 is expressed as a negative bel or decibel \ufb01gure. Unity gain (no gain or loss; ratio = 1) is\n                 expressed as zero bels or zero decibels.\n\n         \u2022 When calculating overall gain for",
+    "score": 0.461118221282959
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1215",
+    "page_number": 364,
+    "text": "8.2.   SINGLE-ENDED AND DIFFERENTIAL AMPLIFIERS                                                                         355\n\nresistance (Rload). To complete the above schematic, it would be good to specify the gains of\nthat ampli\ufb01er (AV , AI, AP ) and the Q (bias) point for any needed mathematical analysis.\n    If it is necessary for an ampli\ufb01er to be able to output true AC voltage (reversing polarity)\nto the load, a split DC power supply may be used, whereby the ground point is electrically\n\u201dcentered\u201d between +V and -V. Sometimes the split power supply con\ufb01guration is referred to\nas a dual power supply.\n\n\n                                                   +V\n                                                                                            +\n                                      Input                    Output           15 V\n                       Vinput\n                                                                                            -\n                                                                           Rload\n                                                   -V\n                                                                                            +\n                                                                                15 V\n\n                                                                                            -\n\n    The ampli\ufb01er is still being supplied with 30 volts overall, but with the split voltage DC\npower supply, the output voltage across the load resistor can now swing from a theoretical\nmaximum of +15 volts to -15 volts, instead",
+    "score": 0.45139098167419434
+  }
+]

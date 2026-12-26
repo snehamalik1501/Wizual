@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:42",
+    "page_number": 11,
+    "text": "#1                                                                                 Step #2\n                                                         S\n                                                                                                                                        N                S\n                                                         N\n                                                                                                                     +                                                       -\n                                                 no current!                                                                         I                              I\n                                                      Load                                                                                   Load\n\n                                                   Step #3                                                                               Step #4\n                                                         N\n                                                                                                                                      S                 N\n                                                         S\n\n                                                                                                                    -                                                       +\n                                                 no current!\n                                                                                                                               I                          I\n                                                      Load                                                                                  Load\n\n                                                                   Figure 1.2: Alternator operation",
+    "score": 0.6423712968826294
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:880",
+    "page_number": 311,
+    "text": "is 1-2-3 (winding 1 peaks \ufb01rst, them winding 2, then winding 3). This order keeps re-\npeating itself as long as we continue to rotate the alternator\u2019s shaft. (Figure 10.18)\n   However, if we reverse the rotation of the alternator\u2019s shaft (turn it counter-clockwise), the\nmagnet will pass by the pole pairs in the opposite sequence. Instead of 1-2-3, we\u2019ll have 3-2-1.\nNow, winding 2\u2019s waveform will be leading 120o ahead of 1 instead of lagging, and 3 will be\nanother 120o ahead of 2. (Figure 10.19)\n   The order of voltage waveform sequences in a polyphase system is called phase rotation or\nphase sequence. If we\u2019re using a polyphase voltage source to power resistive loads, phase rota-\ntion will make no difference at all. Whether 1-2-3 or 3",
+    "score": 0.4478781521320343
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:875",
+    "page_number": 309,
+    "text": "by three sets of wire windings, each set spaced 120o apart around the circum-\nference of the machine as in Figure 10.15.\n   Together, the six \u201cpole\u201d windings of a three-phase alternator are connected to comprise three\nwinding pairs, each pair producing AC voltage with a phase angle 120o shifted from either of\nthe other two winding pairs. The interconnections between pairs of windings (as shown for the\nsingle-phase alternator: the jumper wire between windings 1a and 1b) have been omitted from\nthe three-phase alternator drawing for simplicity.\n   In our example circuit, we showed the three voltage sources connected together in a \u201cY\u201d\ncon\ufb01guration (sometimes called the \u201cstar\u201d con\ufb01guration), with one lead of each source tied to",
+    "score": 0.4448701739311218
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:58",
+    "page_number": 17,
+    "text": "8                                                                      CHAPTER 1. BASIC AC THEORY\n\nMathematically, the rate of magnetic \ufb02ux change due to a rotating magnet follows that of a\nsine function, so the voltage produced by the coils follows that same function.\n   If we were to follow the changing voltage produced by a coil in an alternator from any\npoint on the sine wave graph to that point when the wave shape begins to repeat itself, we\nwould have marked exactly one cycle of that wave. This is most easily shown by spanning the\ndistance between identical peaks, but may be measured between any corresponding points on\nthe graph. The degree marks on the horizontal axis of the graph represent the domain of the\ntrigonometric sine function, and also the angular position of our simple two-pole alternator\nshaft as it rotates: Figure 1.9\n\n                           one wave cycle\n\n\n\n                 0         90      180       270       360       90       180      270       360\n                                                        (0)                                   (0)\n                                                        one wave cycle\n\n                           Alternator shaft\n                           position (degrees)\n\n                 Figure 1.9: Alternator voltage as function of",
+    "score": 0.4168908894062042
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:879",
+    "page_number": 311,
+    "text": ", winding 3 will generate its\npeak instantaneous voltage exactly 120o (of alternator shaft rotation) after winding 2, which\nwill hits its peak 120o after winding 1.    The magnet passes by each pole pair at different\npositions in the rotational movement of the shaft. Where we decide to place the windings will\ndictate the amount of phase shift between the windings\u2019 AC voltage waveforms. If we make\nwinding 1 our \u201creference\u201d voltage source for phase angle (0o), then winding 2 will have a phase\nangle of -120o (120o lagging, or 240o leading) and winding 3 an angle of -240o (or 120o leading).\n   This sequence of phase shifts has a de\ufb01nite order. For clockwise rotation of the shaft, the\norder is 1-2-3 (winding 1 peaks \ufb01rst, them winding 2, then winding 3). This order keeps re-\npeating itself as long as we continue to rotate the alternator",
+    "score": 0.4151560664176941
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:82",
+    "page_number": 22,
+    "text": "to-end, and loop it around\nso that it forms a continuous pathway, we have the means to support a uniform \ufb02ow of electrons\nwithout having to resort to in\ufb01nite Sources and Destinations:\n\n\n\n                   electrons can flow\n                    in a path without\n                                                           A marble-and-\n                                                           hula-hoop \"circuit\"\n                    beginning or end,\n                   continuing forever!\n\n\n\n   Each electron advancing clockwise in this circuit pushes on the one in front of it, which\npushes on the one in front of it, and so on, and so on, just like a hula-hoop \ufb01lled with marbles.\nNow, we have the capability of supporting a continuous \ufb02ow of electrons inde\ufb01nitely without\nthe need for in\ufb01nite electron supplies and dumps.       All we need to maintain this \ufb02ow is a\ncontinuous means of motivation for those electrons, which we\u2019ll address in the next section of\nthis chapter.\n\n   It must be realized that continuity is just as important in a circuit as it is in a straight piece\nof",
+    "score": 0.6020901203155518
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:76",
+    "page_number": 20,
+    "text": "there will never be a\ncontinuous or uniform \ufb02ow of electrons within this wire unless they have a place to come from\nand a place to go. Let\u2019s add a hypothetical electron \u201dSource\u201d and \u201dDestination:\u201d\n\n                 Electron                                              Electron\n                  Source                                              Destination\n   Now, with the Electron Source pushing new electrons into the wire on the left-hand side,\nelectron \ufb02ow through the wire can occur (as indicated by the arrows pointing from left to right).",
+    "score": 0.5576282143592834
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:987",
+    "page_number": 366,
+    "text": "ow in the direction of the\ncounterclockwise loops. This compares with previous results.\n\n    \u2022 Summary:\n\n    \u2022 The modi\ufb01ed mesh-current method avoids having to determine the signs of the equation\n        coef\ufb01cients by drawing all mesh currents counterclockwise for electron current \ufb02ow.\n\n    \u2022 However, we do need to determine the sign of any voltage sources in the loop. The voltage\n        source is positive if the assumed ccw current \ufb02ows with the battery (source). The sign is\n        negative if the assumed ccw current \ufb02ows against the battery.",
+    "score": 0.5485110282897949
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1305",
+    "page_number": 475,
+    "text": "always oriented perpendicular to the direction of \ufb02ow. A simple method of showing this rela-\ntionship is called the left-hand rule. Simply stated, the left-hand rule says that the magnetic\n\ufb02ux lines produced by a current-carrying wire will be oriented the same direction as the curled\n\ufb01ngers of a person\u2019s left hand (in the \u201dhitchhiking\u201d position), with the thumb pointing in the\ndirection of electron \ufb02ow:\n                                            The \"left-hand\" rule\n\n\n                                         I                          I\n\n\n\n\n                                                 I                         I\n    The magnetic \ufb01eld encircles this straight piece of current-carrying wire, the magnetic \ufb02ux\nlines having no de\ufb01nite \u201dnorth\u201d or \u201dsouth\u2019 poles.\n    While the magnetic \ufb01eld surrounding a current-carrying wire is indeed interesting, it is\nquite weak for common amounts of current, able to de\ufb02ect a compass needle and not much",
+    "score": 0.4958932399749756
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:977",
+    "page_number": 364,
+    "text": "above, or the set of three in the rules below.\n\n    \u2022 Mesh current rules:\n\n    \u2022 This method assumes electron \ufb02ow (not conventional current \ufb02ow) voltage sources. Re-\n        place any current source in parallel with a resistor with an equivalent voltage source in\n        series with an equivalent resistance.\n\n    \u2022 Ignoring current direction or voltage polarity on resistors, draw counterclockwise current\n        loops traversing all components. Avoid nested loops.",
+    "score": 0.49101999402046204
+  }
+]

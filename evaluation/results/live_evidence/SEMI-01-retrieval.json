@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:48",
+    "page_number": 11,
+    "text": "1                     e-1\n\n\n\n                                                                                 -    +               -   +\n\n                                                         (a)                   (b)                   (c)\n\n\nFigure 1.1: (a) Edison effect, (b) Fleming valve or vacuum diode, (c) DeForest audion triode\nvacuum tube ampli\ufb01er.\n\n    By 1904 Marconi Wireless Company adviser John Flemming found that an externally ap-\nplied current (plate battery) only passed in one direction from \ufb01lament to plate (Figure 1.1 (b)),\nbut not the reverse direction (not shown). This invention was the vacuum diode, used to con-\nvert alternating currents to DC. The addition of a third electrode by Lee DeForest (Figure 1.1\n(c)) allowed a small signal to control the larger electron \ufb02ow from \ufb01lament to plate.\n    Historically, the era of electronics began with the invention of the Audion tube, a device\ncontrolling the \ufb02ow of an electron stream through a vacuum by the application of",
+    "score": 0.6126719117164612
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1366",
+    "page_number": 415,
+    "text": "verting (+)                                                                                                               Output\n                               input                                                                     221 k\u2126\n                                                                   220 k\u2126                                                120 k\u2126         4.7 M\u2126\n                                                                                                      9.1 k\u2126\n                                                                                    500 pF\n\n\n                                                            -300 V\n      In case you\u2019re unfamiliar with the operation of vacuum tubes, they operate similarly to N-\nchannel depletion-type IGFET transistors: that is, they conduct more current when the control\ngrid (the dashed line) is made more positive with respect to the cathode (the bent line near the\nbottom of the tube symbol), and conduct less current when the control grid is made less positive\n(or more negative) than the cathode. The twin triode tube on the left functions as a differential\npair, converting the differential inputs (inverting and noninverting input voltage signals) into\na single, ampli\ufb01ed voltage signal which is then fed to the control grid of the left triode of",
+    "score": 0.4963778257369995
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1564",
+    "page_number": 488,
+    "text": "no practical\nuse for such a device and proceeded with further re\ufb01nements in his lamp design.\n    The one-way electron \ufb02ow of this device (known as the Edison Effect) remained a curios-\nity until J. A. Fleming experimented with its use in 1895. Fleming marketed his device as a\n\u201dvalve,\u201d initiating a whole new area of study in electric circuits. Vacuum tube diodes \u2013 Flem-\ning\u2019s \u201dvalves\u201d being no exception \u2013 are not able to handle large amounts of current, and so\nFleming\u2019s invention was impractical for any application in AC power, only for small electric\nsignals.",
+    "score": 0.4916955828666687
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:47",
+    "page_number": 11,
+    "text": ", we are dealing with special devices able to con-\ntrol the \ufb02ow of electrons according to another \ufb02ow of electrons, or by the application of a static\nvoltage. In other words, in an electronic circuit, electricity is able to control electricity.\n    The historic precursor to the modern electronics era was invented by Thomas Edison in\n1880 while developing the electric incandescent lamp.                         Edison found that a small current\npassed from the heated lamp \ufb01lament to a metal plate mounted inside the vacuum envelop.\n(Figure 1.1 (a)) Today this is known as the \u201cEdison effect\u201d. Note that the battery is only neces-\nsary to heat the \ufb01lament. Electrons would still \ufb02ow if a non-electrical heat source was used.\n\n                                                                                          control\n\n                                   e-1                                        e-1                     e-1\n\n\n\n                                                                                 -    +               -   +\n\n                                                         (a)                   (b)                   (c)\n\n\nFigure 1.1: (a) Edison effect, (b) Fleming valve or vacuum diode, (c",
+    "score": 0.4787730276584625
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1562",
+    "page_number": 487,
+    "text": "1883), Edison placed a strip of metal\ninside of an evacuated (vacuum) glass bulb along with the \ufb01lament. Between this metal strip\nand one of the \ufb01lament connections he attached a sensitive ammeter. What he found was that\nelectrons would \ufb02ow through the meter whenever the \ufb01lament was hot, but ceased when the\n\ufb01lament cooled down:",
+    "score": 0.4725886285305023
+  }
+]

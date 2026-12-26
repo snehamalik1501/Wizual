@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:125",
+    "page_number": 35,
+    "text": "26                   CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES",
+    "score": 0.6094570159912109
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1385",
+    "page_number": 421,
+    "text": "412                       CHAPTER 8. OPERATIONAL AMPLIFIERS",
+    "score": 0.5744304060935974
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:780",
+    "page_number": 215,
+    "text": ": Output V3 follows input V1 less a 0.7 V VBE\ndrop.\n\n    Here\u2019s another view of the circuit (Figure 4.46) with oscilloscopes connected to several\npoints of interest.\n    Since this ampli\ufb01er con\ufb01guration doesn\u2019t provide any voltage gain (in fact, in practice it\nactually has a voltage gain of slightly less than 1), its only amplifying factor is current. The\ncommon-emitter ampli\ufb01er con\ufb01guration examined in the previous section had a current gain\nequal to the \u03b2 of the transistor, being that the input current went through the base and the",
+    "score": 0.5671230554580688
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:41",
+    "page_number": 10,
+    "text": "Chapter 1\n\n\nAMPLIFIERS AND ACTIVE\n\nDEVICES\n\n\nContents\n        1.1  From electric to electronic . . . . . . . . . . . . . . . . . . . . . . . . . . . . .1\n        1.2  Active versus passive devices . . . . . . . . . . . . . . . . . . . . . . . . . . .3\n        1.3  Ampli\ufb01ers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .3\n        1.4  Ampli\ufb01er gain . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .6\n        1.5  Decibels . . . . . . . . . . . . . . . . . . . . .",
+    "score": 0.5609651803970337
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:73",
+    "page_number": 19,
+    "text": "10                                                                                   CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\nof representing the gain of each ampli\ufb01er, and of the system altogether. (Figure 1.7)\n\n                                                                                  AP(Bel) = log AP(ratio)\n                                                               AP(Bel) = log 3                                    AP(Bel) = log 5\n\n                                                                 Amplifier                                           Amplifier\n                    Input signal                                 gain = 3                                            gain = 5                                     Output signal\n                                                             gain = 0.477 B                                      gain = 0.699 B\n\n                                                                              Overall gain = (3)(5) = 15\n                                                                         Overall gain(Bel) = log 15 = 1.176 B\n\n                        Figure 1.7: Power gain in bels is additive: 0.477 B + 0.699 B = 1.176 B.\n\n       Close inspection of these gain \ufb01gures in the unit of \u201cbel\u201d yields a discovery: they\u2019re additive.\nRatio gain \ufb01gures are multiplicative for staged ampli\ufb01ers, but gains expressed in bels add\nrather than multiply to equal the overall system gain. The \ufb01rst ampli\ufb01er",
+    "score": 0.5565977096557617
+  }
+]

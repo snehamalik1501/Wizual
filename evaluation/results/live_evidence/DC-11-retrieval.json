@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:518",
+    "page_number": 176,
+    "text": "166                                               CHAPTER 5. SERIES AND PARALLEL CIRCUITS\n                                           Schematic diagram\n\n                                  Real circuit using a terminal strip\n\n                                       -\n                                   +\n\n\n\n   With the top sides of all resistors (as shown in the schematic) connected together, and to\nthe battery\u2019s positive (+) terminal, all we have to do now is connect the bottom sides together\nand to the other side of the battery:",
+    "score": 0.4950028657913208
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:198",
+    "page_number": 65,
+    "text": "negative (angling down instead of up as it\nprogresses from left to right), it is known as negative resistance.\n\n                                                region of\n                                                 negative\n                                  I\n                                               resistance\n                             (current)\n\n\n                                                                E\n                                                           (voltage)\n    Most notably, high-vacuum electron tubes known as tetrodes and semiconductor diodes\nknown as Esaki or tunnel diodes exhibit negative resistance for certain ranges of applied volt-",
+    "score": 0.4919520318508148
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:611",
+    "page_number": 219,
+    "text": ", mark each resistor with the appropriate polarity for voltage drop.\n    In this case, I\u2019ll begin my tracing of this circuit at the negative terminal of the battery and\n\ufb01nish at the positive terminal, in the same general direction as the electrons would \ufb02ow. When\ntracing this direction, I will mark each resistor with the polarity of negative on the entering\nside and positive on the exiting side, for that is how the actual polarity will be as electrons\n(negative in charge) enter and exit a resistor:\n\n                                           Polarity of voltage drop\n                                                      -      +\n\n                                        Direction of electron flow\n\n\n\n\n\n                                                                           R2\n                                                        R1\n                             +\n                                                    +        -\n                                                          R3\n                             -                         -       +\n                                                                                  R4\n\n\n    Any components encountered along this short loop are drawn vertically in order:",
+    "score": 0.48087742924690247
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:654",
+    "page_number": 241,
+    "text": "variation would be to reverse the terminal connections for resistor R7. As shown\nin the last diagram, the voltage polarity across R7 is negative on the left and positive on the\nright (- , +), whereas all the other resistor polarities are positive on the left and negative on the\nright (+ , -):",
+    "score": 0.4588681161403656
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:553",
+    "page_number": 193,
+    "text": "I\u2019m using a \u201ddouble-dash\u201d symbol \u201d\u2212\u2212\u201d to represent the series\nconnection between resistors R1, R2, and R3), we see how the voltages measure successively\nlarger (albeit negative) magnitudes, because the polarities of the individual voltage drops are\nin the same orientation (positive left, negative right). The sum of the voltage drops across R1,\nR2, and R3 equals 45 volts, which is the same as the battery\u2019s output, except that the battery\u2019s\npolarity is opposite that of the resistor voltage drops (negative left, positive right), so we end\nup with 0 volts measured across the whole string of components.\n    That we should end up with exactly 0 volts across the whole string should be no mystery,\neither. Looking at the circuit, we can see that the far left of the string (left side of R1: point\nnumber 2) is directly connected to the far right of",
+    "score": 0.45347100496292114
+  }
+]

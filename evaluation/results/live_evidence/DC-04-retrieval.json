@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:467",
+    "page_number": 152,
+    "text": "choose the numbers 0 and 1:\n\n\n\n                                              1         1\n                            1                                       1\n\n                            +\n                        9 V                     R1         R2        R3\n                            -                  10 k\u2126     2 k\u2126       1 k\u2126\n\n                            0                                      0\n                                              0         0\n\n   An example like this makes the rationale of node numbers in SPICE fairly clear to under-\nstand. By having all components share common sets of numbers, the computer \u201dknows\u201d they\u2019re\nall connected in parallel with each other.\n\n   In order to display branch currents in SPICE, we need to insert zero-voltage sources in line\n(in series) with each resistor, and then reference our current measurements to those sources.\nFor whatever reason, the creators of the SPICE program made it so that current could only be\ncalculated through a voltage source. This is a somewhat annoying demand of the SPICE sim-\nulation program. With each of these \u201ddummy\u201d voltage sources added, some new node numbers\nmust be created to connect them to their respective branch resistors:",
+    "score": 0.6847355365753174
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:466",
+    "page_number": 152,
+    "text": "142                                       CHAPTER 5. SERIES AND PARALLEL CIRCUITS\n\n                                              2         3          4\n                            1\n\n                            +\n                       9 V                      R1        R2         R3\n                            -                  10 k\u2126      2 k\u2126      1 k\u2126\n\n                            8\n                                              7         6          5\n\n   Once again we \ufb01nd that the original numbering scheme used to identify points in the circuit\nwill have to be altered for the bene\ufb01t of SPICE. In SPICE, all electrically common points must\nshare identical node numbers. This is how SPICE knows what\u2019s connected to what, and how.\nIn a simple parallel circuit, all points are electrically common in one of two sets of points. For\nour example circuit, the wire connecting the tops of all the components will have one node\nnumber and the wire connecting the bottoms of the components will have the other. Staying\ntrue to the convention of including zero as a node number, I choose the numbers 0 and 1:\n\n\n\n                                              1         1\n                            1                                       1\n\n                            +\n                        9 V                     R1         R2        R3\n                            -                  10 k\u2126     2 k\u2126       1 k\u2126\n\n                            0                                      0\n                                              0         0\n\n   An example like this makes the",
+    "score": 0.6781940460205078
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:455",
+    "page_number": 148,
+    "text": "voltage between nodes 1 and 2 in the circuit, which are the points between which R1 is\nlocated. The order of node numbers is important: when SPICE outputs a \ufb01gure for v(1,2), it\nregards the polarity the same way as if we were holding a voltmeter with the red test lead on\nnode 1 and the black test lead on node 2.\n   We also have a display showing current (albeit with a negative value) at 0.5 milliamps,\nor 500 microamps. So our mathematical analysis has been vindicated by the computer. This\n\ufb01gure appears as a negative number in the SPICE analysis, due to a quirk in the way SPICE\nhandles current calculations.\n   In summary, a series circuit is de\ufb01ned as having only one path for electrons to \ufb02ow. From\nthis de\ufb01nition, three rules of series circuits follow: all components share the same current;\nresistances add to equal a larger, total resistance; and voltage drops",
+    "score": 0.6618574261665344
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:219",
+    "page_number": 72,
+    "text": "a battery and a resistor connected directly together. We know\nthe voltage of the battery (10 volts) and the resistance of the resistor (5 \u2126), but nothing else\nabout the circuit. If we describe this circuit to SPICE, it should be able to tell us (at the very\nleast), how much current we have in the circuit by using Ohm\u2019s Law (I=E/R).\n   SPICE cannot directly understand a schematic diagram or any other form of graphical\ndescription. SPICE is a text-based computer program, and demands that a circuit be described\nin terms of its constituent components and connection points. Each unique connection point\nin a circuit is described for SPICE by a \u201dnode\u201d number. Points that are electrically common to\neach other in the circuit to be simulated are designated as such by sharing the same number.\nIt might be helpful to think of these numbers as \u201dwire\u201d numbers rather than \u201dnode\u201d numbers,\nfollowing the de\ufb01nition given in",
+    "score": 0.6581191420555115
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:419",
+    "page_number": 136,
+    "text": "simple circuit composed of one voltage source (a battery) and one\nresistor:\n\n\n                                                                 5 \u2126\n                           24 V\n\n\n   To simulate this circuit using SPICE, we \ufb01rst have to designate node numbers for all the\ndistinct points in the circuit, then list the components along with their respective node num-\nbers so the computer knows which component is connected to which, and how. For a circuit of\nthis simplicity, the use of SPICE seems like overkill, but it serves the purpose of demonstrating\npractical use of scienti\ufb01c notation:",
+    "score": 0.6293898224830627
+  }
+]

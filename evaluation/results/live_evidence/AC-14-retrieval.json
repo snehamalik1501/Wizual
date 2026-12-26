@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:94",
+    "page_number": 27,
+    "text": "waveform with equal-area portions\n     above and below the \u201czero\u201d line on a graph is zero. However, as a practical measure of\n     amplitude, a waveform\u2019s average value is often calculated as the mathematical mean of\n     all the points\u2019 absolute values (taking all the negative values and considering them as\n     positive). For a sine wave, the average value so calculated is approximately 0.637 of its\n     peak value.\n\n   \u2022 \u201cRMS\u201d stands for Root Mean Square, and is a way of expressing an AC quantity of volt-\n     age or current in terms functionally equivalent to DC. For example, 10 volts AC RMS is\n     the amount of voltage that would produce the same amount of heat dissipation across a\n     resistor of given value as a 10 volt DC power supply. Also known as the \u201cequivalent\u201d or\n     \u201cDC equivalent\u201d value of an AC voltage or current. For a sine wave, the RMS value is\n     approximately 0.707 of its peak value",
+    "score": 0.5976494550704956
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:74",
+    "page_number": 22,
+    "text": "1.3.MEASUREMENTS OF AC MAGNITUDE                                          13\n\n                      Peak\n\n                                Time\n                     Figure 1.14: Peak voltage of a waveform.\n\n\n                    Peak-to-Peak\n                                  Time\n                  Figure 1.15: Peak-to-peak voltage of a waveform.\n\n        10 V\n\n                  Time\n                              (same load resistance)\n\n                                        10 V\n          10 V\n                                       (peak)\n         (peak)\n                 more heat energy                  less heat energy\n                    dissipated                       dissipated\nFigure 1.16: A square wave produces a greater heating effect than the same peak voltage\ntriangle wave.",
+    "score": 0.562666118144989
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:84",
+    "page_number": 25,
+    "text": "square root of that average\nto obtain the \ufb01nal answer). Sometimes the alternative terms equivalent or DC equivalent are\nused instead of \u201cRMS,\u201d but the quantity and principle are both the same.\n   RMS amplitude measurement is the best way to relate AC quantities to DC quantities, or\nother AC quantities of differing waveform shapes, when dealing with measurements of elec-\ntric power. For other considerations, peak or peak-to-peak measurements may be the best to\nemploy. For instance, when determining the proper size of wire (ampacity) to conduct electric\npower from a source to a load, RMS current measurement is the best to use, because the prin-\ncipal concern with current is overheating of the wire, which is a function of power dissipation\ncaused by current through the resistance of the wire. However, when rating insulators for\nservice in high-voltage AC applications, peak voltage measurements are the most appropriate,\nbecause the principal concern here is insulator",
+    "score": 0.5245285630226135
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:87",
+    "page_number": 26,
+    "text": "1.3.  MEASUREMENTS OF AC MAGNITUDE                                                                         17\n\nor current in RMS units. The accuracy of this calibration depends on an assumed waveshape,\nusually a sine wave.\n   Electronic meters speci\ufb01cally designed for RMS measurement are best for the task. Some\ninstrument manufacturers have designed ingenious methods for determining the RMS value\nof any waveform. One such manufacturer produces \u201cTrue-RMS\u201d meters with a tiny resistive\nheating element powered by a voltage proportional to that being measured. The heating effect\nof that resistance element is measured thermally to give a true RMS value with no mathemat-\nical calculations whatsoever, just the laws of physics in action in ful\ufb01llment of the de\ufb01nition of\nRMS. The accuracy of this type of RMS measurement is independent of waveshape.\n   For \u201cpure\u201d waveforms, simple conversion coef\ufb01cients exist for equating Peak, Peak-to-Peak,\nAverage (practical, not algebraic), and",
+    "score": 0.5176793932914734
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:75",
+    "page_number": 23,
+    "text": "14                                                                     CHAPTER 1. BASIC AC THEORY\n\npeaking at 10 volts.       The effects of these two AC voltages powering a load would be quite\ndifferent: Figure 1.16\n   One way of expressing the amplitude of different waveshapes in a more equivalent fashion\nis to mathematically average the values of all the points on a waveform\u2019s graph to a single,\naggregate number. This amplitude measure is known simply as the average value of the wave-\nform. If we average all the points on the waveform algebraically (that is, to consider their sign,\neither positive or negative), the average value for most waveforms is technically zero, because\nall the positive points cancel out all the negative points over a full cycle: Figure 1.17\n\n                                            + + +\n                                         +           +\n                                       +               +\n                                     +                  +\n\n                                                         --                --\n                                                            -            -\n                                                                      -\n                                                               - -\n                                    True average value of all points\n                                    (considering their signs) is zero!\n\n                        Figure 1.17: The average value of a sinewave is zero.\n\n   This, of",
+    "score": 0.4913656711578369
+  }
+]

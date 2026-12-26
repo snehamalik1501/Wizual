@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:181",
+    "page_number": 58,
+    "text": "its power dissipation rating. Also note how\nresistances (in ohms) have nothing to do with size!\n\n   Although it may seem pointless now to have a device doing nothing but resisting electric\ncurrent, resistors are extremely useful devices in circuits. Because they are simple and so\ncommonly used throughout the world of electricity and electronics, we\u2019ll spend a considerable\namount of time analyzing circuits composed of nothing but resistors and batteries.\n\n   For a practical illustration of resistors\u2019 usefulness, examine the photograph below. It is a\npicture of a printed circuit board, or PCB: an assembly made of sandwiched layers of insulating\nphenolic \ufb01ber-board and conductive copper strips, into which components may be inserted and\nsecured by a low-temperature welding process called \u201dsoldering.\u201d The various components on\nthis circuit board are identi\ufb01ed by printed labels. Resistors are denoted by any label beginning\nwith the letter \u201dR\u201d.",
+    "score": 0.5230917930603027
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:180",
+    "page_number": 58,
+    "text": "48                                                                           CHAPTER 2. OHM\u2019S LAW\nshowing some devices called potentiometers, which can be used as variable resistors:\n\n\n\n\n\n\n\n\n   Because resistors dissipate heat energy as the electric currents through them overcome\nthe \u201dfriction\u201d of their resistance, resistors are also rated in terms of how much heat energy\nthey can dissipate without overheating and sustaining damage. Naturally, this power rating is\nspeci\ufb01ed in the physical unit of \u201dwatts.\u201d Most resistors found in small electronic devices such as\nportable radios are rated at 1/4 (0.25) watt or less. The power rating of any resistor is roughly\nproportional to its physical size. Note in the \ufb01rst resistor photograph how the power ratings\nrelate with size: the bigger the resistor, the higher its power dissipation rating. Also note how\nresistances (in ohms) have nothing to do with size!\n\n   Although it may seem pointless now to have a device doing nothing but resisting electric",
+    "score": 0.4572708010673523
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:598",
+    "page_number": 213,
+    "text": "R1//R2 and R3//R4 are in series:\n\n                                                                   I = 120.78 mA\n\n                                                                                   71.429 \u2126                R1 // R2\n\n                                       24 V                              I = 120.78 mA\n\n                                                                                   127.27 \u2126                R3 // R4\n\n                                                                   I = 120.78 mA\n     Since R1//R2 and R3//R4 are in series with each other, the current through those two sets\nof equivalent resistances must be the same. Furthermore, the current through them must be\nthe same as the total current, so we can \ufb01ll in our table with the appropriate current values,\nsimply copying the current \ufb01gure from the Total column to the R1//R2 and R3//R4 columns:",
+    "score": 0.45009127259254456
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:596",
+    "page_number": 212,
+    "text": "ts\n       I                                                                                                            Amps\n       R        100           250            350           200          71.429         127.27         198.70        Ohms\n     Now, total circuit current can be determined by applying Ohm\u2019s Law (I=E/R) to the \u201dTotal\u201d\ncolumn in the table:",
+    "score": 0.44118911027908325
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:7",
+    "page_number": 6,
+    "text": ". . . . . . . . . . . .                    14\n    1.5     Resistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                              23\n    1.6     Voltage and current in a practical circuit . . . . . . . . . . . . . . . . . . . . . . .                                  27\n    1.7     Conventional versus electron \ufb02ow . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    29\n    1.8     Contributors . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                              33\n\n2   OHM\u2019s LAW                                                                                                                         35\n    2.1     How voltage, current, and resistance relate . . . . . . . .",
+    "score": 0.43089553713798523
+  }
+]

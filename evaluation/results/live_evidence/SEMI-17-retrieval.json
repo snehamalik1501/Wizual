@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:68",
+    "page_number": 17,
+    "text": "/gain\n                a ratio                             in bels                         a ratio                             in bels\n                 Poutput                                Poutput                      Poutput                                Poutput\n                                                log                                                                  log\n                  Pinput                                 Pinput                       Pinput                                 Pinput\n\n                 1000                                 3 B                                   0.1                              -1 B\n\n                  100                                 2 B                                 0.01                              -2 B\n\n                    10                                1 B                               0.001                               -3 B\n\n                      1\n                                                      0 B                               0.0001                              -4 B\n        (no loss or gain)\n\n     It was later decided that the bel was too large of a unit to be used directly, and so it became",
+    "score": 0.673056423664093
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:73",
+    "page_number": 19,
+    "text": "10                                                                                   CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\nof representing the gain of each ampli\ufb01er, and of the system altogether. (Figure 1.7)\n\n                                                                                  AP(Bel) = log AP(ratio)\n                                                               AP(Bel) = log 3                                    AP(Bel) = log 5\n\n                                                                 Amplifier                                           Amplifier\n                    Input signal                                 gain = 3                                            gain = 5                                     Output signal\n                                                             gain = 0.477 B                                      gain = 0.699 B\n\n                                                                              Overall gain = (3)(5) = 15\n                                                                         Overall gain(Bel) = log 15 = 1.176 B\n\n                        Figure 1.7: Power gain in bels is additive: 0.477 B + 0.699 B = 1.176 B.\n\n       Close inspection of these gain \ufb01gures in the unit of \u201cbel\u201d yields a discovery: they\u2019re additive.\nRatio gain \ufb01gures are multiplicative for staged ampli\ufb01ers, but gains expressed in bels add\nrather than multiply to equal the overall system gain. The \ufb01rst ampli\ufb01er",
+    "score": 0.6240760684013367
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:87",
+    "page_number": 23,
+    "text": "multiplication factor of 2 for the logarithm value corresponding to an\n                 exponent of 2 for the voltage or current gain ratio:\n\n                    AV(Bel) = 2 log AV(ratio)                                   AV(dB) = 20 log AV(ratio)\n\n                    AI(Bel) = 2 log AI(ratio)                                   AI(dB) = 20 log AI(ratio)\n         \u2022\n\n         \u2022 To convert a decibel gain into a unitless ratio gain, use one of these equations:\n\n                                              AV(dB)\n                                                20\n                    AV(ratio) = 10\n                                             AI(dB)\n                                               20\n                    AI(ratio) = 10\n                                              AP(dB)\n                                                10\n                    AP(ratio) = 10\n         \u2022\n\n         \u2022 A gain (ampli\ufb01cation) is expressed as a positive bel or decibel \ufb01gure. A loss (attenuation)\n                 is expressed as a negative bel or decibel \ufb01gure. Unity gain (no gain or loss; ratio = 1) is\n                 expressed as zero bels or zero decibels.\n\n         \u2022 When calculating overall gain for",
+    "score": 0.6021865606307983
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:74",
+    "page_number": 19,
+    "text": "gain \ufb01gures are multiplicative for staged ampli\ufb01ers, but gains expressed in bels add\nrather than multiply to equal the overall system gain. The \ufb01rst ampli\ufb01er with its power gain\nof 0.477 B adds to the second ampli\ufb01er\u2019s power gain of 0.699 B to make a system with an overall\npower gain of 1.176 B.\n       Recalculating for decibels rather than bels, we notice the same phenomenon. (Figure 1.8)\n\n                                                                                  AP(dB) = 10 log AP(ratio)\n                                                            AP(dB) = 10 log 3                                   AP(dB) = 10 log 5\n\n                                                                 Amplifier                                           Amplifier\n                    Input signal                                 gain = 3                                            gain = 5                                     Output signal\n                                                             gain = 4.77 dB                                      gain = 6.99 dB\n\n                                                                              Overall gain = (3)(5) = 15\n                                                                     Overall gain(dB) = 10 log 15 = 11.76 dB\n\n     Figure 1.8: Gain of ampli\ufb01er stages in decibels",
+    "score": 0.5702420473098755
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:77",
+    "page_number": 20,
+    "text": "1.5.     DECIBELS                                                                                                                                            11\n\nlogarithmic in nature, such as the bel (decibel) and Richter scales.\n     When converting a power gain from units of bels or decibels to a unitless ratio, the mathe-\nmatical inverse function of common logarithms is used: powers of 10, or the antilog.\n       If:\n          AP(Bel) = log AP(ratio)\n\n       Then:\n          AP(ratio) = 10AP(Bel)\n     Converting decibels into unitless ratios for power gain is much the same, only a division\nfactor of 10 is included in the exponent term:\n       If:\n          AP(dB) = 10 log AP(ratio)\n\n       Then:\n                              AP(dB)\n                                10\n          AP(ratio) = 10\n      Example:              Power into an ampli\ufb01er is 1 Watt, the power out is 10 Watts. Find the power\ngain in dB.\n\n               AP (dB) = 10 log10(PO / PI) = 10 log10 (10",
+    "score": 0.5478024482727051
+  }
+]

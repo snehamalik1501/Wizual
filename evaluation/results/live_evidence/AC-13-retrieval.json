@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:102",
+    "page_number": 30,
+    "text": "1.5.    AC PHASE                                                                                                                 21\n\nwe saw how we could plot a \u201csine wave\u201d by calculating the trigonometric sine function for\nangles ranging from 0 to 360 degrees, a full circle. The starting point of a sine wave was zero\namplitude at zero degrees, progressing to full positive amplitude at 90 degrees, zero at 180\ndegrees, full negative at 270 degrees, and back to the starting point of zero at 360 degrees. We\ncan use this angle scale along the horizontal axis of our waveform plot to express just how far\nout of step one wave is with another: Figure 1.25\n\n                                                             degrees\n                                                                  (0)                                   (0)\n                   A        0       90        180      270       360      90        180       270      360\n\n\n\n                            A   B\n\n\n                        B       0        90       180       270       360      90        180      270       360\n                                                                       (0)                                   (0)\n                                                                  degrees\n\n                                     Figure 1.25: Wave A leads wave B by 45o\n\n    The shift between these two waveforms is about 45 degrees, the \u201cA\u201d wave being ahead of\nthe \u201cB\u201d wave. A sampling of different",
+    "score": 0.5587283372879028
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:56",
+    "page_number": 16,
+    "text": "1.2.AC WAVEFORMS                                                             7\n\n\n                               (the sine wave)\n                       +\n\n                       -\n                               Time\n              Figure 1.8: Graph of AC voltage over time (the sine wave).\n\n\n\n\n                     Table 1.1: Trigonometric \u201csine\u201d function.\n           Angle (o)sin(angle)   wave   Angle (o)sin(angle)   wave\n                  0      0.0000   zero       180      0.0000   zero\n                 15      0.2588     +        195     -0.2588      -\n                 30      0.5000     +        210     -0.5000      -\n                 45      0.7071     +        225     -0.7071      -\n                 60      0.8660     +        240     -0.8660      -\n                 75      0.9659     +        255     -0.9659      -\n                 90      1.0000+peak         270     -1.0000  -peak\n                105      0.9659     +        285     -0.9659      -\n                120      0.8660     +        300     -0.8660      -\n                135      0.7071     +        315     -0.7071      -",
+    "score": 0.5159245729446411
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:882",
+    "page_number": 312,
+    "text": "10.3.     PHASE ROTATION                                                                                                                  303\n\n                                                       phase sequence:\n                                                1-  2  -3   - 1 - 2 - 3 - 1 - 2 - 3\n                                    1              2            3\n\n                                                         TIME\n                            Figure 10.18: Clockwise rotation phase sequence: 1-2-3.\n\n\n                                                       phase sequence:\n                                              3 - 2 - 1 -    3 -  2-  1  -3 - 2 - 1\n                                      3            2            1\n\n                                                         TIME\n                       Figure 10.19: Counterclockwise rotation phase sequence: 3-2-1.",
+    "score": 0.4652518332004547
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1213",
+    "page_number": 428,
+    "text": "is up to synchronous speed, as the sine wave changes to positive\nin Figure 13.7 (1), the lower north coil pushes the north rotor pole, while the upper south coil\nattracts that rotor north pole. In a similar manner the rotor south pole is repelled by the upper\nsouth coil and attracted to the lower north coil. By the time that the sine wave reaches a peak\nat (2), the torque holding the north pole of the rotor up is at a maximum. This torque decreases\nas the sine wave decreases to 0 VDC at (3) with the torque at a minimum.\n   As the sine wave changes to negative between (3&4), the lower south coil pushes the south\nrotor pole, while attracting rotor north rotor pole. In a similar manner the rotor north pole\nis repelled by the upper north coil and attracted to the lower south coil. At (4) the sinewave\nreaches a negative peak with holding torque again at a",
+    "score": 0.4593523442745209
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:59",
+    "page_number": 17,
+    "text": "9\n\n                           one wave cycle\n\n\n\n                 0         90      180       270       360       90       180      270       360\n                                                        (0)                                   (0)\n                                                        one wave cycle\n\n                           Alternator shaft\n                           position (degrees)\n\n                 Figure 1.9: Alternator voltage as function of shaft position (time).\n\n   Since the horizontal axis of this graph can mark the passage of time as well as shaft position\nin degrees, the dimension marked for one cycle is often measured in a unit of time, most often\nseconds or fractions of a second. When expressed as a measurement, this is often called the\nperiod of a wave. The period of a wave in degrees is always 360, but the amount of time one\nperiod occupies depends on the rate voltage oscillates back and forth.\n   A more popular measure for describing the alternating rate of an AC voltage or current\nwave than period is the rate of that back-and-forth oscillation. This is called frequency. The\nmodern unit for frequency is the Hertz (abbreviated Hz), which represents the number of wave\ncycles completed during",
+    "score": 0.4532318115234375
+  }
+]

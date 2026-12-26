@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1286",
+    "page_number": 450,
+    "text": "many as \ufb01ve phases.\n    The stator teeth on the 8-poles correspond to the 48-rotor teeth, except for missing teeth in\nthe space between the poles. Thus, one pole of the rotor, say the south pole, may align with the\nstator in 48 distinct positions. However, the teeth of the south pole are offset from the north\nteeth by half a tooth. Therefore, the rotor may align with the stator in 96 distinct positions.\nThis half tooth offset shows in the rotor pole detail above, or Figure 13.30.\n    As if this were not complicated enough, the stator main poles are divided into two phases\n(\u03c6-1, \u03c6-2). These stator phases are offset from one another by one-quarter of a tooth. This\ndetail is only discernable on the schematic diagrams below. The result is that the rotor moves\nin steps of a quarter of a tooth when the phases are alternately energized. In other words, the",
+    "score": 0.4970228672027588
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:144",
+    "page_number": 47,
+    "text": "38                                                       CHAPTER 2. COMPLEX NUMBERS\n\n   Standard orientation for vector angles in AC circuit calculations de\ufb01nes 0o as being to the\nright (horizontal), making 90o straight up, 180o to the left, and 270o straight down. Please note\nthat vectors angled \u201cdown\u201d can have angles represented in polar form as positive numbers in\nexcess of 180, or negative numbers less than 180. For example, a vector angled     270o (straight\ndown) can also be said to have an angle of -90o. (Figure 2.20) The above vector on the right\n(7.81  230.19o) can also be denoted as 7.81    -129.81o.\n\n                                    The vector \"compass\"\n\n                                                90o\n\n\n\n                         180o                                        0o\n\n\n\n                                               270o (-90o)\n\n                               Figure 2.20: The vector compass\n\n   Rectangular form, on the other hand, is where a complex number is denoted by its re-\nspective horizontal and vertical components. In essence, the angled vector is taken to be the",
+    "score": 0.45327228307724
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1325",
+    "page_number": 463,
+    "text": "o apart in space, and fed with corresponding\n120o phased currents will also produce a rotating magnetic \ufb01eld.\n         As the 90o phased sinewaves, Figure 13.56, progress from points (a) through (d), the mag-\nnetic \ufb01eld rotates counterclockwise (\ufb01gures a-d) as follows:\n\n        \u2022 (a) \u03c6-1 maximum, \u03c6-2 zero\n\n        \u2022 (a\u2019) \u03c6-1 70%, \u03c6-2 70%\n\n        \u2022 (b) \u03c6-1 zero, \u03c6-2 maximum\n\n        \u2022 (c) \u03c6-1 maximum negative, \u03c6-2 zero\n\n        \u2022 (d) \u03c6-1 zero, \u03c6-2 maximum negative\n\nMotor speed\n\nThe rotation rate of a stator rotating magnetic \ufb01eld is related to the number of pole pairs per\nstator phase. The \u201cfull speed\u201d Figure 13.57 has a total of six poles or three pole-pairs and three\nphases. However,there is but one pole pair per",
+    "score": 0.4349222183227539
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1213",
+    "page_number": 428,
+    "text": "is up to synchronous speed, as the sine wave changes to positive\nin Figure 13.7 (1), the lower north coil pushes the north rotor pole, while the upper south coil\nattracts that rotor north pole. In a similar manner the rotor south pole is repelled by the upper\nsouth coil and attracted to the lower north coil. By the time that the sine wave reaches a peak\nat (2), the torque holding the north pole of the rotor up is at a maximum. This torque decreases\nas the sine wave decreases to 0 VDC at (3) with the torque at a minimum.\n   As the sine wave changes to negative between (3&4), the lower south coil pushes the south\nrotor pole, while attracting rotor north rotor pole. In a similar manner the rotor north pole\nis repelled by the upper north coil and attracted to the lower south coil. At (4) the sinewave\nreaches a negative peak with holding torque again at a",
+    "score": 0.4321051239967346
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1214",
+    "page_number": 428,
+    "text": "similar manner the rotor north pole\nis repelled by the upper north coil and attracted to the lower south coil. At (4) the sinewave\nreaches a negative peak with holding torque again at a maximum. As the sine wave changes\nfrom negative to 0 VDC to positive, The process repeats for a new cycle of sine wave.\n   Note, the above \ufb01gure illustrates the rotor position for a no-load condition (\u03b1=0o). In actual\npractice, loading the rotor will cause the rotor to lag the positions shown by angle \u03b1. This\nangle increases with loading until the maximum motor torque is reached at \u03b1=90o electrical.\nSynchronization and torque are lost beyond this angle.\n   The current in the coils of a single phase synchronous motor pulsates while alternating",
+    "score": 0.4319676458835602
+  }
+]

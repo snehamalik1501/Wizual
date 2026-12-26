@@ -1,0 +1,73 @@
+{
+  "unconfirmed_reserves_usd": 0.0,
+  "by_mode": {
+    "image": {
+      "n": 56,
+      "median_ms": 1981.3525,
+      "p95_ms": 4679.022999999999,
+      "correct": {
+        "sum": 39,
+        "graded": 47
+      },
+      "correct_refusal": {
+        "sum": 9,
+        "graded": 9
+      },
+      "unsupported_claims": {
+        "sum": 0,
+        "graded": 5
+      },
+      "citations": {
+        "supported": 0,
+        "checked": 37
+      }
+    },
+    "retrieval": {
+      "n": 56,
+      "median_ms": 1728.3825,
+      "p95_ms": 4311.921249999999,
+      "correct": {
+        "sum": 43,
+        "graded": 47
+      },
+      "correct_refusal": {
+        "sum": 9,
+        "graded": 9
+      },
+      "unsupported_claims": {
+        "sum": 0,
+        "graded": 5
+      },
+      "citations": {
+        "supported": 28,
+        "checked": 59
+      }
+    },
+    "history": {
+      "n": 6,
+      "median_ms": 1658.5415,
+      "p95_ms": 1802.5987499999999,
+      "correct": {
+        "sum": 5,
+        "graded": 6
+      },
+      "correct_refusal": {
+        "sum": 0,
+        "graded": 0
+      },
+      "unsupported_claims": {
+        "sum": 0,
+        "graded": 1
+      },
+      "citations": {
+        "supported": 2,
+        "checked": 5
+      }
+    }
+  },
+  "review_harm": [
+    "SEMI-16"
+  ],
+  "estimated_usd": 0.0,
+  "projected_126_usd": 0.0
+}

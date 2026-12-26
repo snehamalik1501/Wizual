@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:42",
+    "page_number": 11,
+    "text": "#1                                                                                 Step #2\n                                                         S\n                                                                                                                                        N                S\n                                                         N\n                                                                                                                     +                                                       -\n                                                 no current!                                                                         I                              I\n                                                      Load                                                                                   Load\n\n                                                   Step #3                                                                               Step #4\n                                                         N\n                                                                                                                                      S                 N\n                                                         S\n\n                                                                                                                    -                                                       +\n                                                 no current!\n                                                                                                                               I                          I\n                                                      Load                                                                                  Load\n\n                                                                   Figure 1.2: Alternator operation",
+    "score": 0.4802302420139313
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:875",
+    "page_number": 309,
+    "text": "by three sets of wire windings, each set spaced 120o apart around the circum-\nference of the machine as in Figure 10.15.\n   Together, the six \u201cpole\u201d windings of a three-phase alternator are connected to comprise three\nwinding pairs, each pair producing AC voltage with a phase angle 120o shifted from either of\nthe other two winding pairs. The interconnections between pairs of windings (as shown for the\nsingle-phase alternator: the jumper wire between windings 1a and 1b) have been omitted from\nthe three-phase alternator drawing for simplicity.\n   In our example circuit, we showed the three voltage sources connected together in a \u201cY\u201d\ncon\ufb01guration (sometimes called the \u201cstar\u201d con\ufb01guration), with one lead of each source tied to",
+    "score": 0.4740312397480011
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:876",
+    "page_number": 310,
+    "text": "10.2.  THREE-PHASE POWER SYSTEMS                                                            301\n\n                                                      Three-phase alternator (b)\n\n                                                          winding  winding\n                   Single-phase alternator (a)\n                                                           2a       3a\n                           S\n                                                                S\n               winding              winding\n                                                   winding               winding\n                1a                    1b\n                                                     1a                   1b\n\n                           N\n                                                   winding      N         winding\n                                                    3b                     2b\n\n\n            Figure 10.15: (a) Single-phase alternator, (b) Three-phase alternator.\n\na common point (the node where we attached the \u201cneutral\u201d conductor). The common way to\ndepict this connection scheme is to draw the windings in the shape of a \u201cY\u201d like Figure 10.16.\n\n\n                                                 +\n                                   +\n                                             -     120 V\n                               120 V\n                                \u2220 0o    -         \u2220 120o\n                                             -\n                                               120 V\n                                              \u2220 240o\n                                             +\n\n\n                         Figure 10.16: Alternator \u201dY\u201d con\ufb01guration.\n\n   The \u201cY\u201d con\ufb01guration is not the only option open to us, but it is probably the easiest to\nunderstand at \ufb01rst. More to come on this subject later in the chapter.\n\n   \u2022 REVIEW:\n\n   \u2022 A single-phase power",
+    "score": 0.4668034315109253
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:207",
+    "page_number": 70,
+    "text": "circle, just as\nthere are 360o in a full circle. If the alternator producing the AC is a double-pole unit, it will\nproduce one cycle for every full turn of shaft rotation, which is every 2\u03c0 radians, or 360o. If\nthis constant of 2\u03c0 is multiplied by frequency in Hertz (cycles per second), the result will be a\n\ufb01gure in radians per second, known as the angular velocity of the AC system.\n   Angular velocity may be represented by the expression 2\u03c0f, or it may be represented by its\nown symbol, the lower-case Greek letter Omega, which appears similar to our Roman lower-\ncase \u201cw\u201d: \u03c9. Thus, the reactance formula XL = 2\u03c0fL could also be written as XL = \u03c9L.",
+    "score": 0.4522288143634796
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1312",
+    "page_number": 458,
+    "text": "of coils is connected to AC shifted in time by 90o in\nthe case of a 2-phase motor. In Tesla\u2019s time, the source of the two phases of AC was a 2-phase\nalternator.\n   The stator in Figure 13.48 has salient, obvious protruding poles, as used on Tesla\u2019s early\ninduction motor. This design is used to this day for sub-fractional horsepower motors (<50\nwatts). However, for larger motors less torque pulsation and higher ef\ufb01ciency results if the\ncoils are embedded into slots cut into the stator laminations. (Figure 13.49)\n   The stator laminations are thin insulated rings with slots punched from sheets of electrical\ngrade steel. A stack of these is secured by end screws, which may also hold the end housings.",
+    "score": 0.40597373247146606
+  }
+]

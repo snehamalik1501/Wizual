@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:62",
+    "page_number": 15,
+    "text": ", or current out / current in), gain is naturally a unitless\nmeasurement. Mathematically, gain is symbolized by the capital letter \u201cA\u201d.\n    For example, if an ampli\ufb01er takes in an AC voltage signal measuring 2 volts RMS and\noutputs an AC voltage of 30 volts RMS, it has an AC voltage gain of 30 divided by 2, or 15:\n            Voutput\n     AV =\n             Vinput\n\n     AV =   30 V\n             2 V\n     AV = 15\n    Correspondingly, if we know the gain of an ampli\ufb01er and the magnitude of the input signal,\nwe can calculate the magnitude of the output. For example, if an ampli\ufb01er with an AC current",
+    "score": 0.5511945486068726
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:61",
+    "page_number": 15,
+    "text": "device controlling the driver\u2019s \u201cinput signal\u201d is a\nhydraulic valve shuttling \ufb02uid power from a pump attached to the engine to a hydraulic piston\nassisting wheel motion. If the engine stops running, the ampli\ufb01cation system fails to amplify\nthe driver\u2019s arm power and the car becomes very dif\ufb01cult to turn.\n\n1.4       Ampli\ufb01er gain\nBecause ampli\ufb01ers have the ability to increase the magnitude of an input signal, it is useful to\nbe able to rate an ampli\ufb01er\u2019s amplifying ability in terms of an output/input ratio. The technical\nterm for an ampli\ufb01er\u2019s output/input magnitude ratio is gain. As a ratio of equal units (power\nout / power in, voltage out / voltage in, or current out / current in), gain is naturally a unitless\nmeasurement. Mathematically, gain is symbolized by the capital letter \u201cA\u201d.\n    For example, if an ampli\ufb01",
+    "score": 0.5278156995773315
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:73",
+    "page_number": 19,
+    "text": "10                                                                                   CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\nof representing the gain of each ampli\ufb01er, and of the system altogether. (Figure 1.7)\n\n                                                                                  AP(Bel) = log AP(ratio)\n                                                               AP(Bel) = log 3                                    AP(Bel) = log 5\n\n                                                                 Amplifier                                           Amplifier\n                    Input signal                                 gain = 3                                            gain = 5                                     Output signal\n                                                             gain = 0.477 B                                      gain = 0.699 B\n\n                                                                              Overall gain = (3)(5) = 15\n                                                                         Overall gain(Bel) = log 15 = 1.176 B\n\n                        Figure 1.7: Power gain in bels is additive: 0.477 B + 0.699 B = 1.176 B.\n\n       Close inspection of these gain \ufb01gures in the unit of \u201cbel\u201d yields a discovery: they\u2019re additive.\nRatio gain \ufb01gures are multiplicative for staged ampli\ufb01ers, but gains expressed in bels add\nrather than multiply to equal the overall system gain. The \ufb01rst ampli\ufb01er",
+    "score": 0.5008014440536499
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:63",
+    "page_number": 16,
+    "text": "1.4.     AMPLIFIER GAIN                                                                                                                               7\n\ngain of 3.5 is given an AC input signal of 28 mA RMS, the output will be 3.5 times 28 mA, or\n98 mA:\n\n      Ioutput = (AI)(Iinput)\n\n      Ioutput = (3.5)(28 mA)\n\n      Ioutput = 98 mA\n\n     In the last two examples I speci\ufb01cally identi\ufb01ed the gains and signal magnitudes in terms\nof \u201cAC.\u201d This was intentional, and illustrates an important concept: electronic ampli\ufb01ers often\nrespond differently to AC and DC input signals, and may amplify them to different extents.\nAnother way of saying this is that ampli\ufb01ers often amplify changes or variations in input\nsignal magnitude (AC) at a different ratio than steady input signal magnitudes (DC). The\nspeci\ufb01c reasons for this are too complex to explain at this time, but the fact of the matter is\nworth mentioning.",
+    "score": 0.5007621049880981
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:760",
+    "page_number": 207,
+    "text": "\u2126in Figure 4.36 load instead of an 8 \u2126   load.\n\n   This time the output voltage waveform in Figure 4.36 is signi\ufb01cantly greater in amplitude\nthan the input waveform. Looking closely, we can see that the output waveform crests between\n0 and about 9 volts: approximately 3 times the amplitude of the input voltage.\n\n   We can do another computer analysis of this circuit, this time instructing SPICE to analyze\nit from an AC point of view, giving us peak voltage \ufb01gures for input and output instead of a\ntime-based plot of the waveforms. (Table 4.2)\n\n   Peak voltage measurements of input and output show an input of 1.5 volts and an output\nof 4.418 volts. This gives us a voltage gain ratio of 2.9453 (4.418 V / 1.5 V), or 9.3827 dB.",
+    "score": 0.4982907474040985
+  }
+]

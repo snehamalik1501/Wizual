@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:205",
+    "page_number": 55,
+    "text": "46                                                                               CHAPTER 2. SOLID-STATE DEVICE THEORY\n\nclouds, or bonding. Figure 2.18 (b) is one fourth of the volume of the diamond crystal structure\nunit cell shown in Figure 2.19 at the origin. The bonds are particularly strong in diamond,\ndecreasing in strength going down group IV to silicon, and germanium. Silicon and germanium\nboth form crystals with a diamond structure.\n\n\n\n\n\n\n                                              (a)                                   (b)\n\n        Figure 2.18: (a) Tetrahedral bonding of Si atom. (b) leads to 1/4 of the cubic unit cell\n\n     The diamond unit cell is the basic crystal building block. Figure 2.19 shows four atoms\n(dark) bonded to four others within the volume of the cell. This is equivalent to placing one\nof Figure 2.18(b) at the origin in Figure 2.19, then placing three more on adjacent faces to \ufb01ll\nthe full cube. Six atoms fall on the middle of each of the six cube faces, showing two bonds.",
+    "score": 0.5723336935043335
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:401",
+    "page_number": 106,
+    "text": ". . . . . . . . . . . 162\n            3.12.13Constant-current diodes . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162\n\n                                              97",
+    "score": 0.5204375982284546
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:253",
+    "page_number": 68,
+    "text": "2.7.   JUNCTION DIODES                                                                                          59\n\n\n\n\n\n                                       Figure 2.31: Crystal detector\n\n                     Anode                               Anode\n                        P+                                 P+\n                                                                                  Anode\n                       N                                   N-\n                                                           N+\n                                                                                 Cathode\n            (a)                               (b)\n                                                                                  (c)         (d)\n                   Cathode                             Cathode\nFigure 2.32: Silicon diode cross-section: (a) point contact diode, (b) junction diode, (c) schematic\nsymbol, (d) small signal diode package.",
+    "score": 0.5108839273452759
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:400",
+    "page_number": 106,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160\n            3.12.10IMPATT diode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160\n            3.12.11Gunn diode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161\n            3.12.12Shockley diode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162\n            3.12.13Constant-current diodes . . . . . . . . . . . . . . . .",
+    "score": 0.49616995453834534
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:1569",
+    "page_number": 490,
+    "text": "13.3.  THE TRIODE                                                                            481\n\n\n\n\n\n\n\n13.3      The triode\nDe Forest\u2019s Audion tube came to be known as the triode tube, because it had three elements:\n\ufb01lament, grid, and plate (just as the \u201ddi\u201d in the name diode refers to two elements, \ufb01lament\nand plate). Later developments in diode tube technology led to the re\ufb01nement of the electron\nemitter: instead of using the \ufb01lament directly as the emissive element, another metal strip\ncalled the cathode could be heated by the \ufb01lament.\n   This re\ufb01nement was necessary in order to avoid some undesired effects of an incandescent\n\ufb01lament as an electron emitter. First, a \ufb01lament experiences a voltage drop along its length,\nas current overcomes the resistance of the \ufb01lament material and dissipates heat energy. This\nmeant that the voltage potential between different points along the length of the",
+    "score": 0.4912974536418915
+  }
+]

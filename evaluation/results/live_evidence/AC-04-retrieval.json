@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:385",
+    "page_number": 128,
+    "text": "is the complement of resistance, there is also a complementary expression\nof reactance, called susceptance. Mathematically, it is equal to 1/X, the reciprocal of reactance.\nLike conductance, it used to be measured in the unit of mhos, but now is measured in Siemens.\nIts mathematical symbol is \u201cB\u201d, unfortunately the same symbol used to represent magnetic\n\ufb02ux density.\n   The terms \u201creactance\u201d and \u201csusceptance\u201d have a certain linguistic logic to them, just like\nresistance and conductance.         While reactance is the measure of how much a circuit reacts\nagainst change in current over time, susceptance is the measure of how much a circuit is\nsusceptible to conducting a changing current.\n   If one were tasked with determining the total effect of several parallel-connected, pure\nreactances, one could convert each reactance (X) to a susceptance (B), then add susceptances\nrather than diminish reactances",
+    "score": 0.5143589973449707
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:262",
+    "page_number": 89,
+    "text": "80                        CHAPTER 3. REACTANCE AND IMPEDANCE \u2013 INDUCTIVE\n\n  Jason Starck (June 2000): HTML document formatting, which led to a much better-\nlooking second edition.",
+    "score": 0.4607948064804077
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:384",
+    "page_number": 128,
+    "text": "circuit, \u201cconductance\u201d represents the ease of which electrons may \ufb02ow. Resistance is the\nmeasure of how much a circuit resists current, while conductance is the measure of how much\na circuit conducts current. Conductance used to be measured in the unit of mhos, or \u201cohms\u201d\nspelled backward. Now, the proper unit of measurement is Siemens. When symbolized in a\nmathematical formula, the proper letter to use for conductance is \u201cG\u201d.\n   Reactive components such as inductors and capacitors oppose the \ufb02ow of electrons with\nrespect to time, rather than with a constant, unchanging friction as resistors do. We call this\ntime-based opposition, reactance, and like resistance we also measure it in the unit of ohms.\n   As conductance is the complement of resistance, there is also a complementary expression\nof reactance, called susceptance. Mathematically, it is equal to 1/X, the reciprocal of reactance.\nLike",
+    "score": 0.454172819852829
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:318",
+    "page_number": 108,
+    "text": "proportion to applied voltage or current, respec-\ntively; but most notably in capacitors and inductors. When alternating current goes through a\npure reactance, a voltage drop is produced that is 90o out of phase with the current. Reactance\nis mathematically symbolized by the letter \u201cX\u201d and is measured in the unit of ohms (\u2126).\n\n                                                               99",
+    "score": 0.45394670963287354
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:212",
+    "page_number": 72,
+    "text": "bene\ufb01cial\nto represent any component\u2019s opposition to current in terms of complex numbers rather than\nscalar quantities of resistance and reactance.\n\n   \u2022 REVIEW:\n   \u2022 Inductive reactance is the opposition that an inductor offers to alternating current due\n      to its phase-shifted storage and release of energy in its magnetic \ufb01eld.           Reactance is\n      symbolized by the capital letter \u201cX\u201d and is measured in ohms just like resistance (R).\n\n   \u2022 Inductive reactance can be calculated using this formula: XL = 2\u03c0fL\n   \u2022 The angular velocity of an AC circuit is another way of expressing its frequency, in units\n      of electrical radians per second instead of cycles per second. It is symbolized by the lower-\n      case Greek letter \u201comega,\u201d or \u03c9.",
+    "score": 0.4331744611263275
+  }
+]
