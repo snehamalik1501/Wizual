@@ -1,0 +1,8 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "size": 200,
+  "overlap": 40,
+  "top_k": 5,
+  "threshold": 0.43626222014427185
+}

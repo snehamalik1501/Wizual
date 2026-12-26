@@ -1,0 +1,85 @@
+{
+  "id": 4,
+  "question": "When does the lamp glow in the diode operation example?",
+  "reference": "When the diode permits current",
+  "page": 42,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1520,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1015
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:111",
+      "page_number": 34,
+      "text": "of the circuit is broken at any point,\nelectron \ufb02ow stops throughout the entire circuit. With a lamp in place, this means that it will\nstop glowing:\n\n\n\n                            no flow!               no flow!\n                                        (break)\n                                    -              +\n                                        voltage\n                            -\n                                         drop\n                   Battery                                     Electric lamp\n                                                               (not glowing)\n                            +\n\n\n                                       no flow!\n\n   As before, with no \ufb02ow of electrons, the entire potential (voltage) of the battery is available\nacross the break, waiting for the opportunity of a connection to bridge across that break and\npermit electron \ufb02ow again. This condition is known as an open circuit, where a break in the\ncontinuity of the circuit prevents current throughout. All it takes is a single break in continuity\nto \u201dopen\u201d a circuit. Once any breaks have been connected once again and the continuity of the\ncircuit re-established, it is known as a closed circuit.\n\n   What we see here is the basis for switching lamps on and off by remote switches. Because\nany break in a circuit\u2019s continuity results in current stopping throughout the entire circuit,",
+      "score": 0.5373741388320923
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:110",
+      "page_number": 34,
+      "text": "24                                       CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\nthe \u201dshort circuit\u201d where we had nothing but a wire joining one end of the voltage source\n(battery) to the other.\n\n   When electrons move against the opposition of resistance, \u201dfriction\u201d is generated. Just like\nmechanical friction, the friction produced by electrons \ufb02owing against a resistance manifests\nitself in the form of heat. The concentrated resistance of a lamp\u2019s \ufb01lament results in a relatively\nlarge amount of heat energy dissipated at that \ufb01lament. This heat energy is enough to cause\nthe \ufb01lament to glow white-hot, producing light, whereas the wires connecting the lamp to the\nbattery (which have much lower resistance) hardly even get warm while conducting the same\namount of current.\n\n   As in the case of the short circuit, if the continuity of the circuit is broken at any point,\nelectron \ufb02ow stops throughout the entire circuit. With a lamp in place, this means that it will\nstop glowing:\n\n\n\n                            no flow!               no flow!\n                                        (break",
+      "score": 0.489250510931015
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:132",
+      "page_number": 42,
+      "text": "32                                       CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\n                                       Diode operation\n\n                       +\n                                                        -\n\n                       -\n                                                        +\n\n                      Current permitted                Current prohibited\n   When the diode is facing in the proper direction to permit current, the lamp glows. Other-\nwise, the diode blocks all electron \ufb02ow just like a break in the circuit, and the lamp will not\nglow.\n   If we label the circuit current using conventional \ufb02ow notation, the arrow symbol of the\ndiode makes perfect sense: the triangular arrowhead points in the direction of charge \ufb02ow,\nfrom positive to negative:\n                                     Current shown using\n                                  conventional flow notation\n\n                                       +\n\n                                       -\n\n   On the other hand, if we use electron \ufb02ow notation to show the true direction of electron\ntravel around the circuit, the diode\u2019s arrow symbology seems backward:\n                                    Current shown using\n                                    electron flow notation\n\n                                       +\n\n                                       -\n\n   For this reason alone, many people choose to make conventional \ufb02ow their notation of choice\nwhen drawing the direction of charge motion in a circuit. If for no other reason, the symbols\nassociated with semiconductor components like diodes",
+      "score": 0.4854627847671509
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1371",
+      "page_number": 501,
+      "text": "15.3.  FACTORS AFFECTING INDUCTANCE                                                          491\n\n   When the switch is opened, however, it suddenly introduces an extremely high resistance\ninto the circuit (the resistance of the air gap between the contacts). This sudden introduction\nof high resistance into the circuit causes the circuit current to decrease almost instantly. Math-\nematically, the di/dt term will be a very large negative number. Such a rapid change of current\n(from some magnitude to zero in very little time) will induce a very high voltage across the\ninductor, oriented with negative on the left and positive on the right, in an effort to oppose this\ndecrease in current. The voltage produced is usually more than enough to light the neon lamp,\nif only for a brief moment until the current decays to zero:\n                                                Light!\n\n\n                                               -       +\n                                      +\n                                6 V\n                                      -\n\n   For maximum effect, the inductor should be sized as large as possible (at least 1 Henry of\ninductance).\n\n15.3      Factors affecting inductance\nThere",
+      "score": 0.46575063467025757
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:131",
+      "page_number": 41,
+      "text": "the diode. A diode is a one-way \u201dvalve\u201d\nfor electric current, analogous to a check valve for those familiar with plumbing and hydraulic\nsystems. Ideally, a diode provides unimpeded \ufb02ow for current in one direction (little or no\nresistance), but prevents \ufb02ow in the other direction (in\ufb01nite resistance). Its schematic symbol\nlooks like this:\n\n\n                                               Diode\n\n\n\n   Placed within a battery/lamp circuit, its operation is as such:",
+      "score": 0.45740512013435364
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The lamp glows when the diode is oriented to allow current to pass through the circuit.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:132",
+        "page_number": 42,
+        "text": "32                                       CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\n                                       Diode operation\n\n                       +\n                                                        -\n\n                       -\n                                                        +\n\n                      Current permitted                Current prohibited\n   When the diode is facing in the proper direction to permit current, the lamp glows. Other-\nwise, the diode blocks all electron \ufb02ow just like a break in the circuit, and the lamp will not\nglow.\n   If we label the circuit current using conventional \ufb02ow notation, the arrow symbol of the\ndiode makes perfect sense: the triangular arrowhead points in the direction of charge \ufb02ow,\nfrom positive to negative:\n                                     Current shown using\n                                  conventional flow notation\n\n                                       +\n\n                                       -\n\n   On the other hand, if we use electron \ufb02ow notation to show the true direction of electron\ntravel around the circuit, the diode\u2019s arrow symbology seems backward:\n                                    Current shown using\n                                    electron flow notation\n\n                                       +\n\n                                       -\n\n   For this reason alone, many people choose to make conventional \ufb02ow their notation of choice\nwhen drawing the direction of charge motion in a circuit. If for no other reason, the symbols\nassociated with semiconductor components like diodes",
+        "score": 0.4854627847671509
+      }
+    ],
+    "audit": [
+      {
+        "id": "P3",
+        "reason": "exact",
+        "quote": "When the diode is facing in the proper direction to permit current, the lamp glows.",
+        "recovered": false,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:132"
+      }
+    ],
+    "raw": {
+      "observation": "The text describes a diode as a one-way valve in a battery/lamp circuit, where the lamp glows when the diode permits current flow.",
+      "claims": [
+        {
+          "id": "P3",
+          "quote": "When the diode is facing in the proper direction to permit current, the lamp glows.",
+          "text": "The lamp glows when the diode is oriented to allow current to pass through the circuit."
+        }
+      ]
+    }
+  }
+}

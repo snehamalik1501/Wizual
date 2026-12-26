@@ -1,0 +1,24 @@
+{
+  "imports_s": 9.524719599983655,
+  "books": {
+    "DIGI": {
+      "passages": 1397,
+      "initial_index_s": 69.16457249992527,
+      "existing_document": false,
+      "reload_ms": 11.430799961090088,
+      "reload_writes": 0
+    },
+    "REF": {
+      "passages": 514,
+      "initial_index_s": 26.891386999981478,
+      "existing_document": false,
+      "reload_ms": 2.372699906118214,
+      "reload_writes": 0
+    }
+  },
+  "threads": 4,
+  "dense_ready_s": 21.969576700008474,
+  "both_models_ready_s": 22.21364930004347,
+  "peak_working_set_mib": 797.75390625,
+  "elapsed_s": 215.17889600002673
+}

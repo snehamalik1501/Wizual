@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:449",
+    "page_number": 120,
+    "text": "ti\ufb01er\n\n   Another, more popular full-wave recti\ufb01er design exists, and it is built around a four-diode\nbridge con\ufb01guration. For obvious reasons, this design is called a full-wave bridge. (Figure 3.20)\n\n\n                            AC\n                          voltage\n                           source                               +\n                                                                 Load\n                                                                -\n\n                            Figure 3.20: Full-wave bridge recti\ufb01er.\n\n   Current directions for the full-wave bridge recti\ufb01er circuit are as shown in Figure 3.21 for\npositive half-cycle and Figure 3.22 for negative half-cycles of the AC source waveform. Note\nthat regardless of the polarity of the input, the current \ufb02ows in the same direction through\nthe load. That is, the negative half-cycle of source is a positive half-cycle at the load. The\ncurrent \ufb02ow is through two diodes in series for both polarities. Thus, two diode drops of the\nsource voltage are lost (0.7\u00b72=1.4 V for Si",
+    "score": 0.5991848707199097
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:451",
+    "page_number": 121,
+    "text": "112                                                CHAPTER 3. DIODES AND RECTIFIERS\n\n\n                                 +\n                                 -                           +\n                                                              -\n\n        Figure 3.21: Full-wave bridge recti\ufb01er: Electron \ufb02ow for positive half-cycles.\n\n\n                                 -\n                                 +\n                                                             +\n                                                              -\n\n        Figure 3.22: Full-wave bridge recti\ufb01er: Electron \ufb02ow for negative half=cycles.\n\n\n                             AC\n                           voltage\n                            source\n                                                                +\n                                                                 Load\n                                                                -\n             Figure 3.23: Alternative layout style for Full-wave bridge recti\ufb01er.",
+    "score": 0.5674639344215393
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:446",
+    "page_number": 119,
+    "text": "110                                                          CHAPTER 3. DIODES AND RECTIFIERS\n\n\n                               AC\n                                                                         +\n                             voltage\n                              source                                      Load\n                                                                         -\n\n                        Figure 3.16: Full-wave recti\ufb01er, center-tapped design.\n\ntime, only the top diode is conducting; the bottom diode is blocking current, and the load \u201csees\u201d\nthe \ufb01rst half of the sine wave, positive on top and negative on bottom. Only the top half of the\ntransformer\u2019s secondary winding carries current during this half-cycle as in Figure 3.17.\n\n                                       +               +\n                                                                          +\n                                       -               -\n                                                                          -\n\nFigure 3.17: Full-wave center-tap recti\ufb01er: Top half of secondary winding conducts during\npositive half-cycle of input, delivering positive half-cycle to load..\n\n    During the next half-cycle, the AC polarity reverses. Now, the other diode and the other half\nof the transformer\u2019s secondary winding carry current while the portions of the circuit formerly\ncarrying current during the last half-cycle sit idle.",
+    "score": 0.5637378692626953
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:445",
+    "page_number": 118,
+    "text": "application.\n    If we need to rectify AC power to obtain the full use of both half-cycles of the sine wave,\na different recti\ufb01er circuit con\ufb01guration must be used. Such a circuit is called a full-wave\nrecti\ufb01er. One kind of full-wave recti\ufb01er, called the center-tap design, uses a transformer with a\ncenter-tapped secondary winding and two diodes, as in Figure 3.16.\n    This circuit\u2019s operation is easily understood one half-cycle at a time. Consider the \ufb01rst half-\ncycle, when the source voltage polarity is positive (+) on top and negative (-) on bottom. At this",
+    "score": 0.5311489105224609
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:452",
+    "page_number": 122,
+    "text": "3.4.RECTIFIER CIRCUITS                                                                       113\n\n   One advantage of remembering this layout for a bridge recti\ufb01er circuit is that it expands\neasily into a polyphase version in Figure 3.24.\n\n\n                    3-phase\n                  AC source                                              +\n                                                                           Load\n                                                                         -\n\n                  Figure 3.24: Three-phase full-wave bridge recti\ufb01er circuit.\n   Each three-phase line connects between a pair of diodes: one to route power to the positive\n(+) side of the load, and the other to route power to the negative (-) side of the load. Polyphase\nsystems with more than three phases are easily accommodated into a bridge recti\ufb01er scheme.\nTake for instance the six-phase bridge recti\ufb01er circuit in Figure 3.25.\n\n\n                 6-phase\n                AC source\n\n                                                                           +\n                                                                             Load\n                                                                           -\n\n\n                   Figure 3.25: Six-phase full-wave bridge recti\ufb01er circuit.\n   When polyphase AC is recti\ufb01ed, the phase-shifted pulses overlap each other to produce a",
+    "score": 0.5219129323959351
+  }
+]

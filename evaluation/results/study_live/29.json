@@ -1,0 +1,56 @@
+{
+  "id": 29,
+  "category": "compare",
+  "question": "Compare the spare battery counts on pages 2 and 6. Give both counts.",
+  "expected": [
+    2,
+    6
+  ],
+  "tools": [
+    {
+      "name": "compare_sections",
+      "args": {
+        "first_page": 2,
+        "second_page": 6
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 535,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 39438
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 839,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 671
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Birch station stores 36 spare batteries.\n\nTextbook [2] \u00b7 The Fern station stores 61 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:2",
+        "page_number": 2,
+        "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:6",
+        "page_number": 6,
+        "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

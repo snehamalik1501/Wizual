@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:67",
+    "page_number": 19,
+    "text": "for the \ufb01rst A sharp (233.08\nHz) and the next A sharp (466.16 Hz), and for all note pairs found in the table.\n    Audibly, two notes whose frequencies are exactly double each other sound remarkably sim-\nilar. This similarity in sound is musically recognized, the shortest span on a musical scale\nseparating such note pairs being called an octave. Following this rule, the next highest \u201cA\u201d\nnote (one octave above 440 Hz) will be 880 Hz, the next lowest \u201cA\u201d (one octave below 220 Hz)\nwill be 110 Hz. A view of a piano keyboard helps to put this scale into perspective: Figure 1.12\n    As you can see, one octave is equal to seven white keys\u2019 worth of distance on a piano key-\nboard. The familiar musical mnemonic (doe-ray-mee-fah-so-lah-tee) \u2013 yes, the same pattern\nimmortalized in the whimsical Rodgers",
+    "score": 0.6393664479255676
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:474",
+    "page_number": 165,
+    "text": "sine wave at a single frequency. If\nthe sound wave is a chord or other harmony of several notes, the resulting voltage waveform\nproduced by the microphone will consist of those frequencies mixed together. Very few natural\nsounds consist of single, pure sine wave vibrations but rather are a mix of different frequency\nvibrations at different amplitudes.\n   Musical chords are produced by blending one frequency with other frequencies of particular\nfractional multiples of the \ufb01rst. However, investigating a little further, we \ufb01nd that even a\nsingle piano note (produced by a plucked string) consists of one predominant frequency mixed\nwith several other frequencies, each frequency a whole-number multiple of the \ufb01rst (called\nharmonics, while the \ufb01rst frequency is called the fundamental). An illustration of these terms\nis shown in Table 7.1 with a fundamental frequency of 1000 Hz (an arbitrary \ufb01gure chosen for\nthis example).\n   Sometimes the term \u201covertone\u201d is used to describe the harmonic frequency produced by\na musical instrument.",
+    "score": 0.6097756624221802
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:66",
+    "page_number": 19,
+    "text": "F# or Gb                       369.99\n                     G                                  G                           392.00\n                     G sharp (or A flat)             G# or Ab                       415.30\n                     A                                  A                           440.00\n                     A sharp (or B flat)             A# or Bb                       466.16\n                     B                                   B                          493.88\n                     C                                   C1                         523.25\n\n           Figure 1.11: The frequency in Hertz (Hz) is shown for various musical notes.\n\n    Astute observers will notice that all notes on the table bearing the same letter designation\nare related by a frequency ratio of 2:1. For example, the \ufb01rst frequency shown (designated with\nthe letter \u201cA\u201d) is 220 Hz. The next highest \u201cA\u201d note has a frequency of 440 Hz \u2013 exactly twice as\nmany sound wave cycles per second. The same 2:1 ratio holds true for the \ufb01rst A sharp (233.08\nHz) and the next A sharp (466.16 Hz), and for all note pairs found in the table.\n    Audibly, two notes",
+    "score": 0.5831400156021118
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:532",
+    "page_number": 187,
+    "text": "178                                        CHAPTER 7. MIXED-FREQUENCY AC SIGNALS\n\n\n\n\n\n\n\n\n\n                     Figure 7.26: Spectrum analyzer display: three tones.\n\n\u201cvoice\u201d was chosen for the \ufb01rst demonstrations because it most closely resembled a pure sine\nwave (a single frequency on the spectrum analyzer display). Other musical instrument \u201cvoices\u201d\nare not as simple as this one, though. In fact, the unique tone produced by any instrument is a\nfunction of its waveshape (or spectrum of frequencies). For example, let\u2019s view the signal for a\ntrumpet tone: (Figure 7.27)\n   The fundamental frequency of this tone is the same as in the \ufb01rst pan\ufb02ute example: 523.25\nHz, one octave above \u201cmiddle C.\u201d The waveform itself is far from a pure and simple sine-\nwave form. Knowing that any repeating, non-sinusoidal waveform is equivalent to a series of\nsinusoidal waveforms at different amplitudes and frequencies, we should expect to see",
+    "score": 0.5430978536605835
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:534",
+    "page_number": 187,
+    "text": "the accordion) on the keyboard, we obtain a simi-\nlarly complex oscilloscope (time-domain) plot (Figure 7.29) and spectrum analyzer (frequency-\ndomain) display: (Figure 7.30)\n   Note the differences in relative harmonic amplitudes (peak heights) on the spectrum dis-\nplays for trumpet and accordion. Both instrument tones contain harmonics all the way from\n1st (fundamental) to 6th (and beyond!), but the proportions aren\u2019t the same. Each instrument\nhas a unique harmonic \u201csignature\u201d to its tone. Bear in mind that all this complexity is in ref-\nerence to a single note played with these two instrument \u201cvoices.\u201d Multiple notes played on an",
+    "score": 0.5330795645713806
+  }
+]

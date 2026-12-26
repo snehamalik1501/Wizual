@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:205",
+    "page_number": 55,
+    "text": "46                                                                               CHAPTER 2. SOLID-STATE DEVICE THEORY\n\nclouds, or bonding. Figure 2.18 (b) is one fourth of the volume of the diamond crystal structure\nunit cell shown in Figure 2.19 at the origin. The bonds are particularly strong in diamond,\ndecreasing in strength going down group IV to silicon, and germanium. Silicon and germanium\nboth form crystals with a diamond structure.\n\n\n\n\n\n\n                                              (a)                                   (b)\n\n        Figure 2.18: (a) Tetrahedral bonding of Si atom. (b) leads to 1/4 of the cubic unit cell\n\n     The diamond unit cell is the basic crystal building block. Figure 2.19 shows four atoms\n(dark) bonded to four others within the volume of the cell. This is equivalent to placing one\nof Figure 2.18(b) at the origin in Figure 2.19, then placing three more on adjacent faces to \ufb01ll\nthe full cube. Six atoms fall on the middle of each of the six cube faces, showing two bonds.",
+    "score": 0.6838929653167725
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:203",
+    "page_number": 53,
+    "text": "four\nadjacent atoms. (Figure 2.18(a) ). Group 14 elements have four outer electrons: two in a spher-\nical s-orbital and two in p-orbitals. One of the p-orbitals is unoccupied. The three p-orbitals\nhybridize with the s-orbital to form four sp3 molecular orbitals. These four electron clouds re-\npel one another to equidistant tetrahedral spacing about the Si atom, attracted by the positive\nnucleus as shown in Figure 2.17.\n    Every semiconductor atom, Si, Ge, or C (diamond) is chemically bonded to four other atoms\nby covalent bonds, shared electron bonds. Two electrons may share an orbital if each have\nopposite spin quantum numbers. Thus, an unpaired electron may share an orbital with an\nelectron from another atom. This corresponds to overlapping Figure 2.18(a) of the electron",
+    "score": 0.6403871178627014
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:206",
+    "page_number": 55,
+    "text": "the origin in Figure 2.19, then placing three more on adjacent faces to \ufb01ll\nthe full cube. Six atoms fall on the middle of each of the six cube faces, showing two bonds.\nThe other two bonds to adjacent cubes were omitted for clarity. Out of eight cube corners, four\natoms bond to an atom within the cube. Where are the other four atoms bonded? The other\nfour bond to adjacent cubes of the crystal. Keep in mind that even though four corner atoms\nshow no bonds in the cube, all atoms within the crystal are bonded in one giant molecule. A\nsemiconductor crystal is built up from copies of this unit cell.\n     The crystal is effectively one molecule. An atom covalent bonds to four others, which in turn\nbond to four others, and so on. The crystal lattice is relatively stiff resisting deformation. Few\nelectrons free themselves for conduction about the crystal. A property of semiconductors is that\nonce an electron is freed, a positively charged empty space develops which also contributes",
+    "score": 0.5586020946502686
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:207",
+    "page_number": 55,
+    "text": "lattice is relatively stiff resisting deformation. Few\nelectrons free themselves for conduction about the crystal. A property of semiconductors is that\nonce an electron is freed, a positively charged empty space develops which also contributes to\nconduction.\n     \u2022 REVIEW\n     \u2022 Atoms try to form a complete outer, valence, shell of 8-electrons (2-electrons for the inner-\n         most shell). Atoms may donate a few electrons to expose an underlying shell of 8, accept\n         a few electrons to complete a shell, or share electrons to complete a shell.\n     \u2022 Atoms often form ordered arrays of ions or atoms in a rigid structure known as a crystal.\n     \u2022 A neutral atom may form a positive ion by donating an electron.\n     \u2022 A neutral atom may form a negative ion by accepting an electron\n     \u2022 The group IVA semiconductors: C, Si, Ge crystallize into a diamond structure. Each atom\n         in the crystal is part of a giant molecule, bonding to four other atoms.",
+    "score": 0.5303753614425659
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:223",
+    "page_number": 60,
+    "text": "of negative charge carriers within the semiconductor\ncrystal lattice by doping with an electron donor like Phosphorus. Electron donors, also known\nas N-type dopants include elements from group VA of the periodic table: nitrogen, phosphorus,\narsenic, and antimony. Nitrogen and phosphorus are N-type dopants for diamond. Phosphorus,\narsenic, and antimony are used with silicon.\n      The crystal lattice in Figure 2.24 (b) contains atoms having four electrons in the outer\nshell, forming four covalent bonds to adjacent atoms. This is the anticipated crystal lattice.\nThe addition of a phosphorus atom with \ufb01ve electrons in the outer shell introduces an extra\nelectron into the lattice as compared with the silicon atom. The pentavalent impurity forms\nfour covalent bonds to four silicon atoms with four of the \ufb01ve electrons, \ufb01tting into the lattice\nwith one electron left over. Note that this spare electron is not strongly bonded to the lattice as\nthe electrons of normal Si atoms are. It is free to move about the",
+    "score": 0.5066303610801697
+  }
+]

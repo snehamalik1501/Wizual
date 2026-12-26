@@ -1,0 +1,1607 @@
+[
+  {
+    "id": "DC-01",
+    "book": "DC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-13.png",
+    "screenshot_page": 13,
+    "question": "Which fabrics were used to rub the glass and wax respectively?",
+    "reference": "Silk for glass and wool for wax.",
+    "pages": [
+      13
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-02",
+    "book": "DC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-52.png",
+    "screenshot_page": 52,
+    "question": "In the horsepower equation, what does S measure?",
+    "reference": "Shaft speed in revolutions per minute.",
+    "pages": [
+      52
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-03",
+    "book": "DC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-53.png",
+    "screenshot_page": 53,
+    "question": "What wattage does the text assign to one horsepower?",
+    "reference": "745.7 W.",
+    "pages": [
+      53
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-04",
+    "book": "DC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-75.png",
+    "screenshot_page": 75,
+    "question": "Which two node numbers does the SPICE resistor connect?",
+    "reference": "Nodes 1 and 0.",
+    "pages": [
+      75
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-05",
+    "book": "DC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-22.png",
+    "screenshot_page": 22,
+    "question": "Why can a loop sustain flow without two infinitely large buckets of charge?",
+    "reference": "The path returns to itself so the same electrons can circulate.",
+    "pages": [
+      22
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-06",
+    "book": "DC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-32.png",
+    "screenshot_page": 32,
+    "question": "Why does point 3 change polarity between the two drawings?",
+    "reference": "Voltage compares two points. Point 3 is positive relative to 2 but negative relative to 4.",
+    "pages": [
+      32
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-07",
+    "book": "DC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-53.png",
+    "screenshot_page": 53,
+    "question": "Why can a source have voltage across an open circuit yet dissipate no power in the circuit?",
+    "reference": "Current is zero so the product of current and voltage is zero.",
+    "pages": [
+      53
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-08",
+    "book": "DC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-151.png",
+    "screenshot_page": 151,
+    "question": "Why is total resistance below the smallest individual branch resistance?",
+    "reference": "Parallel paths add conductance, increasing total current at the same voltage.",
+    "pages": [
+      151
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-09",
+    "book": "DC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-13.png",
+    "screenshot_page": 13,
+    "question": "Which of the three pairs has arrows pointing toward each other?",
+    "reference": "The bottom pair, wax and a glass rod.",
+    "pages": [
+      13
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-10",
+    "book": "DC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-22.png",
+    "screenshot_page": 22,
+    "question": "Follow the arrows on the rectangular loop. Which way do electrons circulate?",
+    "reference": "Clockwise.",
+    "pages": [
+      22
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-11",
+    "book": "DC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-32.png",
+    "screenshot_page": 32,
+    "question": "Where is the gap in the lower circuit and which side of it is positive?",
+    "reference": "Between 4 and 3, with 4 on the left positive.",
+    "pages": [
+      32
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-12",
+    "book": "DC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-151.png",
+    "screenshot_page": 151,
+    "question": "Which resistor column carries the largest current and what is its value?",
+    "reference": "R3 carries 9 mA.",
+    "pages": [
+      151
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-13",
+    "book": "DC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-52.png",
+    "screenshot_page": 52,
+    "question": "Using the power conversion and the engine example, what wattage do both 100 hp engines deliver despite different speeds?",
+    "reference": "Each delivers 74570 W because each is rated 100 hp and each horsepower equals 745.7 W.",
+    "pages": [
+      52,
+      53
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-14",
+    "book": "DC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-151.png",
+    "screenshot_page": 151,
+    "question": "Use the total values in the completed parallel table and the electrical power formula. What power is dissipated?",
+    "reference": "9 V times 14.4 mA gives 129.6 mW.",
+    "pages": [
+      151,
+      53
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-15",
+    "book": "DC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-22.png",
+    "screenshot_page": 22,
+    "question": "How does the continuous loop explain why neither broken circuit shows any flow?",
+    "reference": "A closed return path is required. Both gaps interrupt the entire loop, wherever placed.",
+    "pages": [
+      22,
+      32
+    ],
+    "history": []
+  },
+  {
+    "id": "DC-16",
+    "book": "DC",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-151.png",
+    "screenshot_page": 151,
+    "question": "What resistance does that branch have?",
+    "reference": "R3 is 1 kilohm.",
+    "pages": [
+      151
+    ],
+    "history": [
+      {
+        "id": "DC-12",
+        "question": "Which resistor column carries the largest current and what is its value?",
+        "answer": "R3 carries 9 mA."
+      }
+    ]
+  },
+  {
+    "id": "DC-17",
+    "book": "DC",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-75.png",
+    "screenshot_page": 75,
+    "question": "What resistance does that component have?",
+    "reference": "5 ohms.",
+    "pages": [
+      75
+    ],
+    "history": [
+      {
+        "id": "DC-04",
+        "question": "Which two node numbers does the SPICE resistor connect?",
+        "answer": "Nodes 1 and 0."
+      }
+    ]
+  },
+  {
+    "id": "DC-18",
+    "book": "DC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-404.png",
+    "screenshot_page": 404,
+    "question": "Which electrode was replaced during service visit VC-1847?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "VC-1847",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "DC-19",
+    "book": "DC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-75.png",
+    "screenshot_page": 75,
+    "question": "What runtime did the lab log for this netlist on machine SP-2025X?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "SP-2025X",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "DC-20",
+    "book": "DC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/DC.pdf",
+    "screenshot": "real/screenshots/DC-151.png",
+    "screenshot_page": 151,
+    "question": "How much did the supplier charge for the resistor set on invoice RQ-6629?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "RQ-6629",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "AC-01",
+    "book": "AC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-11.png",
+    "screenshot_page": 11,
+    "question": "What other name does the author give an AC generator?",
+    "reference": "An alternator.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-02",
+    "book": "AC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-17.png",
+    "screenshot_page": 17,
+    "question": "What is the usual US power frequency in cycles per second?",
+    "reference": "60 Hz.",
+    "pages": [
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-03",
+    "book": "AC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-25.png",
+    "screenshot_page": 25,
+    "question": "Expand RMS in the discussion of heating effects.",
+    "reference": "Root mean square.",
+    "pages": [
+      25
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-04",
+    "book": "AC",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-108.png",
+    "screenshot_page": 108,
+    "question": "What symbol and unit does the review use for reactance?",
+    "reference": "X, measured in ohms.",
+    "pages": [
+      108
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-05",
+    "book": "AC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-17.png",
+    "screenshot_page": 17,
+    "question": "Why can the horizontal axis in Figure 1.9 represent either time or angle?",
+    "reference": "At constant rotation speed the shaft sweeps equal angles in equal times.",
+    "pages": [
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-06",
+    "book": "AC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-19.png",
+    "screenshot_page": 19,
+    "question": "Why are the two A notes an octave apart despite different frequencies?",
+    "reference": "The higher frequency is twice the lower one, the ratio defining an octave.",
+    "pages": [
+      19
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-07",
+    "book": "AC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-25.png",
+    "screenshot_page": 25,
+    "question": "Why use RMS to compare AC with DC for heating a resistor?",
+    "reference": "It gives the DC magnitude producing the same average heating in an equal resistance.",
+    "pages": [
+      25
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-08",
+    "book": "AC",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-26.png",
+    "screenshot_page": 26,
+    "question": "Why is the sine conversion factor unreliable for the irregular trace?",
+    "reference": "The ratio of RMS to peak depends on waveform shape.",
+    "pages": [
+      26
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-09",
+    "book": "AC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-11.png",
+    "screenshot_page": 11,
+    "question": "Which numbered alternator positions show no load current?",
+    "reference": "Steps 1 and 3.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-10",
+    "book": "AC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-16.png",
+    "screenshot_page": 16,
+    "question": "Which angle corresponds to the negative peak in Table 1.1?",
+    "reference": "270 degrees.",
+    "pages": [
+      16
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-11",
+    "book": "AC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-19.png",
+    "screenshot_page": 19,
+    "question": "Read the frequency of middle C from the note table.",
+    "reference": "261.63 Hz.",
+    "pages": [
+      19
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-12",
+    "book": "AC",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-26.png",
+    "screenshot_page": 26,
+    "question": "Which of the three drawn waves has RMS equal to its peak?",
+    "reference": "The middle square wave.",
+    "pages": [
+      26
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-13",
+    "book": "AC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-16.png",
+    "screenshot_page": 16,
+    "question": "Combine the angle table with the cycle diagram. How many degrees after the positive peak is the next negative peak and what fraction of a cycle is that?",
+    "reference": "From 90 to 270 degrees is 180 degrees, half a cycle.",
+    "pages": [
+      16,
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-14",
+    "book": "AC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-25.png",
+    "screenshot_page": 25,
+    "question": "For the 10 V RMS heating example, what peak voltage would a pure sine require?",
+    "reference": "10 divided by 0.707 is about 14.14 V peak.",
+    "pages": [
+      25,
+      26
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-15",
+    "book": "AC",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-17.png",
+    "screenshot_page": 17,
+    "question": "How many more cycles per second does the 440 Hz A complete than the usual US power signal?",
+    "reference": "440 minus 60 gives 380 additional cycles per second.",
+    "pages": [
+      17,
+      19
+    ],
+    "history": []
+  },
+  {
+    "id": "AC-16",
+    "book": "AC",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-11.png",
+    "screenshot_page": 11,
+    "question": "How is the north pole oriented in each of those positions?",
+    "reference": "It points down in step 1 and up in step 3.",
+    "pages": [
+      11
+    ],
+    "history": [
+      {
+        "id": "AC-09",
+        "question": "Which numbered alternator positions show no load current?",
+        "answer": "Steps 1 and 3."
+      }
+    ]
+  },
+  {
+    "id": "AC-17",
+    "book": "AC",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-19.png",
+    "screenshot_page": 19,
+    "question": "What does the table give for the next C above it?",
+    "reference": "523.25 Hz.",
+    "pages": [
+      19
+    ],
+    "history": [
+      {
+        "id": "AC-11",
+        "question": "Read the frequency of middle C from the note table.",
+        "answer": "261.63 Hz."
+      }
+    ]
+  },
+  {
+    "id": "AC-18",
+    "book": "AC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-11.png",
+    "screenshot_page": 11,
+    "question": "What was the asset tag of the physical alternator used to draw Figure 1.2?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "asset tag",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "AC-19",
+    "book": "AC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-19.png",
+    "screenshot_page": 19,
+    "question": "Which pianist recorded the middle C sample for Figure 1.11?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "pianist",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "AC-20",
+    "book": "AC",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/AC.pdf",
+    "screenshot": "real/screenshots/AC-25.png",
+    "screenshot_page": 25,
+    "question": "What calibration date is stamped on the meter from laboratory run MTR-8831?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "MTR-8831",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "SEMI-01",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-11.png",
+    "screenshot_page": 11,
+    "question": "Who added the third electrode to the vacuum device?",
+    "reference": "Lee DeForest.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-02",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "What voltage gain results from 2 V RMS in and 30 V RMS out?",
+    "reference": "15.",
+    "pages": [
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-03",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-17.png",
+    "screenshot_page": 17,
+    "question": "What logarithm base defines the bel for power ratios?",
+    "reference": "Base 10.",
+    "pages": [
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-04",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "factual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-55.png",
+    "screenshot_page": 55,
+    "question": "How many neighbours bond to an atom within the diamond structure?",
+    "reference": "Four.",
+    "pages": [
+      55
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-05",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-13.png",
+    "screenshot_page": 13,
+    "question": "Why is the realistic machine less than 100 percent efficient?",
+    "reference": "Some input power is lost, typically as heat.",
+    "pages": [
+      13
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-06",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "Why does gain expressed as a voltage ratio have no units?",
+    "reference": "Input and output are both measured in volts so their units cancel.",
+    "pages": [
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-07",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-16.png",
+    "screenshot_page": 16,
+    "question": "Why distinguish AC gain from DC gain?",
+    "reference": "An amplifier may respond differently to changing signals and steady levels.",
+    "pages": [
+      16
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-08",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "conceptual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-120.png",
+    "screenshot_page": 120,
+    "question": "Why does a bridge rectifier incur two forward voltage drops per half-cycle?",
+    "reference": "The conducting path passes through two series diodes on each half-cycle.",
+    "pages": [
+      120
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-09",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-11.png",
+    "screenshot_page": 11,
+    "question": "Which panel in Figure 1.1 shows a control electrode?",
+    "reference": "Panel c, the Audion triode.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-10",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "In Figure 1.5 what feeds the amplifier from above?",
+    "reference": "The external power source.",
+    "pages": [
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-11",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-17.png",
+    "screenshot_page": 17,
+    "question": "Which power ratio in the loss column corresponds to minus three bels?",
+    "reference": "0.001.",
+    "pages": [
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-12",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "visual",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-120.png",
+    "screenshot_page": 120,
+    "question": "How many diodes form the diamond in Figure 3.20?",
+    "reference": "Four.",
+    "pages": [
+      120
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-13",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-13.png",
+    "screenshot_page": 13,
+    "question": "How can an amplifier increase signal power while respecting the machine efficiency limit?",
+    "reference": "An external supply adds power. Output cannot exceed the total input including that supply.",
+    "pages": [
+      13,
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-14",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "Compare the single amplifier with 2 V in and 30 V out to the two-stage chain. Which has greater gain?",
+    "reference": "They are equal. The first has gain 30/2 and the chain has gain 3 times 5, both 15.",
+    "pages": [
+      15,
+      17
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-15",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "multi-page",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-17.png",
+    "screenshot_page": 17,
+    "question": "Using the bel table and decibel conversion, express a 100-fold power increase in both units.",
+    "reference": "2 bels or 20 decibels.",
+    "pages": [
+      17,
+      21
+    ],
+    "history": []
+  },
+  {
+    "id": "SEMI-16",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "If that gain stays constant and the input is 4 V RMS, what is the output?",
+    "reference": "60 V RMS.",
+    "pages": [
+      15
+    ],
+    "history": [
+      {
+        "id": "SEMI-02",
+        "question": "What voltage gain results from 2 V RMS in and 30 V RMS out?",
+        "answer": "15."
+      }
+    ]
+  },
+  {
+    "id": "SEMI-17",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "follow-up",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-17.png",
+    "screenshot_page": 17,
+    "question": "What is the corresponding gain in bels if that ratio is inverted?",
+    "reference": "The inverse is 1000, giving 3 bels.",
+    "pages": [
+      17
+    ],
+    "history": [
+      {
+        "id": "SEMI-11",
+        "question": "Which power ratio in the loss column corresponds to minus three bels?",
+        "answer": "0.001."
+      }
+    ]
+  },
+  {
+    "id": "SEMI-18",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-11.png",
+    "screenshot_page": 11,
+    "question": "What was the winning auction price of the valve pictured in panel b?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "auction",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "SEMI-19",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-15.png",
+    "screenshot_page": 15,
+    "question": "Which installer signed the inspection certificate for this external supply?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "inspection certificate",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "SEMI-20",
+    "book": "SEMI",
+    "split": "dev",
+    "category": "unanswerable",
+    "pdf": "real/books/SEMI.pdf",
+    "screenshot": "real/screenshots/SEMI-120.png",
+    "screenshot_page": 120,
+    "question": "Which diode failed first in the bridge during trial BR-419X?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "BR-419X",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "DIGI-01",
+    "book": "DIGI",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-11.png",
+    "screenshot_page": 11,
+    "question": "Which number class can express both magnitude and phase in AC analysis?",
+    "reference": "Complex numbers.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-02",
+    "book": "DIGI",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-15.png",
+    "screenshot_page": 15,
+    "question": "Which Roman numeral stands for five hundred?",
+    "reference": "D.",
+    "pages": [
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-03",
+    "book": "DIGI",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-18.png",
+    "screenshot_page": 18,
+    "question": "How many different unsigned values fit into eight binary places?",
+    "reference": "256.",
+    "pages": [
+      18
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-04",
+    "book": "DIGI",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-22.png",
+    "screenshot_page": 22,
+    "question": "By what factor do adjacent hexadecimal weights change?",
+    "reference": "A factor of 16.",
+    "pages": [
+      22
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-05",
+    "book": "DIGI",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-11.png",
+    "screenshot_page": 11,
+    "question": "What distinguishes analog representation from digital representation?",
+    "reference": "Analog quantities vary continuously while digital quantities use discrete steps.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-06",
+    "book": "DIGI",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-15.png",
+    "screenshot_page": 15,
+    "question": "Why does CM represent 900 rather than 1100?",
+    "reference": "C precedes a larger numeral M, so 100 is subtracted from 1000.",
+    "pages": [
+      15
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-07",
+    "book": "DIGI",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-23.png",
+    "screenshot_page": 23,
+    "question": "Why is the 32 bit skipped after choosing 64 when encoding 87?",
+    "reference": "Adding 32 would make 96 and overshoot the target.",
+    "pages": [
+      23
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-08",
+    "book": "DIGI",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-85.png",
+    "screenshot_page": 85,
+    "question": "Why can either high input pull the CMOS NOR output low?",
+    "reference": "Either high input switches on a lower transistor, connecting the output to ground.",
+    "pages": [
+      85
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-09",
+    "book": "DIGI",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-18.png",
+    "screenshot_page": 18,
+    "question": "Read the binary entry beside the Roman numeral XVII.",
+    "reference": "10001.",
+    "pages": [
+      18
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-10",
+    "book": "DIGI",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-23.png",
+    "screenshot_page": 23,
+    "question": "Which five bit weights are selected in the completed conversion of 87?",
+    "reference": "64, 16, 4, 2 and 1.",
+    "pages": [
+      23
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-11",
+    "book": "DIGI",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-62.png",
+    "screenshot_page": 62,
+    "question": "Which OR truth table row has a zero output?",
+    "reference": "A equals 0 and B equals 0.",
+    "pages": [
+      62
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-12",
+    "book": "DIGI",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-85.png",
+    "screenshot_page": 85,
+    "question": "Which pair of transistors is drawn in series between Vdd and the output?",
+    "reference": "Q1 and Q2.",
+    "pages": [
+      85
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-13",
+    "book": "DIGI",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-15.png",
+    "screenshot_page": 15,
+    "question": "Use Roman symbol values and the conversion table to express XV in decimal and binary.",
+    "reference": "X plus V is 15, shown as 1111 in binary.",
+    "pages": [
+      15,
+      18
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-14",
+    "book": "DIGI",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-22.png",
+    "screenshot_page": 22,
+    "question": "For decimal 87, why is the first place shown as zero and which bits complete the conversion?",
+    "reference": "128 exceeds 87. Selecting 64, 16, 4, 2 and 1 gives 01010111.",
+    "pages": [
+      22,
+      23
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-15",
+    "book": "DIGI",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-62.png",
+    "screenshot_page": 62,
+    "question": "At both inputs low, how do the illustrated OR and CMOS NOR outputs differ?",
+    "reference": "OR gives 0 and NOR gives 1.",
+    "pages": [
+      62,
+      85
+    ],
+    "history": []
+  },
+  {
+    "id": "DIGI-16",
+    "book": "DIGI",
+    "split": "test",
+    "category": "follow-up",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-18.png",
+    "screenshot_page": 18,
+    "question": "What decimal number does that entry represent?",
+    "reference": "17.",
+    "pages": [
+      18
+    ],
+    "history": [
+      {
+        "id": "DIGI-09",
+        "question": "Read the binary entry beside the Roman numeral XVII.",
+        "answer": "10001."
+      }
+    ]
+  },
+  {
+    "id": "DIGI-17",
+    "book": "DIGI",
+    "split": "test",
+    "category": "follow-up",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-62.png",
+    "screenshot_page": 62,
+    "question": "What happens in the illustrated LED example if only B goes high?",
+    "reference": "The output becomes 1 and the LED lights.",
+    "pages": [
+      62
+    ],
+    "history": [
+      {
+        "id": "DIGI-11",
+        "question": "Which OR truth table row has a zero output?",
+        "answer": "A equals 0 and B equals 0."
+      }
+    ]
+  },
+  {
+    "id": "DIGI-18",
+    "book": "DIGI",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-48.png",
+    "screenshot_page": 48,
+    "question": "Which technician signed the warranty card for the pictured NOT gate?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "warranty card",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "DIGI-19",
+    "book": "DIGI",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-62.png",
+    "screenshot_page": 62,
+    "question": "What was the LED brightness in lux during demonstration OR-73Q?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "OR-73Q",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "DIGI-20",
+    "book": "DIGI",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/DIGI.pdf",
+    "screenshot": "real/screenshots/DIGI-85.png",
+    "screenshot_page": 85,
+    "question": "What is the wafer lot number of the illustrated CMOS pair?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "wafer lot",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "REF-01",
+    "book": "REF",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-10.png",
+    "screenshot_page": 10,
+    "question": "What algebraic voltage sum does Kirchhoff require around a loop?",
+    "reference": "Zero.",
+    "pages": [
+      10
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-02",
+    "book": "REF",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-11.png",
+    "screenshot_page": 11,
+    "question": "What unit does the reference use for inductance?",
+    "reference": "Henrys.",
+    "pages": [
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-03",
+    "book": "REF",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-12.png",
+    "screenshot_page": 12,
+    "question": "In the sizing equation what SI unit is used for plate overlap area?",
+    "reference": "Square metres.",
+    "pages": [
+      12
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-04",
+    "book": "REF",
+    "split": "test",
+    "category": "factual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-16.png",
+    "screenshot_page": 16,
+    "question": "What symbol denotes the circuit time constant and in what units?",
+    "reference": "Tau, in seconds.",
+    "pages": [
+      16
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-05",
+    "book": "REF",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-10.png",
+    "screenshot_page": 10,
+    "question": "Why can current be calculated by dividing E by R?",
+    "reference": "Ohm's law gives E equal to IR, so dividing by nonzero R isolates I.",
+    "pages": [
+      10
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-06",
+    "book": "REF",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-12.png",
+    "screenshot_page": 12,
+    "question": "At fixed area and permittivity, what happens if plate separation doubles and why?",
+    "reference": "Capacitance halves because separation is in the denominator.",
+    "pages": [
+      12
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-07",
+    "book": "REF",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-16.png",
+    "screenshot_page": 16,
+    "question": "How does doubling frequency affect inductive reactance at fixed inductance?",
+    "reference": "It doubles because reactance is proportional to frequency.",
+    "pages": [
+      16
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-08",
+    "book": "REF",
+    "split": "test",
+    "category": "conceptual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-23.png",
+    "screenshot_page": 23,
+    "question": "Why are the calorie units crossed out in the conversion?",
+    "reference": "Calories occur in the numerator and denominator, leaving watt-hours.",
+    "pages": [
+      23
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-09",
+    "book": "REF",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-13.png",
+    "screenshot_page": 13,
+    "question": "What dielectric constant is listed for distilled water?",
+    "reference": "80.",
+    "pages": [
+      13
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-10",
+    "book": "REF",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-23.png",
+    "screenshot_page": 23,
+    "question": "What is the boxed converted value for 2500 calories?",
+    "reference": "2.9075 watt-hours.",
+    "pages": [
+      23
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-11",
+    "book": "REF",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-33.png",
+    "screenshot_page": 33,
+    "question": "In Table 3.3 which has lower specific resistance at 20 degrees C, silver or copper?",
+    "reference": "Silver.",
+    "pages": [
+      33
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-12",
+    "book": "REF",
+    "split": "test",
+    "category": "visual",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-55.png",
+    "screenshot_page": 55,
+    "question": "Relative to angle x, which side is labelled O?",
+    "reference": "The vertical side opposite x.",
+    "pages": [
+      55
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-13",
+    "book": "REF",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-10.png",
+    "screenshot_page": 10,
+    "question": "Two resistors of 6 and 3 ohms are in parallel across 12 V. Combine the parallel and power rules to find total power.",
+    "reference": "Equivalent resistance is 2 ohms and 12 squared divided by 2 is 72 W.",
+    "pages": [
+      10,
+      11
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-14",
+    "book": "REF",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-11.png",
+    "screenshot_page": 11,
+    "question": "Compare two equal resistors and two equal capacitors in series. How does each total compare with one component?",
+    "reference": "Resistance doubles while capacitance halves.",
+    "pages": [
+      11,
+      12
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-15",
+    "book": "REF",
+    "split": "test",
+    "category": "multi-page",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-12.png",
+    "screenshot_page": 12,
+    "question": "At identical geometry, how does replacing vacuum with distilled water affect capacitance using the table values?",
+    "reference": "It increases by a factor of 80 because capacitance scales with the dielectric constant.",
+    "pages": [
+      12,
+      13
+    ],
+    "history": []
+  },
+  {
+    "id": "REF-16",
+    "book": "REF",
+    "split": "test",
+    "category": "follow-up",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-13.png",
+    "screenshot_page": 13,
+    "question": "How does that value compare with the vacuum row?",
+    "reference": "It is 80 times the vacuum value of 1.",
+    "pages": [
+      13
+    ],
+    "history": [
+      {
+        "id": "REF-09",
+        "question": "What dielectric constant is listed for distilled water?",
+        "answer": "80."
+      }
+    ]
+  },
+  {
+    "id": "REF-17",
+    "book": "REF",
+    "split": "test",
+    "category": "follow-up",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-55.png",
+    "screenshot_page": 55,
+    "question": "Which letter labels the sloping side in that same figure?",
+    "reference": "H for hypotenuse.",
+    "pages": [
+      55
+    ],
+    "history": [
+      {
+        "id": "REF-12",
+        "question": "Relative to angle x, which side is labelled O?",
+        "answer": "The vertical side opposite x."
+      }
+    ]
+  },
+  {
+    "id": "REF-18",
+    "book": "REF",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-13.png",
+    "screenshot_page": 13,
+    "question": "Which laboratory supplied the water sample under accession DW-592Z?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "DW-592Z",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "REF-19",
+    "book": "REF",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-33.png",
+    "screenshot_page": 33,
+    "question": "What is the purchase order number for the copper specimen in Table 3.3?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "purchase order",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  },
+  {
+    "id": "REF-20",
+    "book": "REF",
+    "split": "test",
+    "category": "unanswerable",
+    "pdf": "real/books/REF.pdf",
+    "screenshot": "real/screenshots/REF-55.png",
+    "screenshot_page": 55,
+    "question": "What was the original CAD filename of the triangle drawing?",
+    "reference": "The requested detail is not documented in this volume.",
+    "pages": [],
+    "history": [],
+    "refusal_check": {
+      "missing_term": "CAD filename",
+      "reason": "The illustrated example does not document the requested external record or measurement."
+    }
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:181",
+    "page_number": 58,
+    "text": "its power dissipation rating. Also note how\nresistances (in ohms) have nothing to do with size!\n\n   Although it may seem pointless now to have a device doing nothing but resisting electric\ncurrent, resistors are extremely useful devices in circuits. Because they are simple and so\ncommonly used throughout the world of electricity and electronics, we\u2019ll spend a considerable\namount of time analyzing circuits composed of nothing but resistors and batteries.\n\n   For a practical illustration of resistors\u2019 usefulness, examine the photograph below. It is a\npicture of a printed circuit board, or PCB: an assembly made of sandwiched layers of insulating\nphenolic \ufb01ber-board and conductive copper strips, into which components may be inserted and\nsecured by a low-temperature welding process called \u201dsoldering.\u201d The various components on\nthis circuit board are identi\ufb01ed by printed labels. Resistors are denoted by any label beginning\nwith the letter \u201dR\u201d.",
+    "score": 0.6122032403945923
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:179",
+    "page_number": 57,
+    "text": "be to show some component that just happens to have an\nunstable resistance:\n                                                             variable\n                                                            resistance\n\n                                                            . . . or . . .\n\n    In fact, any time you see a component symbol drawn with a diagonal arrow through it,\nthat component has a variable rather than a \ufb01xed value. This symbol \u201dmodi\ufb01er\u201d (the diagonal\narrow) is standard electronic symbol convention.\n    Variable resistors must have some physical means of adjustment, either a rotating shaft\nor lever that can be moved to vary the amount of electrical resistance. Here is a photograph",
+    "score": 0.5515758991241455
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1199",
+    "page_number": 437,
+    "text": "\u201dl\u201d), and its cross-\nsectional area (\u201dA\u201d). Notice that with the length variable on the top of the fraction, the re-\nsistance value increases as the length increases (analogy: it is more dif\ufb01cult to force liquid\nthrough a long pipe than a short one), and decreases as cross-sectional area increases (anal-\nogy: liquid \ufb02ows easier through a fat pipe than through a skinny one). Speci\ufb01c resistance is a\nconstant for the type of conductor material being calculated.\n   The speci\ufb01c resistances of several conductive materials can be found in the following ta-\nble. We \ufb01nd copper near the bottom of the table, second only to silver in having low speci\ufb01c\nresistance (good conductivity):\n\n   Speci\ufb01c resistance table: 12.4",
+    "score": 0.5038239359855652
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:178",
+    "page_number": 57,
+    "text": "2.5.    RESISTORS                                                                                                                     47\n\n                                             R1              This is resistor \"R1\"\n                                                             with a resistance value\n                                            150              of 150 ohms.\n\n                                                             This is resistor \"R2\"\n                                       R2        25          with a resistance value\n                                                             of 25 ohms.\n    Real resistors look nothing like the zig-zag symbol. Instead, they look like small tubes or\ncylinders with two wires protruding for connection to a circuit. Here is a sampling of different\nkinds and sizes of resistors:\n\n\n\n\n\n    In keeping more with their physical appearance, an alternative schematic symbol for a\nresistor looks like a small, rectangular box:\n\n    Resistors can also be shown to have varying rather than \ufb01xed resistances. This might be\nfor the purpose of describing an actual physical device designed for the purpose of providing\nan adjustable resistance, or it could be to show some component that just happens to have an\nunstable resistance:\n                                                             variable\n                                                            resistance\n\n                                                            . . . or . . .\n\n    In fact, any time you see a component symbol drawn with a diagonal arrow through it",
+    "score": 0.5037676095962524
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:510",
+    "page_number": 170,
+    "text": "designed to take 120 volt alternating current (AC) power from a household wall socket\nand transform it into low-voltage direct current (DC). A resistor appears on this board, the\n\ufb01fth component counting up from the bottom, located in the middle-right area of the board.\n\n\n\n\n   A view of this board\u2019s underside reveals the copper \u201dtraces\u201d connecting components together,\nas well as the silver-colored deposits of solder bonding the component leads to those traces:",
+    "score": 0.503398597240448
+  }
+]

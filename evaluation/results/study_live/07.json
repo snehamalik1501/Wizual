@@ -1,0 +1,84 @@
+{
+  "id": 7,
+  "category": "direct",
+  "question": "How many spare batteries does the Grove station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    7
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 407,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 875
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:6",
+      "page_number": 7,
+      "text": "The Grove station stores 78 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.7134562730789185
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+      "page_number": 12,
+      "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6628345847129822
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6529955863952637
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6483597755432129
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+      "page_number": 16,
+      "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+      "score": 0.6377323865890503
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Grove station stores 78 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:6",
+        "page_number": 7,
+        "text": "The Grove station stores 78 spare batteries. Its inspection day is Tuesday.",
+        "score": 0.7134562730789185
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Grove station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Grove station stores 78 spare batteries.",
+          "text": "The Grove station stores 78 spare batteries."
+        }
+      ]
+    }
+  }
+}

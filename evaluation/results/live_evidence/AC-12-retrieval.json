@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:88",
+    "page_number": 26,
+    "text": "waveshape.\n   For \u201cpure\u201d waveforms, simple conversion coef\ufb01cients exist for equating Peak, Peak-to-Peak,\nAverage (practical, not algebraic), and RMS measurements to one another: Figure 1.21\n\n\n\n\n               RMS = 0.707 (Peak)\n                                               RMS = Peak                  RMS = 0.577 (Peak)\n               AVG = 0.637 (Peak)\n                                               AVG = Peak                   AVG = 0.5 (Peak)\n               P-P = 2 (Peak)\n                                               P-P = 2 (Peak)              P-P = 2 (Peak)\n\n                      Figure 1.21: Conversion factors for common waveforms.\n\n   In addition to RMS, average, peak (crest), and peak-to-peak measures of an AC waveform,\nthere are ratios expressing the proportionality between some of these fundamental measure-\nments. The crest factor of an AC waveform, for instance, is the ratio of its peak (crest) value\ndivided by its RMS value.",
+    "score": 0.6313350200653076
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:56",
+    "page_number": 16,
+    "text": "1.2.AC WAVEFORMS                                                             7\n\n\n                               (the sine wave)\n                       +\n\n                       -\n                               Time\n              Figure 1.8: Graph of AC voltage over time (the sine wave).\n\n\n\n\n                     Table 1.1: Trigonometric \u201csine\u201d function.\n           Angle (o)sin(angle)   wave   Angle (o)sin(angle)   wave\n                  0      0.0000   zero       180      0.0000   zero\n                 15      0.2588     +        195     -0.2588      -\n                 30      0.5000     +        210     -0.5000      -\n                 45      0.7071     +        225     -0.7071      -\n                 60      0.8660     +        240     -0.8660      -\n                 75      0.9659     +        255     -0.9659      -\n                 90      1.0000+peak         270     -1.0000  -peak\n                105      0.9659     +        285     -0.9659      -\n                120      0.8660     +        300     -0.8660      -\n                135      0.7071     +        315     -0.7071      -",
+    "score": 0.5973866581916809
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:93",
+    "page_number": 27,
+    "text": "\u201d technology.\n\n   \u2022 REVIEW:\n\n   \u2022 The amplitude of an AC waveform is its height as depicted on a graph over time. An am-\n     plitude measurement can take the form of peak, peak-to-peak, average, or RMS quantity.\n\n   \u2022 Peak amplitude is the height of an AC waveform as measured from the zero mark to the\n     highest positive or lowest negative point on a graph. Also known as the crest amplitude\n     of a wave.\n\n   \u2022 Peak-to-peak amplitude is the total height of an AC waveform as measured from maxi-\n     mum positive to maximum negative peaks on a graph. Often abbreviated as \u201cP-P\u201d.\n\n   \u2022 Average amplitude is the mathematical \u201cmean\u201d of all a waveform\u2019s points over the period\n     of one cycle. Technically, the average amplitude of any waveform with equal-area portions\n     above and below the \u201czero\u201d line on a graph is zero. However, as a practical measure of\n     amplitude, a waveform\u2019s average value is often calculated",
+    "score": 0.5870603919029236
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:94",
+    "page_number": 27,
+    "text": "waveform with equal-area portions\n     above and below the \u201czero\u201d line on a graph is zero. However, as a practical measure of\n     amplitude, a waveform\u2019s average value is often calculated as the mathematical mean of\n     all the points\u2019 absolute values (taking all the negative values and considering them as\n     positive). For a sine wave, the average value so calculated is approximately 0.637 of its\n     peak value.\n\n   \u2022 \u201cRMS\u201d stands for Root Mean Square, and is a way of expressing an AC quantity of volt-\n     age or current in terms functionally equivalent to DC. For example, 10 volts AC RMS is\n     the amount of voltage that would produce the same amount of heat dissipation across a\n     resistor of given value as a 10 volt DC power supply. Also known as the \u201cequivalent\u201d or\n     \u201cDC equivalent\u201d value of an AC voltage or current. For a sine wave, the RMS value is\n     approximately 0.707 of its peak value",
+    "score": 0.5849781036376953
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:89",
+    "page_number": 26,
+    "text": "proportionality between some of these fundamental measure-\nments. The crest factor of an AC waveform, for instance, is the ratio of its peak (crest) value\ndivided by its RMS value. The form factor of an AC waveform is the ratio of its RMS value\ndivided by its average value. Square-shaped waveforms always have crest and form factors\nequal to 1, since the peak is the same as the RMS and average values. Sinusoidal waveforms\nhave an RMS value of 0.707 (the reciprocal of the square root of 2) and a form factor of 1.11\n(0.707/0.636). Triangle- and sawtooth-shaped waveforms have RMS values of 0.577 (the recip-\nrocal of square root of 3) and form factors of 1.15 (0.577/0.5).\n   Bear in mind that the conversion constants shown here for peak, RMS, and average ampli",
+    "score": 0.5772932767868042
+  }
+]

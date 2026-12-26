@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:102",
+    "page_number": 30,
+    "text": "1.5.    AC PHASE                                                                                                                 21\n\nwe saw how we could plot a \u201csine wave\u201d by calculating the trigonometric sine function for\nangles ranging from 0 to 360 degrees, a full circle. The starting point of a sine wave was zero\namplitude at zero degrees, progressing to full positive amplitude at 90 degrees, zero at 180\ndegrees, full negative at 270 degrees, and back to the starting point of zero at 360 degrees. We\ncan use this angle scale along the horizontal axis of our waveform plot to express just how far\nout of step one wave is with another: Figure 1.25\n\n                                                             degrees\n                                                                  (0)                                   (0)\n                   A        0       90        180      270       360      90        180       270      360\n\n\n\n                            A   B\n\n\n                        B       0        90       180       270       360      90        180      270       360\n                                                                       (0)                                   (0)\n                                                                  degrees\n\n                                     Figure 1.25: Wave A leads wave B by 45o\n\n    The shift between these two waveforms is about 45 degrees, the \u201cA\u201d wave being ahead of\nthe \u201cB\u201d wave. A sampling of different",
+    "score": 0.49948030710220337
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:144",
+    "page_number": 47,
+    "text": "38                                                       CHAPTER 2. COMPLEX NUMBERS\n\n   Standard orientation for vector angles in AC circuit calculations de\ufb01nes 0o as being to the\nright (horizontal), making 90o straight up, 180o to the left, and 270o straight down. Please note\nthat vectors angled \u201cdown\u201d can have angles represented in polar form as positive numbers in\nexcess of 180, or negative numbers less than 180. For example, a vector angled     270o (straight\ndown) can also be said to have an angle of -90o. (Figure 2.20) The above vector on the right\n(7.81  230.19o) can also be denoted as 7.81    -129.81o.\n\n                                    The vector \"compass\"\n\n                                                90o\n\n\n\n                         180o                                        0o\n\n\n\n                                               270o (-90o)\n\n                               Figure 2.20: The vector compass\n\n   Rectangular form, on the other hand, is where a complex number is denoted by its re-\nspective horizontal and vertical components. In essence, the angled vector is taken to be the",
+    "score": 0.4985889196395874
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:56",
+    "page_number": 16,
+    "text": "1.2.AC WAVEFORMS                                                             7\n\n\n                               (the sine wave)\n                       +\n\n                       -\n                               Time\n              Figure 1.8: Graph of AC voltage over time (the sine wave).\n\n\n\n\n                     Table 1.1: Trigonometric \u201csine\u201d function.\n           Angle (o)sin(angle)   wave   Angle (o)sin(angle)   wave\n                  0      0.0000   zero       180      0.0000   zero\n                 15      0.2588     +        195     -0.2588      -\n                 30      0.5000     +        210     -0.5000      -\n                 45      0.7071     +        225     -0.7071      -\n                 60      0.8660     +        240     -0.8660      -\n                 75      0.9659     +        255     -0.9659      -\n                 90      1.0000+peak         270     -1.0000  -peak\n                105      0.9659     +        285     -0.9659      -\n                120      0.8660     +        300     -0.8660      -\n                135      0.7071     +        315     -0.7071      -",
+    "score": 0.4965822696685791
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:147",
+    "page_number": 47,
+    "text": "saw earlier: the one\nwith both positive and negative values on it. The \u201cimaginary\u201d axis of the graph corresponds to\nanother number line situated at 90o to the \u201creal\u201d one. Vectors being two-dimensional things,",
+    "score": 0.45504191517829895
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:164",
+    "page_number": 54,
+    "text": "e calculated.\n   In AC circuits, though, we don\u2019t deal with \u201cnegative\u201d quantities of voltage. Instead, we\ndescribe to what degree one voltage aids or opposes another by phase: the time-shift between\ntwo waveforms. We never describe an AC voltage as being negative in sign, because the facility\nof polar notation allows for vectors pointing in an opposite direction. If one AC voltage directly\nopposes another AC voltage, we simply say that one is 180o out of phase with the other.\n   Still, voltage is relative between two points, and we have a choice in how we might connect\na voltage-measuring instrument between those two points. The mathematical sign of a DC\nvoltmeter\u2019s reading has meaning only in the context of its test lead connections: which terminal\nthe red lead is touching, and which terminal the black lead is touching. Likewise, the phase\nangle of an AC voltage has meaning only in the context of knowing which of the two points\nis considered the \u201creference\u201d point. Because",
+    "score": 0.4290179908275604
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": 39,
+  "category": "search",
+  "question": "Find the Dune station in the handbook. How many spare batteries does it store?",
+  "expected": [
+    4
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Dune station spare batteries"
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 532,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 828
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 939,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 953
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Dune station stores 28 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:3",
+        "page_number": 4,
+        "text": "The Dune station stores 28 spare batteries. Its inspection day is Thursday.",
+        "score": 0.8005512356758118
+      }
+    ],
+    "cards": []
+  }
+}

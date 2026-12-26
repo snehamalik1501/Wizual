@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1588",
+    "page_number": 557,
+    "text": "548                                                   APPENDIX A-2.      CONTRIBUTOR LIST\n\nA-2.2.10      someonesdad@allaboutcircuits.com\n   \u2022 Date(s) of contribution(s): November 2009\n\n   \u2022 Nature of contribution: Chapter 8, troublehooting tip end of Kelvin section.\n\nA-2.2.11      Your name here\n   \u2022 Date(s) of contribution(s): Month and year of contribution\n   \u2022 Nature of contribution: Insert text here, describing how you contributed to the book.\n   \u2022 Contact at: my email@provider.net\n\nA-2.2.12      Typo corrections and other \u201dminor\u201d contributions\n   \u2022 The students of Bellingham Technical College\u2019s Instrumentation program.\n   \u2022 anonymous (July 2007) Ch 1, remove :registers. Ch 5, s/\ufb01gures something/\ufb01gures is\n     something/. Ch 6 s/The current/The current. (September 2007) Ch 5, 8, 9, 10, 11, 12, 13,",
+    "score": 0.46083176136016846
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:86",
+    "page_number": 25,
+    "text": "and dampening effects\nof an electromechanical meter movement makes the de\ufb02ection of the needle naturally pro-\nportional to the average value of the AC, not the true RMS value, analog meters must be\nspeci\ufb01cally calibrated (or mis-calibrated, depending on how you look at it) to indicate voltage",
+    "score": 0.41463226079940796
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:168",
+    "page_number": 54,
+    "text": "marks (which indicate meter test lead placement)\nindicate the sources aiding each other. By de\ufb01nition, aiding voltage sources add with one an-\nother to form the total voltage, so we add 24 volts to -17 volts to obtain 7 volts: still the correct",
+    "score": 0.39634278416633606
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1098",
+    "page_number": 391,
+    "text": "\ufb01eld (magnetic or electric, respectively) from the circuit under test to cause the\nmeter to indicate, it will work.\n    In frequency as in other types of electrical measurement, the most accurate means of mea-\nsurement are usually those where an unknown quantity is compared against a known stan-\ndard, the basic instrument doing nothing more than indicating when the two quantities are\nequal to each other. This is the basic principle behind the DC (Wheatstone) bridge circuit and\nit is a sound metrological principle applied throughout the sciences. If we have access to an ac-\ncurate frequency standard (a source of AC voltage holding very precisely to a single frequency),\nthen measurement of any unknown frequency by comparison should be relatively easy.\n    For that frequency standard, we turn our attention back to the tuning fork, or at least a\nmore modern variation of it called the quartz crystal. Quartz is a naturally occurring mineral\npossessing a very interesting property called piezoelectricity. Piezoelectric materials produce\na",
+    "score": 0.3916810154914856
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1126",
+    "page_number": 401,
+    "text": "392                                                 CHAPTER 12. AC METERING CIRCUITS\n\nanalyzer. What this instrument does is provide a graphical representation on a CRT or digital\ndisplay screen of the AC voltage\u2019s frequency \u201cspectrum.\u201d Just as a prism splits a beam of white\nlight into its constituent color components (how much red, orange, yellow, green, and blue\nis in that light), the spectrum analyzer splits a mixed-frequency signal into its constituent\nfrequencies, and displays the result in the form of a histogram: (Figure 12.26)\n\n\n\n\n\n                                     1   3  5  7  9  11 13\n                                     Total distortion = 43.7 %\n                                      Power Quality Meter\n\n\n\n          Figure 12.26: Power quality meter is a low frequency spectrum analyzer.\n\n   Each number on the horizontal scale of this meter represents a harmonic of the fundamen-\ntal frequency. For American power systems, the \u201c1\u201d represents 60 Hz (the 1st harmonic, or\nfundamental), the \u201c3\u201d for 180 Hz (the 3rd harmonic), the \u201c5\u201d for",
+    "score": 0.38973456621170044
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "id": 31,
+  "category": "quiz",
+  "question": "Compare pages 6 and 10, give both battery counts and make three quiz cards about these pages.",
+  "expected": [
+    6,
+    10
+  ],
+  "tools": [
+    {
+      "name": "compare_sections",
+      "args": {
+        "second_page": 10,
+        "first_page": 6
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 555,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 688
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1064,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 3250
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Fern station stores 61 spare batteries.\n\nTextbook [2] \u00b7 The Juniper station stores 106 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:6",
+        "page_number": 6,
+        "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+        "score": null
+      },
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:10",
+        "page_number": 10,
+        "text": "The Juniper station stores 106 spare batteries. Its inspection day is Friday.",
+        "score": null
+      }
+    ],
+    "cards": [
+      {
+        "question": "How many spare batteries are stored at the Fern station?",
+        "answer": "61",
+        "ref": 1
+      },
+      {
+        "question": "What is the inspection day for the Juniper station?",
+        "answer": "Friday",
+        "ref": 2
+      },
+      {
+        "question": "Which station stores more spare batteries, Fern or Juniper?",
+        "answer": "Juniper",
+        "ref": 2
+      }
+    ]
+  }
+}

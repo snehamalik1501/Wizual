@@ -1,0 +1,109 @@
+{
+  "id": 6,
+  "question": "How does the review define power in terms of work and time?",
+  "reference": "work per unit time",
+  "page": 54,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "ReadTimeout",
+      "ms": 45047
+    },
+    {
+      "attempt": 2,
+      "status": 200,
+      "tokens": 1576,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1359
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:161",
+      "page_number": 52,
+      "text": "42                                                                           CHAPTER 2. OHM\u2019S LAW\n\n   \u2022 With voltage steady, changes in current and resistance are opposite (an increase in cur-\n      rent means a decrease in resistance, and vice versa).\n\n   \u2022 With current steady, voltage follows resistance (an increase in resistance means an in-\n      crease in voltage).\n\n\n2.3       Power in electric circuits\n\nIn addition to voltage and current, there is another measure of free electron activity in a circuit:\npower. First, we need to understand just what power is before we analyze it in any circuits.\n   Power is a measure of how much work can be performed in a given amount of time. Work is\ngenerally de\ufb01ned in terms of the lifting of a weight against the pull of gravity. The heavier the\nweight and/or the higher it is lifted, the more work has been done. Power is a measure of how\nrapidly a standard amount of work is done.\n   For American automobiles, engine power is rated in a unit called \u201dhorsepower,\u201d invented\ninitially",
+      "score": 0.5365560054779053
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:162",
+      "page_number": 52,
+      "text": "the more work has been done. Power is a measure of how\nrapidly a standard amount of work is done.\n   For American automobiles, engine power is rated in a unit called \u201dhorsepower,\u201d invented\ninitially as a way for steam engine manufacturers to quantify the working ability of their\nmachines in terms of the most common power source of their day: horses. One horsepower is\nde\ufb01ned in British units as 550 ft-lbs of work per second of time. The power of a car\u2019s engine\nwon\u2019t indicate how tall of a hill it can climb or how much weight it can tow, but it will indicate\nhow fast it can climb a speci\ufb01c hill or tow a speci\ufb01c weight.\n   The power of a mechanical engine is a function of both the engine\u2019s speed and its torque\nprovided at the output shaft. Speed of an engine\u2019s output shaft is measured in revolutions\nper minute, or RPM. Torque is the amount of twisting force produced by the engine, and it",
+      "score": 0.5061832070350647
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:170",
+      "page_number": 54,
+      "text": "44                                                                  CHAPTER 2. OHM\u2019S LAW\n\nthis rating would be the norm rather than the exception.\n\n   \u2022 REVIEW:\n   \u2022 Power is the measure of how much work can be done in a given amount of time.\n\n   \u2022 Mechanical power is commonly measured (in America) in \u201dhorsepower.\u201d\n   \u2022 Electrical power is almost always measured in \u201dwatts,\u201d and it can be calculated by the\n     formula P = IE.\n   \u2022 Electrical power is a product of both voltage and current, not either one separately.\n   \u2022 Horsepower and watts are merely two different units for describing the same kind of\n     physical measurement, with 1 horsepower equaling 745.7 watts.\n\n2.4     Calculating electric power\nWe\u2019ve seen the formula for determining the power in an electric circuit: by multiplying the\nvoltage in \u201dvolts\u201d by the current in \u201damps\u201d we arrive at an answer in \u201dwatts.\u201d Let\u2019s apply this\nto a circuit example:\n\n                                            I = ???\n\n\n                                  +\n                      Battery                                       Lamp\n                     E = 18 V                                      R",
+      "score": 0.48937439918518066
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:166",
+      "page_number": 53,
+      "text": "measure-\nment for power is the watt, abbreviated with the letter \u201dW.\u201d\n    It must be understood that neither voltage nor current by themselves constitute power.\nRather, power is the combination of both voltage and current in a circuit. Remember that\nvoltage is the speci\ufb01c work (or potential energy) per unit charge, while current is the rate at\nwhich electric charges move through a conductor. Voltage (speci\ufb01c work) is analogous to the\nwork done in lifting a weight against the pull of gravity. Current (rate) is analogous to the\nspeed at which that weight is lifted. Together as a product (multiplication), voltage (work) and\ncurrent (rate) constitute power.\n    Just as in the case of the diesel tractor engine and the motorcycle engine, a circuit with\nhigh voltage and low current may be dissipating the same amount of power as a circuit with\nlow voltage and high current. Neither the amount of voltage alone nor the amount of current\nalone indicates the amount of",
+      "score": 0.4834134578704834
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:165",
+      "page_number": 53,
+      "text": "2.3.   POWER IN ELECTRIC CIRCUITS                                                                               43\n\n     Horsepower           S T\n\n\n\n           This symbol means\n             \"proportional to\"\n    Because the unit of the \u201dhorsepower\u201d doesn\u2019t coincide exactly with speed in revolutions per\nminute multiplied by torque in pound-feet, we can\u2019t say that horsepower equals ST. However,\nthey are proportional to one another. As the mathematical product of ST changes, the value\nfor horsepower will change by the same proportion.\n    In electric circuits, power is a function of both voltage and current. Not surprisingly, this\nrelationship bears striking resemblance to the \u201dproportional\u201d horsepower formula above:\n     P = I E\n    In this case, however, power (P) is exactly equal to current (I) multiplied by voltage (E),\nrather than merely being proportional to IE. When using this formula, the unit of measure-\nment for power is the watt, abbreviated with the letter \u201dW.\u201d\n    It must be understood that neither voltage nor current by themselves constitute power.\nRather, power is the combination of both",
+      "score": 0.4538287818431854
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 Power is defined as the amount of work that can be completed within a specific duration.\n\nTextbook [2] \u00b7 The review section reiterates that power measures the work done over a given time period.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:161",
+        "page_number": 52,
+        "text": "42                                                                           CHAPTER 2. OHM\u2019S LAW\n\n   \u2022 With voltage steady, changes in current and resistance are opposite (an increase in cur-\n      rent means a decrease in resistance, and vice versa).\n\n   \u2022 With current steady, voltage follows resistance (an increase in resistance means an in-\n      crease in voltage).\n\n\n2.3       Power in electric circuits\n\nIn addition to voltage and current, there is another measure of free electron activity in a circuit:\npower. First, we need to understand just what power is before we analyze it in any circuits.\n   Power is a measure of how much work can be performed in a given amount of time. Work is\ngenerally de\ufb01ned in terms of the lifting of a weight against the pull of gravity. The heavier the\nweight and/or the higher it is lifted, the more work has been done. Power is a measure of how\nrapidly a standard amount of work is done.\n   For American automobiles, engine power is rated in a unit called \u201dhorsepower,\u201d invented\ninitially",
+        "score": 0.5365560054779053
+      },
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:170",
+        "page_number": 54,
+        "text": "44                                                                  CHAPTER 2. OHM\u2019S LAW\n\nthis rating would be the norm rather than the exception.\n\n   \u2022 REVIEW:\n   \u2022 Power is the measure of how much work can be done in a given amount of time.\n\n   \u2022 Mechanical power is commonly measured (in America) in \u201dhorsepower.\u201d\n   \u2022 Electrical power is almost always measured in \u201dwatts,\u201d and it can be calculated by the\n     formula P = IE.\n   \u2022 Electrical power is a product of both voltage and current, not either one separately.\n   \u2022 Horsepower and watts are merely two different units for describing the same kind of\n     physical measurement, with 1 horsepower equaling 745.7 watts.\n\n2.4     Calculating electric power\nWe\u2019ve seen the formula for determining the power in an electric circuit: by multiplying the\nvoltage in \u201dvolts\u201d by the current in \u201damps\u201d we arrive at an answer in \u201dwatts.\u201d Let\u2019s apply this\nto a circuit example:\n\n                                            I = ???\n\n\n                                  +\n                      Battery                                       Lamp\n                     E = 18 V                                      R",
+        "score": 0.48937439918518066
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact",
+        "quote": "Power is a measure of how much work can be performed in a given amount of time.",
+        "recovered": false,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:161"
+      },
+      {
+        "id": "P3",
+        "reason": "exact",
+        "quote": "Power is the measure of how much work can be done in a given amount of time.",
+        "recovered": false,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:170"
+      }
+    ],
+    "raw": {
+      "observation": "The text defines power as a measure of work performed over time.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "Power is a measure of how much work can be performed in a given amount of time.",
+          "text": "Power is defined as the amount of work that can be completed within a specific duration."
+        },
+        {
+          "id": "P3",
+          "quote": "Power is the measure of how much work can be done in a given amount of time.",
+          "text": "The review section reiterates that power measures the work done over a given time period."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:169",
+    "page_number": 53,
+    "text": "745.7 Watts\n    So, our 100 horsepower diesel and motorcycle engines could also be rated as \u201d74570 watt\u201d\nengines, or more properly, as \u201d74.57 kilowatt\u201d engines. In European engineering speci\ufb01cations,",
+    "score": 0.5955849289894104
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:168",
+    "page_number": 53,
+    "text": "=IE and E=0 and anything\nmultiplied by zero is zero, the power dissipated in a superconducting loop must be zero. (We\u2019ll\nbe exploring the topic of superconductivity in a later chapter).\n    Whether we measure power in the unit of \u201dhorsepower\u201d or the unit of \u201dwatt,\u201d we\u2019re still\ntalking about the same thing: how much work can be done in a given amount of time. The two\nunits are not numerically equal, but they express the same kind of thing. In fact, European\nautomobile manufacturers typically advertise their engine power in terms of kilowatts (kW),\nor thousands of watts, instead of horsepower! These two units of power are related to each\nother by a simple conversion formula:\n     1 Horsepower = 745.7 Watts\n    So, our 100 horsepower diesel and motorcycle engines could also be rated as \u201d74570 watt\u201d\nengines, or more properly, as \u201d74.57 kilowatt\u201d",
+    "score": 0.5558173656463623
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:163",
+    "page_number": 52,
+    "text": "its torque\nprovided at the output shaft. Speed of an engine\u2019s output shaft is measured in revolutions\nper minute, or RPM. Torque is the amount of twisting force produced by the engine, and it is\nusually measured in pound-feet, or lb-ft (not to be confused with foot-pounds or ft-lbs, which is\nthe unit for work). Neither speed nor torque alone is a measure of an engine\u2019s power.\n   A 100 horsepower diesel tractor engine will turn relatively slowly, but provide great amounts\nof torque. A 100 horsepower motorcycle engine will turn very fast, but provide relatively little\ntorque. Both will produce 100 horsepower, but at different speeds and different torques. The\nequation for shaft horsepower is simple:\n\n                          2 \u03c0 S T\n    Horsepower =\n                         33,000\n\n          Where,\n            S = shaft speed in r.p.m.\n            T = shaft torque in lb-ft.\n   Notice how there are only two variable terms on the right-hand side of the equation, S and\nT. All",
+    "score": 0.531535267829895
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:162",
+    "page_number": 52,
+    "text": "the more work has been done. Power is a measure of how\nrapidly a standard amount of work is done.\n   For American automobiles, engine power is rated in a unit called \u201dhorsepower,\u201d invented\ninitially as a way for steam engine manufacturers to quantify the working ability of their\nmachines in terms of the most common power source of their day: horses. One horsepower is\nde\ufb01ned in British units as 550 ft-lbs of work per second of time. The power of a car\u2019s engine\nwon\u2019t indicate how tall of a hill it can climb or how much weight it can tow, but it will indicate\nhow fast it can climb a speci\ufb01c hill or tow a speci\ufb01c weight.\n   The power of a mechanical engine is a function of both the engine\u2019s speed and its torque\nprovided at the output shaft. Speed of an engine\u2019s output shaft is measured in revolutions\nper minute, or RPM. Torque is the amount of twisting force produced by the engine, and it",
+    "score": 0.5246519446372986
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:166",
+    "page_number": 53,
+    "text": "measure-\nment for power is the watt, abbreviated with the letter \u201dW.\u201d\n    It must be understood that neither voltage nor current by themselves constitute power.\nRather, power is the combination of both voltage and current in a circuit. Remember that\nvoltage is the speci\ufb01c work (or potential energy) per unit charge, while current is the rate at\nwhich electric charges move through a conductor. Voltage (speci\ufb01c work) is analogous to the\nwork done in lifting a weight against the pull of gravity. Current (rate) is analogous to the\nspeed at which that weight is lifted. Together as a product (multiplication), voltage (work) and\ncurrent (rate) constitute power.\n    Just as in the case of the diesel tractor engine and the motorcycle engine, a circuit with\nhigh voltage and low current may be dissipating the same amount of power as a circuit with\nlow voltage and high current. Neither the amount of voltage alone nor the amount of current\nalone indicates the amount of",
+    "score": 0.5052928328514099
+  }
+]

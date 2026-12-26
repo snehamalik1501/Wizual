@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:1083",
+    "page_number": 386,
+    "text": "the waveform shape to be measured is going to be sine (by far the\nmost common, especially for power systems), and then the meter movement scale is altered by\nthe appropriate multiplication factor. For sine waves we see that RMS is equal to 0.707 times\nthe peak value while Average is 0.637 times the peak, so we can divide one \ufb01gure by the other\nto obtain an average-to-RMS conversion factor of 1.109:\n\n      0.707\n                = 1.1099\n      0.637\n   In other words, the meter movement will be calibrated to indicate approximately 1.11 times\nhigher than it would ordinarily (naturally) indicate with no special accommodations. It must\nbe stressed that this \u201ccheat\u201d only works well when the meter is used to measure pure sine wave\nsources. Note that for triangle waves, the ratio between RMS and Average is not the same as\nfor sine waves:",
+    "score": 0.4607422351837158
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:487",
+    "page_number": 169,
+    "text": "0 254.648m 250 0 0)                 5th harmonic\nv7 4 3 sin (0 181.891m 350 0 0)                 7th harmonic\nv9 5 4 sin (0 141.471m 450 0 0)                 9th harmonic\nr1 5 0 10k\n.tran 1m 20m\n.plot tran v(1,0)           Plot 1st harmonic\n.plot tran v(2,0)           Plot 1st + 3rd harmonics\n.plot tran v(3,0)           Plot 1st + 3rd + 5th harmonics\n.plot tran v(4,0)           Plot 1st + 3rd + 5th + 7th harmonics\n.plot tran v(5,0)           Plot 1st + . . . + 9th harmonics\n.end\n   I\u2019ll narrate the analysis step by step from here, explaining what it is we\u2019re looking at. In\nthis \ufb01rst plot, we see the fundamental-frequency sine-wave of 50 Hz by itself. It is nothing but\na pure sine shape,",
+    "score": 0.44203251600265503
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:516",
+    "page_number": 180,
+    "text": "7.3.OTHER WAVESHAPES                                                   171\n\nFigure 7.17: Half-wave recti\ufb01er waveforms. V(1)+0.4 shifts the sinewave input V(1) up for\nclarity. This is not part of the simulation.\n\n                Figure 7.18: Fourier analysis of the sine wave input.",
+    "score": 0.43940970301628113
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:537",
+    "page_number": 190,
+    "text": "7.4.MORE ON SPECTRUM ANALYSIS                                                                181\n\naccordion, for example, would create a much more complex mixture of frequencies than what\nis seen here.\n   The analytical power of the oscilloscope and spectrum analyzer permit us to derive gen-\neral rules about waveforms and their harmonic spectra from real waveform examples. We\nalready know that any deviation from a pure sine-wave results in the equivalent of a mixture\nof multiple sine-wave waveforms at different amplitudes and frequencies. However, close ob-\nservation allows us to be more speci\ufb01c than this. Note, for example, the time- (Figure 7.31) and\nfrequency-domain (Figure 7.32) plots for a waveform approximating a square wave:\n\n\n\n\n\n\n\n\n\n               Figure 7.31: Oscilloscope time-domain display of a square wave\n   According to the spectrum analysis, this waveform contains no even harmonics, only odd.\nAlthough this display doesn\u2019t show frequencies past the sixth harmonic",
+    "score": 0.418606162071228
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:526",
+    "page_number": 184,
+    "text": "s within industrial power\n     systems.\n\n\n7.4     More on spectrum analysis\n\nComputerized Fourier analysis, particularly in the form of the FFT algorithm, is a powerful\ntool for furthering our understanding of waveforms and their related spectral components. This\nsame mathematical routine programmed into the SPICE simulator as the .fourier option is\nalso programmed into a variety of electronic test instruments to perform real-time Fourier\nanalysis on measured signals. This section is devoted to the use of such tools and the analysis\nof several different waveforms.\n   First we have a simple sine wave at a frequency of 523.25 Hz. This particular frequency\nvalue is a \u201cC\u201d pitch on a piano keyboard, one octave above \u201cmiddle C\u201d. Actually, the signal\nmeasured for this demonstration was created by an electronic keyboard set to produce the tone\nof a pan\ufb02ute, the closest instrument \u201cvoice\u201d I could \ufb01nd resembling a perfect sine wave. The\nplot below was taken from an oscilloscope display, showing signal amplitude (",
+    "score": 0.41623377799987793
+  }
+]

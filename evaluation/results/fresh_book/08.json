@@ -1,0 +1,85 @@
+{
+  "id": 8,
+  "question": "How many surface-mount resistors are on the circuit board excluding those inside chips?",
+  "reference": "over one hundred",
+  "page": 60,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1492,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 2672
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:182",
+      "page_number": 59,
+      "text": "2.5.  RESISTORS                                                                                             49\n\n\n\n\n\n   This particular circuit board is a computer accessory called a \u201dmodem,\u201d which allows digital\ninformation transfer over telephone lines. There are at least a dozen resistors (all rated at\n1/4 watt power dissipation) that can be seen on this modem\u2019s board. Every one of the black\nrectangles (called \u201dintegrated circuits\u201d or \u201dchips\u201d) contain their own array of resistors for their\ninternal functions, as well.\n\n   Another circuit board example shows resistors packaged in even smaller units, called \u201dsur-\nface mount devices.\u201d This particular circuit board is the underside of a personal computer hard\ndisk drive, and once again the resistors soldered onto it are designated with labels beginning\nwith the letter \u201dR\u201d:",
+      "score": 0.6451796293258667
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:183",
+      "page_number": 60,
+      "text": "50                                                                              CHAPTER 2. OHM\u2019S LAW\n\n\n\n\n\n\n\n\n   There are over one hundred surface-mount resistors on this circuit board, and this count\nof course does not include the number of resistors internal to the black \u201dchips.\u201d These two\nphotographs should convince anyone that resistors \u2013 devices that \u201dmerely\u201d oppose the \ufb02ow of\nelectrons \u2013 are very important components in the realm of electronics!\n   In schematic diagrams, resistor symbols are sometimes used to illustrate any general type\nof device in a circuit doing something useful with electrical energy. Any non-speci\ufb01c electrical\ndevice is generally called a load, so if you see a schematic diagram showing a resistor symbol\nlabeled \u201dload,\u201d especially in a tutorial circuit diagram explaining some concept unrelated to the\nactual use of electrical power, that symbol may just be a kind of shorthand representation of\nsomething else more practical than a resistor.\n   To summarize what we\u2019ve learned in this lesson, let\u2019s analyze the following circuit",
+      "score": 0.5912722945213318
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1290",
+      "page_number": 469,
+      "text": "13.6.  CONTRIBUTORS                                                                          459\n\n\n\n\n\n   The capacitors on this circuit board are \u201dsurface mount devices\u201d as are all the resistors,\nfor reasons of saving space. Following component labeling convention, the capacitors can be\nidenti\ufb01ed by labels beginning with the letter \u201dC\u201d.\n13.6      Contributors\nContributors to this chapter are listed in chronological order of their contributions, from most\nrecent to \ufb01rst. See Appendix 2 (Contributor List) for dates and contact information.\n   Warren Young (August 2002): Photographs of different capacitor types.\n   Jason Starck (June 2000): HTML document formatting, which led to a much better-\nlooking second edition.",
+      "score": 0.5304044485092163
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:181",
+      "page_number": 58,
+      "text": "its power dissipation rating. Also note how\nresistances (in ohms) have nothing to do with size!\n\n   Although it may seem pointless now to have a device doing nothing but resisting electric\ncurrent, resistors are extremely useful devices in circuits. Because they are simple and so\ncommonly used throughout the world of electricity and electronics, we\u2019ll spend a considerable\namount of time analyzing circuits composed of nothing but resistors and batteries.\n\n   For a practical illustration of resistors\u2019 usefulness, examine the photograph below. It is a\npicture of a printed circuit board, or PCB: an assembly made of sandwiched layers of insulating\nphenolic \ufb01ber-board and conductive copper strips, into which components may be inserted and\nsecured by a low-temperature welding process called \u201dsoldering.\u201d The various components on\nthis circuit board are identi\ufb01ed by printed labels. Resistors are denoted by any label beginning\nwith the letter \u201dR\u201d.",
+      "score": 0.5013620853424072
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:521",
+      "page_number": 179,
+      "text": "5.8.    BUILDING SIMPLE RESISTOR CIRCUITS                                                                                           169\n\n                                                    1        1       1     1        1     1\n                                                           TB1-1         TB1-6         TB1-11\n                                               1                                               1\n\n                                              2            TB1-5         TB1-10        TB1-15  2\n                                                    2        2       2     2        2    2\n                                             Terminal strip bars labeled and\n                                       connection points referenced in diagram\n\n                                         1                2    1               2    1                2\n\n                                TB1       1   2   3    4   5   6    7   8   9    10  11  12   13  14  15\n\n                                                       2           1          2       1               2\n                                        1    1\n                                                           1    2                1     2\n\n                                                  -\n                                              +\n\n\n\n    This way, the schematic may be used as a \u201dmap\u201d to locate points in a real circuit, regardless\nof how tangled and complex the connecting wiring may appear to the eyes. This may seem ex-\ncessive for the simple, three-resistor circuit shown here, but such detail is absolutely necessary\nfor construction and maintenance of large circuits, especially when those circuits may span a\ngreat physical distance, using more than one terminal strip located in more than one panel or\nbox.\n\n    \u2022 REVIEW:\n    \u2022 A sold",
+      "score": 0.4779171049594879
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 There are over one hundred surface-mount resistors on the circuit board, excluding those inside the chips.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:183",
+        "page_number": 60,
+        "text": "50                                                                              CHAPTER 2. OHM\u2019S LAW\n\n\n\n\n\n\n\n\n   There are over one hundred surface-mount resistors on this circuit board, and this count\nof course does not include the number of resistors internal to the black \u201dchips.\u201d These two\nphotographs should convince anyone that resistors \u2013 devices that \u201dmerely\u201d oppose the \ufb02ow of\nelectrons \u2013 are very important components in the realm of electronics!\n   In schematic diagrams, resistor symbols are sometimes used to illustrate any general type\nof device in a circuit doing something useful with electrical energy. Any non-speci\ufb01c electrical\ndevice is generally called a load, so if you see a schematic diagram showing a resistor symbol\nlabeled \u201dload,\u201d especially in a tutorial circuit diagram explaining some concept unrelated to the\nactual use of electrical power, that symbol may just be a kind of shorthand representation of\nsomething else more practical than a resistor.\n   To summarize what we\u2019ve learned in this lesson, let\u2019s analyze the following circuit",
+        "score": 0.5912722945213318
+      }
+    ],
+    "audit": [
+      {
+        "id": "P2",
+        "reason": "exact",
+        "quote": "There are over one hundred surface-mount resistors on this circuit board, and this count\nof course does not include the number of resistors internal to the black \u201dchips.\u201d",
+        "recovered": true,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:183"
+      }
+    ],
+    "raw": {
+      "observation": "The text describes a circuit board from a hard disk drive containing surface-mount resistors.",
+      "claims": [
+        {
+          "id": "P2",
+          "quote": "There are over one hundred surface-mount resistors on this circuit board, and this count of course does not include the number of resistors internal to the black \u201dchips.\u201d",
+          "text": "There are over one hundred surface-mount resistors on the circuit board, excluding those inside the chips."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:130",
+    "page_number": 41,
+    "text": ", each of these devices is represented in a\nschematic diagram by a unique symbol. As one might guess, polarized device symbols typically\ncontain an arrow within them, somewhere, to designate a preferred or exclusive direction of\ncurrent. This is where the competing notations of conventional and electron \ufb02ow really matter.\nBecause engineers from long ago have settled on conventional \ufb02ow as their \u201dculture\u2019s\u201d standard\nnotation, and because engineers are the same people who invent electrical devices and the\nsymbols representing them, the arrows used in these devices\u2019 symbols all point in the direction\nof conventional \ufb02ow, not electron \ufb02ow. That is to say, all of these devices\u2019 symbols have arrow\nmarks that point against the actual \ufb02ow of electrons through them.\n\n   Perhaps the best example of a polarized device is the diode. A diode is a one-way \u201dvalve\u201d\nfor electric current, analogous to a check valve for those familiar with plumbing and hydraulic\nsystems. Ideally, a diode provides un",
+    "score": 0.5011396408081055
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:654",
+    "page_number": 241,
+    "text": "variation would be to reverse the terminal connections for resistor R7. As shown\nin the last diagram, the voltage polarity across R7 is negative on the left and positive on the\nright (- , +), whereas all the other resistor polarities are positive on the left and negative on the\nright (+ , -):",
+    "score": 0.4643016457557678
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:970",
+    "page_number": 363,
+    "text": "10.3.      MESH CURRENT METHOD                                                                                                                          353\n\n\n                                                                                     Original form of equations\n\n                                                                         R2\n                                                                                     50I1 + 100(I1 + I2 + I3) + 150(I1 + I3) = 0\n                                        R1\n                                                     +                 50 \u2126\n                                                        +           -               300I2 + 250(I2 + I3) + 100(I1 + I2 + I3) = 0\n                                    150 \u2126                    I1\n                    24 V\n                                 I3                                       +          24-250(I2+I3)-100(I1+I2+I3)-150(I1+I3)=0\n               +                                - -\n                                                           R3\n                                                        +         -\n                                                        +         -\n               -                                   -     100 \u2126\n                                                                          +\n                                                                            +         Simplified form of equations\n                                                        +    I2\n                                                                     -\n                                               R4                     -             300I1 + 100I2 + 250I3 = 0\n                                                                          R5\n                                            300 \u2126\n                                                                     250 \u2126          100I1 + 650I2 + 350I3 = 0\n\n                                                                                    -250I1 - 350I2 - 500I3 = -24\n\n     Note that the con\ufb02icting polarity on R",
+    "score": 0.45645010471343994
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:214",
+    "page_number": 71,
+    "text": "2.9.  COMPUTER SIMULATION OF ELECTRIC CIRCUITS                                                              61\n\n   We could make our table of voltages a little more complete by marking the polarity of the\nvoltage for each pair of points in this circuit:\n\nBetween points 1 (+) and 4 (-) = 10 volts\nBetween points 2 (+) and 4 (-) = 10 volts\nBetween points 3 (+) and 4 (-) = 10 volts\nBetween points 1 (+) and 5 (-) = 10 volts\nBetween points 2 (+) and 5 (-) = 10 volts\nBetween points 3 (+) and 5 (-) = 10 volts\nBetween points 1 (+) and 6 (-) = 10 volts\nBetween points 2 (+) and 6 (-) = 10 volts\nBetween points 3 (+) and 6 (-) = 10 volts\n\n   While it might seem a little silly to document polarity of voltage drop in this circuit, it is\nan important concept to master.",
+    "score": 0.4383396506309509
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:105",
+    "page_number": 32,
+    "text": "and 4, the polarity of the voltage drop between those two points\nis \u201d+\u201d for 4 and \u201d-\u201d for 3. Take special note of the fact that point 3\u2019s \u201dsign\u201d is opposite of that in\nthe \ufb01rst example, where the break was between points 2 and 3 (where point 3 was labeled \u201d+\u201d).\nIt is impossible for us to say that point 3 in this circuit will always be either \u201d+\u201d or \u201d-\u201d, because\npolarity, like voltage itself, is not speci\ufb01c to a single point, but is always relative between two\npoints!\n\n   \u2022 REVIEW:\n\n   \u2022 Electrons can be motivated to \ufb02ow through a conductor by the same force manifested in\n      static electricity.\n\n   \u2022 Voltage is the measure of speci\ufb01c potential energy (potential energy per unit charge) be-\n      tween two locations. In layman\u2019s terms, it is the measure of \u201dpush\u201d available to motivate\n      electrons.\n\n   \u2022 Voltage, as an",
+    "score": 0.4206547439098358
+  }
+]

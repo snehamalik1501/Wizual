@@ -1,0 +1,47 @@
+{
+  "id": 22,
+  "category": "page",
+  "question": "Read PDF page 5. How many spare batteries are stored there?",
+  "expected": [
+    5
+  ],
+  "tools": [
+    {
+      "name": "retrieve_page",
+      "args": {
+        "page": 5
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 524,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1515
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 694,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 3453
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Elm station stores 55 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:page:5",
+        "page_number": 5,
+        "text": "The Elm station stores 55 spare batteries. Its inspection day is Friday.",
+        "score": null
+      }
+    ],
+    "cards": []
+  }
+}

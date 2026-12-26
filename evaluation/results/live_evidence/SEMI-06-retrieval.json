@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:62",
+    "page_number": 15,
+    "text": ", or current out / current in), gain is naturally a unitless\nmeasurement. Mathematically, gain is symbolized by the capital letter \u201cA\u201d.\n    For example, if an ampli\ufb01er takes in an AC voltage signal measuring 2 volts RMS and\noutputs an AC voltage of 30 volts RMS, it has an AC voltage gain of 30 divided by 2, or 15:\n            Voutput\n     AV =\n             Vinput\n\n     AV =   30 V\n             2 V\n     AV = 15\n    Correspondingly, if we know the gain of an ampli\ufb01er and the magnitude of the input signal,\nwe can calculate the magnitude of the output. For example, if an ampli\ufb01er with an AC current",
+    "score": 0.6100006103515625
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:64",
+    "page_number": 16,
+    "text": "a different ratio than steady input signal magnitudes (DC). The\nspeci\ufb01c reasons for this are too complex to explain at this time, but the fact of the matter is\nworth mentioning. If gain calculations are to be carried out, it must \ufb01rst be understood what\ntype of signals and gains are being dealt with, AC or DC.\n\n     Electrical ampli\ufb01er gains may be expressed in terms of voltage, current, and/or power, in\nboth AC and DC. A summary of gain de\ufb01nitions is as follows. The triangle-shaped \u201cdelta\u201d\nsymbol (\u2206) represents change in mathematics, so \u201c\u2206Voutput / \u2206Vinput\u201d means \u201cchange in output\nvoltage divided by change in input voltage,\u201d or more simply, \u201cAC output voltage divided by AC\ninput voltage\u201d:\n\n                             DC gains                       AC gains\n                                    Voutput                       \u2206Voutput\n      Voltage            AV =                           AV =\n                                     Vinput                       \u2206Vinput\n\n                                   Ioutput                       \u2206Ioutput\n      Current            AI =                           AI =\n                                    Iinp",
+    "score": 0.5723245143890381
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:61",
+    "page_number": 15,
+    "text": "device controlling the driver\u2019s \u201cinput signal\u201d is a\nhydraulic valve shuttling \ufb02uid power from a pump attached to the engine to a hydraulic piston\nassisting wheel motion. If the engine stops running, the ampli\ufb01cation system fails to amplify\nthe driver\u2019s arm power and the car becomes very dif\ufb01cult to turn.\n\n1.4       Ampli\ufb01er gain\nBecause ampli\ufb01ers have the ability to increase the magnitude of an input signal, it is useful to\nbe able to rate an ampli\ufb01er\u2019s amplifying ability in terms of an output/input ratio. The technical\nterm for an ampli\ufb01er\u2019s output/input magnitude ratio is gain. As a ratio of equal units (power\nout / power in, voltage out / voltage in, or current out / current in), gain is naturally a unitless\nmeasurement. Mathematically, gain is symbolized by the capital letter \u201cA\u201d.\n    For example, if an ampli\ufb01",
+    "score": 0.5632110238075256
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:86",
+    "page_number": 23,
+    "text": "14                                                                                                                               CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\n         \u2022 Gains and losses may be expressed in terms of a unitless ratio, or in the unit of bels (B)\n                 or decibels (dB). A decibel is literally a deci-bel: one-tenth of a bel.\n\n         \u2022 The bel is fundamentally a unit for expressing power gain or loss. To convert a power\n                 ratio to either bels or decibels, use one of these equations:\n\n                    AP(Bel) = log AP(ratio)                                     AP(db) = 10 log AP(ratio)\n         \u2022\n\n         \u2022 When using the unit of the bel or decibel to express a voltage or current ratio, it must be\n                 cast in terms of an equivalent power ratio. Practically, this means the use of different\n                 equations, with a multiplication factor of 2 for the logarithm value corresponding to an\n                 exponent of 2 for the voltage or current gain ratio:\n\n                    AV(Bel) = 2 log AV(ratio)                                   AV(dB",
+    "score": 0.5408304929733276
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:72",
+    "page_number": 18,
+    "text": "1 on the scale is equivalent to\na tenfold difference in hydrogen ion concentration of a chemical solution. An advantage of\nusing a logarithmic measurement scale is the tremendous range of expression afforded by a\nrelatively small span of numerical values, and it is this advantage which secures the use of\nRichter numbers for earthquakes and pH for hydrogen ion activity.\n    Another reason for the adoption of the bel as a unit for gain is for simple expression of sys-\ntem gains and losses. Consider the last system example (Figure 1.6) where two ampli\ufb01ers were\nconnected tandem to amplify a signal. The respective gain for each ampli\ufb01er was expressed as\na ratio, and the overall gain for the system was the product (multiplication) of those two ratios:\n\n                 Overall gain = (3)(5) = 15\n\n    If these \ufb01gures represented power gains, we could directly apply the unit of bels to the task",
+    "score": 0.5307193994522095
+  }
+]

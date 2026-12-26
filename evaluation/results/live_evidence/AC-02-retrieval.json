@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:60",
+    "page_number": 17,
+    "text": "rate of that back-and-forth oscillation. This is called frequency. The\nmodern unit for frequency is the Hertz (abbreviated Hz), which represents the number of wave\ncycles completed during one second of time. In the United States of America, the standard\npower-line frequency is 60 Hz, meaning that the AC voltage oscillates at a rate of 60 complete\nback-and-forth cycles every second. In Europe, where the power system frequency is 50 Hz,\nthe AC voltage only completes 50 cycles every second. A radio station transmitter broadcasting\nat a frequency of 100 MHz generates an AC voltage oscillating at a rate of 100 million cycles\nevery second.\n   Prior to the canonization of the Hertz unit, frequency was simply expressed as \u201ccycles per\nsecond.\u201d Older meters and electronic equipment often bore frequency units of \u201cCPS\u201d (Cycles\nPer Second) instead of Hz. Many people believe the change from self-explanatory units like\nCPS to Her",
+    "score": 0.7111185789108276
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:59",
+    "page_number": 17,
+    "text": "9\n\n                           one wave cycle\n\n\n\n                 0         90      180       270       360       90       180      270       360\n                                                        (0)                                   (0)\n                                                        one wave cycle\n\n                           Alternator shaft\n                           position (degrees)\n\n                 Figure 1.9: Alternator voltage as function of shaft position (time).\n\n   Since the horizontal axis of this graph can mark the passage of time as well as shaft position\nin degrees, the dimension marked for one cycle is often measured in a unit of time, most often\nseconds or fractions of a second. When expressed as a measurement, this is often called the\nperiod of a wave. The period of a wave in degrees is always 360, but the amount of time one\nperiod occupies depends on the rate voltage oscillates back and forth.\n   A more popular measure for describing the alternating rate of an AC voltage or current\nwave than period is the rate of that back-and-forth oscillation. This is called frequency. The\nmodern unit for frequency is the Hertz (abbreviated Hz), which represents the number of wave\ncycles completed during",
+    "score": 0.5275494456291199
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:66",
+    "page_number": 19,
+    "text": "F# or Gb                       369.99\n                     G                                  G                           392.00\n                     G sharp (or A flat)             G# or Ab                       415.30\n                     A                                  A                           440.00\n                     A sharp (or B flat)             A# or Bb                       466.16\n                     B                                   B                          493.88\n                     C                                   C1                         523.25\n\n           Figure 1.11: The frequency in Hertz (Hz) is shown for various musical notes.\n\n    Astute observers will notice that all notes on the table bearing the same letter designation\nare related by a frequency ratio of 2:1. For example, the \ufb01rst frequency shown (designated with\nthe letter \u201cA\u201d) is 220 Hz. The next highest \u201cA\u201d note has a frequency of 440 Hz \u2013 exactly twice as\nmany sound wave cycles per second. The same 2:1 ratio holds true for the \ufb01rst A sharp (233.08\nHz) and the next A sharp (466.16 Hz), and for all note pairs found in the table.\n    Audibly, two notes",
+    "score": 0.5221351385116577
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:63",
+    "page_number": 18,
+    "text": "scopes have the ability to display voltage from virtually any voltage source,\nplotted as a graph with time as the independent variable. The relationship between period\nand frequency is very useful to know when displaying an AC voltage or current waveform on\nan oscilloscope screen. By measuring the period of the wave on the horizontal axis of the oscil-\nloscope screen and reciprocating that time value (in seconds), you can determine the frequency\nin Hertz.\n\n                                                                                   OSCILLOSCOPE\n                                                                                 vertical\n                                                                                                        Y\n\n                                                                                                   DC  GND   AC\n                                                                                   V/div\n\n                                                                                  trigger\n\n                                        16 divisions                             timebase\n                                       @ 1ms/div =                                         1m\n                                    a period of 16 ms                                                   X\n\n                                                                                                   DC  GND AC\n                                                                                   s/div\n\n                                                1              1\n                                                       =              = 62.5 Hz\n                         Frequency =         period         16 ms\n\n                      Figure 1.10: Time period of sinewave is shown on oscilloscope.\n\n    Voltage and current are by no means the only physical variables subject to variation over\ntime. Much more common to our everyday experience is sound, which is nothing more",
+    "score": 0.49315059185028076
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:71",
+    "page_number": 21,
+    "text": "current is crucial to its impact in\na circuit, we need to be aware of the fact that AC waves come in a variety of shapes.\n\n   \u2022 REVIEW:\n\n   \u2022 AC produced by an electromechanical alternator follows the graphical shape of a sine\n      wave.\n\n   \u2022 One cycle of a wave is one complete evolution of its shape until the point that it is ready\n      to repeat itself.\n\n   \u2022 The period of a wave is the amount of time it takes to complete one cycle.\n\n   \u2022 Frequency is the number of complete cycles that a wave completes in a given amount of\n      time. Usually measured in Hertz (Hz), 1 Hz being equal to one complete wave cycle per\n      second.\n\n   \u2022 Frequency = 1/(period in seconds)\n\n\n1.3       Measurements of AC magnitude\n\nSo far we know that AC voltage alternates in polarity and AC current alternates in direction.\nWe also know that AC can alternate in a variety of different ways, and by tracing the alter-\nnation over time we can plot it as a",
+    "score": 0.49288761615753174
+  }
+]

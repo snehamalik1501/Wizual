@@ -1,0 +1,84 @@
+{
+  "id": 18,
+  "category": "direct",
+  "question": "How many spare batteries does the Reed station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    18
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 409,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 688
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:17",
+      "page_number": 18,
+      "text": "The Reed station stores 189 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.723007082939148
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+      "page_number": 12,
+      "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.657994270324707
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6399017572402954
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:2",
+      "page_number": 3,
+      "text": "The Cedar station stores 49 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.6354266405105591
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:3",
+      "page_number": 4,
+      "text": "The Dune station stores 28 spare batteries. Its inspection day is Thursday.",
+      "score": 0.6310982704162598
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Reed station stores 189 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:17",
+        "page_number": 18,
+        "text": "The Reed station stores 189 spare batteries. Its inspection day is Wednesday.",
+        "score": 0.723007082939148
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Reed station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Reed station stores 189 spare batteries.",
+          "text": "The Reed station stores 189 spare batteries."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:60",
+    "page_number": 17,
+    "text": "rate of that back-and-forth oscillation. This is called frequency. The\nmodern unit for frequency is the Hertz (abbreviated Hz), which represents the number of wave\ncycles completed during one second of time. In the United States of America, the standard\npower-line frequency is 60 Hz, meaning that the AC voltage oscillates at a rate of 60 complete\nback-and-forth cycles every second. In Europe, where the power system frequency is 50 Hz,\nthe AC voltage only completes 50 cycles every second. A radio station transmitter broadcasting\nat a frequency of 100 MHz generates an AC voltage oscillating at a rate of 100 million cycles\nevery second.\n   Prior to the canonization of the Hertz unit, frequency was simply expressed as \u201ccycles per\nsecond.\u201d Older meters and electronic equipment often bore frequency units of \u201cCPS\u201d (Cycles\nPer Second) instead of Hz. Many people believe the change from self-explanatory units like\nCPS to Her",
+    "score": 0.639404296875
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:66",
+    "page_number": 19,
+    "text": "F# or Gb                       369.99\n                     G                                  G                           392.00\n                     G sharp (or A flat)             G# or Ab                       415.30\n                     A                                  A                           440.00\n                     A sharp (or B flat)             A# or Bb                       466.16\n                     B                                   B                          493.88\n                     C                                   C1                         523.25\n\n           Figure 1.11: The frequency in Hertz (Hz) is shown for various musical notes.\n\n    Astute observers will notice that all notes on the table bearing the same letter designation\nare related by a frequency ratio of 2:1. For example, the \ufb01rst frequency shown (designated with\nthe letter \u201cA\u201d) is 220 Hz. The next highest \u201cA\u201d note has a frequency of 440 Hz \u2013 exactly twice as\nmany sound wave cycles per second. The same 2:1 ratio holds true for the \ufb01rst A sharp (233.08\nHz) and the next A sharp (466.16 Hz), and for all note pairs found in the table.\n    Audibly, two notes",
+    "score": 0.5105187296867371
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:59",
+    "page_number": 17,
+    "text": "9\n\n                           one wave cycle\n\n\n\n                 0         90      180       270       360       90       180      270       360\n                                                        (0)                                   (0)\n                                                        one wave cycle\n\n                           Alternator shaft\n                           position (degrees)\n\n                 Figure 1.9: Alternator voltage as function of shaft position (time).\n\n   Since the horizontal axis of this graph can mark the passage of time as well as shaft position\nin degrees, the dimension marked for one cycle is often measured in a unit of time, most often\nseconds or fractions of a second. When expressed as a measurement, this is often called the\nperiod of a wave. The period of a wave in degrees is always 360, but the amount of time one\nperiod occupies depends on the rate voltage oscillates back and forth.\n   A more popular measure for describing the alternating rate of an AC voltage or current\nwave than period is the rate of that back-and-forth oscillation. This is called frequency. The\nmodern unit for frequency is the Hertz (abbreviated Hz), which represents the number of wave\ncycles completed during",
+    "score": 0.47494739294052124
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:464",
+    "page_number": 162,
+    "text": "Chapter 7\n\n\nMIXED-FREQUENCY AC\n\nSIGNALS\n\n\nContents\n        7.1  Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 153\n        7.2  Square wave signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 158\n        7.3  Other waveshapes     . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169\n        7.4  More on spectrum analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175\n        7.5  Circuit effects . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "score": 0.4619181156158447
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:528",
+    "page_number": 185,
+    "text": "176                                        CHAPTER 7. MIXED-FREQUENCY AC SIGNALS\n\n\n\n\n\n\n\n\n\n                      Figure 7.23: Oscilloscope display: voltage vs time.\n\n   If we view this same AC voltage on a spectrum analyzer, the result is quite different: (Fig-\nure 7.24)\n   As you can see, the horizontal axis of the display is marked with the word \u201cFrequency,\u201d\ndenoting the domain of this measurement. The single peak on the curve represents the pre-\ndominance of a single frequency within the range of frequencies covered by the width of the\ndisplay. If the scale of this analyzer instrument were marked with numbers, you would see\nthat this peak occurs at 523.25 Hz. The height of the peak represents the signal amplitude\n(voltage).\n   If we mix three different sine-wave tones together on the electronic keyboard (C-E-G, a C-\nmajor chord) and measure the result, both the oscilloscope display and the spectrum analyzer\ndisplay re\ufb02ect this increased complexity",
+    "score": 0.44712334871292114
+  }
+]

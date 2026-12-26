@@ -1,0 +1,89 @@
+{
+  "id": 13,
+  "category": "direct",
+  "question": "How many spare batteries does the Maple station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    13
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": "ReadTimeout",
+      "ms": 45172
+    },
+    {
+      "attempt": 2,
+      "status": 200,
+      "tokens": 409,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 640
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:12",
+      "page_number": 13,
+      "text": "The Maple station stores 139 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.7185257077217102
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6480557918548584
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+      "page_number": 16,
+      "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+      "score": 0.6398341059684753
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:4",
+      "page_number": 5,
+      "text": "The Elm station stores 55 spare batteries. Its inspection day is Friday.",
+      "score": 0.6301549077033997
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:0",
+      "page_number": 1,
+      "text": "The Aster station stores 17 spare batteries. Its inspection day is Monday.",
+      "score": 0.6252164840698242
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Maple station stores 139 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:12",
+        "page_number": 13,
+        "text": "The Maple station stores 139 spare batteries. Its inspection day is Wednesday.",
+        "score": 0.7185257077217102
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Maple station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Maple station stores 139 spare batteries.",
+          "text": "The Maple station stores 139 spare batteries."
+        }
+      ]
+    }
+  }
+}

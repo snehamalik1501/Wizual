@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:55",
+    "page_number": 13,
+    "text": "4                                               CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\n\n                                              Perfect machine\n                  Pinput                                                                 Poutput\n                                                    Poutput\n                                  Efficiency =              = 1 = 100%\n                                                    Pinput\nFigure 1.2: The power output of a machine can approach, but never exceed, the power input\nfor 100% ef\ufb01ciency as an upper limit.\n\n\n\n\n                                            Realistic machine\n                  Pinput                                                              Poutput\n                                                                Plost (usually waste heat)\n\n                                                   Poutput\n                                 Efficiency =              < 1 = less than 100%\n                                                    Pinput\nFigure 1.3: A realistic machine most often loses some of its input energy as heat in transform-\ning it into the output energy stream.",
+    "score": 0.5746250152587891
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:53",
+    "page_number": 12,
+    "text": ". This behavior is known as ampli\ufb01cation.\n   It is a fundamental rule of physics that energy can neither be created nor destroyed. Stated\nformally, this rule is known as the Law of Conservation of Energy, and no exceptions to it have\nbeen discovered to date. If this Law is true \u2013 and an overwhelming mass of experimental data\nsuggests that it is \u2013 then it is impossible to build a device capable of taking a small amount of\nenergy and magically transforming it into a large amount of energy. All machines, electric and\nelectronic circuits included, have an upper ef\ufb01ciency limit of 100 percent. At best, power out\nequals power in as in Figure 1.2.\n   Usually, machines fail even to meet this limit, losing some of their input energy in the form\nof heat which is radiated into surrounding space and therefore not part of the output energy\nstream. (Figure 1.3)\n   Many people have attempted, without success, to design and build machines that output\nmore power than they take in.",
+    "score": 0.5272889137268066
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:54",
+    "page_number": 12,
+    "text": "surrounding space and therefore not part of the output energy\nstream. (Figure 1.3)\n   Many people have attempted, without success, to design and build machines that output\nmore power than they take in. Not only would such a perpetual motion machine prove that the",
+    "score": 0.49100154638290405
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:56",
+    "page_number": 14,
+    "text": "1.3.     AMPLIFIERS                                                                                                                                            5\n\nLaw of Conservation of Energy was not a Law after all, but it would usher in a technological\nrevolution such as the world has never seen, for it could power itself in a circular loop and\ngenerate excess power for \u201cfree\u201d. (Figure 1.4)\n\n\n                                                           Perpetual-motion\n                              Pinput                            machine                                     Poutput\n\n                                                                 Poutput\n                                            Efficiency =                   > 1 = more than 100%\n                                                                 Pinput\n\n\n\n\n                                                           Perpetual-motion\n                              Pinput                                                                                        P\"free\"\n                                                                machine\n                                                                                             Poutput\n\n                      Figure 1.4: Hypothetical \u201cperpetual motion machine\u201d powers itself?\n\n     Despite much effort and many unscrupulous claims of \u201cfree energy\u201d or over-unity machines,\nnot one has ever passed the simple test of powering itself with its own energy output and\ngenerating energy to spare.\n     There does exist, however, a class of machines known as ampli\ufb01ers, which are able to take in\nsmall-power signals and output signals of much greater power. The key to understanding how\nampli\ufb01ers can exist without violating",
+    "score": 0.45711538195610046
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:59",
+    "page_number": 14,
+    "text": ", electronic ampli\ufb01ers are far less ef\ufb01cient than that, dissipating considerable amounts of\nenergy in the form of waste heat. Because the ef\ufb01ciency of an ampli\ufb01er is always 100 percent",
+    "score": 0.4549613296985626
+  }
+]

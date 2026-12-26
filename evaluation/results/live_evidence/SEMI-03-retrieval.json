@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:83",
+    "page_number": 22,
+    "text": "1.5.         DECIBELS                                                                                                                                                                                                 13\n\n         If:\n\n              AV(Bel) = 2 log AV(ratio)                                                     AI(Bel) = 2 log AI(ratio)\n\n         Then:\n                                         AV(Bel)                                                                     AI(Bel)\n                                                                                                                         2\n              AV(ratio) = 10 2                                                              AI(ratio) = 10\n       Here are the equations used for converting voltage or current gains in decibels into unitless\nratios:\n         If:\n\n              AV(dB) = 20 log AV(ratio)                                                     AI(dB) = 20 log AI(ratio)\n\n         Then:\n                                         AV(dB)                                                                      AI(dB)\n                                            20                                                                         20\n              AV(ratio) = 10                                                                AI(ratio) = 10\n       While the bel is a unit naturally scaled for power, another logarithmic unit has been in-\nvented to directly express voltage or current gains/losses, and it is based on the natural loga-\nrithm rather than the common logarithm as bels and decibels are. Called the neper, its unit\nsymbol is \u201cNp; though",
+    "score": 0.7064023017883301
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:67",
+    "page_number": 17,
+    "text": "Bell, the famous Scottish inventor whose work was instrumental in developing\ntelephone systems. Originally, the bel represented the amount of signal power loss due to re-\nsistance over a standard length of electrical cable. Now, it is de\ufb01ned in terms of the common\n(base 10) logarithm of a power ratio (output power divided by input power):\n                         Poutput\n       AP(ratio) =\n                          Pinput\n\n                              Poutput\n       AP(Bel) = log\n                               Pinput\n     Because the bel is a logarithmic unit, it is nonlinear. To give you an idea of how this works,\nconsider the following table of \ufb01gures, comparing power losses and gains in bels versus simple\nratios:\n           Table: Gain / loss in bels\n          Loss/gain as                           Loss/gain                     Loss/gain as                          Loss/gain\n                a ratio                             in bels                         a ratio                             in bels\n                 Poutput                                Poutput                      Poutput                                Poutput\n                                                log                                                                  log\n                  Pinput                                 Pinput                       Pinput                                 Pinput\n\n                 1000                                 3 B                                   0.1",
+    "score": 0.7002207040786743
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:86",
+    "page_number": 23,
+    "text": "14                                                                                                                               CHAPTER 1. AMPLIFIERS AND ACTIVE DEVICES\n\n         \u2022 Gains and losses may be expressed in terms of a unitless ratio, or in the unit of bels (B)\n                 or decibels (dB). A decibel is literally a deci-bel: one-tenth of a bel.\n\n         \u2022 The bel is fundamentally a unit for expressing power gain or loss. To convert a power\n                 ratio to either bels or decibels, use one of these equations:\n\n                    AP(Bel) = log AP(ratio)                                     AP(db) = 10 log AP(ratio)\n         \u2022\n\n         \u2022 When using the unit of the bel or decibel to express a voltage or current ratio, it must be\n                 cast in terms of an equivalent power ratio. Practically, this means the use of different\n                 equations, with a multiplication factor of 2 for the logarithm value corresponding to an\n                 exponent of 2 for the voltage or current gain ratio:\n\n                    AV(Bel) = 2 log AV(ratio)                                   AV(dB",
+    "score": 0.6652566194534302
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:77",
+    "page_number": 20,
+    "text": "1.5.     DECIBELS                                                                                                                                            11\n\nlogarithmic in nature, such as the bel (decibel) and Richter scales.\n     When converting a power gain from units of bels or decibels to a unitless ratio, the mathe-\nmatical inverse function of common logarithms is used: powers of 10, or the antilog.\n       If:\n          AP(Bel) = log AP(ratio)\n\n       Then:\n          AP(ratio) = 10AP(Bel)\n     Converting decibels into unitless ratios for power gain is much the same, only a division\nfactor of 10 is included in the exponent term:\n       If:\n          AP(dB) = 10 log AP(ratio)\n\n       Then:\n                              AP(dB)\n                                10\n          AP(ratio) = 10\n      Example:              Power into an ampli\ufb01er is 1 Watt, the power out is 10 Watts. Find the power\ngain in dB.\n\n               AP (dB) = 10 log10(PO / PI) = 10 log10 (10",
+    "score": 0.6645510196685791
+  },
+  {
+    "document_id": "29d787c968b8443eafeeafa88404ce61",
+    "chunk_id": "29d787c968b8443eafeeafa88404ce61:68",
+    "page_number": 17,
+    "text": "/gain\n                a ratio                             in bels                         a ratio                             in bels\n                 Poutput                                Poutput                      Poutput                                Poutput\n                                                log                                                                  log\n                  Pinput                                 Pinput                       Pinput                                 Pinput\n\n                 1000                                 3 B                                   0.1                              -1 B\n\n                  100                                 2 B                                 0.01                              -2 B\n\n                    10                                1 B                               0.001                               -3 B\n\n                      1\n                                                      0 B                               0.0001                              -4 B\n        (no loss or gain)\n\n     It was later decided that the bel was too large of a unit to be used directly, and so it became",
+    "score": 0.6570173501968384
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": 33,
+  "category": "search",
+  "question": "Find the Cedar station in the handbook. How many spare batteries does it store?",
+  "expected": [
+    3
+  ],
+  "tools": [
+    {
+      "name": "search_document",
+      "args": {
+        "question": "Cedar station spare batteries"
+      },
+      "outcome": "ok"
+    }
+  ],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 531,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 6422
+    },
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 943,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 2844
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Cedar station stores 49 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:2",
+        "page_number": 3,
+        "text": "The Cedar station stores 49 spare batteries. Its inspection day is Wednesday.",
+        "score": 0.7905219197273254
+      }
+    ],
+    "cards": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": 12,
+  "category": "direct",
+  "question": "How many spare batteries does the Linden station store? Give the number and cite its supporting sentence.",
+  "expected": [
+    12
+  ],
+  "tools": [],
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 410,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 625
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "matches": [
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+      "page_number": 12,
+      "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.7284735441207886
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:5",
+      "page_number": 6,
+      "text": "The Fern station stores 61 spare batteries. Its inspection day is Monday.",
+      "score": 0.6333991289138794
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:1",
+      "page_number": 2,
+      "text": "The Birch station stores 36 spare batteries. Its inspection day is Tuesday.",
+      "score": 0.6163015365600586
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:15",
+      "page_number": 16,
+      "text": "The Pine station stores 167 spare batteries. Its inspection day is Monday.",
+      "score": 0.6114603281021118
+    },
+    {
+      "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+      "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:17",
+      "page_number": 18,
+      "text": "The Reed station stores 189 spare batteries. Its inspection day is Wednesday.",
+      "score": 0.6072110533714294
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The Linden station stores 128 spare batteries.",
+    "sources": [
+      {
+        "document_id": "18764a7bb2b64264a3be69719ee96cf5",
+        "chunk_id": "18764a7bb2b64264a3be69719ee96cf5:11",
+        "page_number": 12,
+        "text": "The Linden station stores 128 spare batteries. Its inspection day is Tuesday.",
+        "score": 0.7284735441207886
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact"
+      }
+    ],
+    "raw": {
+      "observation": "The text lists the number of spare batteries stored at various stations including the Linden station.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "The Linden station stores 128 spare batteries.",
+          "text": "The Linden station stores 128 spare batteries."
+        }
+      ]
+    }
+  }
+}

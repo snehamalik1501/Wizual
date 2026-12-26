@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:384",
+    "page_number": 126,
+    "text": "I. duPont de Nemours &\nCo., and also in an article entitled \u201dElectrical Safety in Industrial Plants\u201d found in the June\n1971 issue of IEEE Spectrum magazine.\n   For the morbidly curious, Charles Dalziel\u2019s experimentation conducted at the University\nof California (Berkeley) began with a state grant to investigate the bodily effects of sub-lethal\nelectric current. His testing method was as follows: healthy male and female volunteer subjects\nwere asked to hold a copper wire in one hand and place their other hand on a round, brass\nplate. A voltage was then applied between the wire and the plate, causing electrons to \ufb02ow\nthrough the subject\u2019s arms and chest. The current was stopped, then resumed at a higher\nlevel. The goal here was to see how much current the subject could tolerate and still keep their\nhand pressed against the brass plate. When this threshold was reached, laboratory assistants\nforcefully held the subject\u2019s hand in contact with the plate and the current was again increased.\nThe",
+    "score": 0.47643572092056274
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:387",
+    "page_number": 128,
+    "text": "118                           CHAPTER 3. ELECTRICAL SAFETY",
+    "score": 0.4231330156326294
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:322",
+    "page_number": 106,
+    "text": "96                                                       CHAPTER 3. ELECTRICAL SAFETY\n\na circuit to see if it was \u201ddead.\u201d Had I not used other means to check for the presence of voltage,\nI might not be alive today to write this. There\u2019s always the chance that your voltage meter will\nbe defective just when you need it to check for a dangerous condition. Following these steps\nwill help ensure that you\u2019re never misled into a deadly situation by a broken meter.\n   Finally, the electrical worker will arrive at a point in the safety check procedure where it is\ndeemed safe to actually touch the conductor(s). Bear in mind that after all of the precautionary\nsteps have taken, it is still possible (although very unlikely) that a dangerous voltage may be\npresent. One \ufb01nal precautionary measure to take at this point is to make momentary contact\nwith the conductor(s) with the back of the hand before grasping it or a metal tool in contact\nwith it. Why? If, for some reason there",
+    "score": 0.40880143642425537
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1489",
+    "page_number": 536,
+    "text": "526                                                    APPENDIX A-1.       ABOUT THIS BOOK\n\n   \u2022 Nutmeg post-processor program for SPICE \u2013 Wayne Christopher.\n\n   \u2022 TEX text processing system \u2013 Donald Knuth and others.\n\n   \u2022 Texinfo document formatting system \u2013 Free Software Foundation.\n\n   \u2022 LATEX document formatting system \u2013 Leslie Lamport and others.\n\n   \u2022 Gimp image manipulation program \u2013 too many contributors to mention.\n\n   Appreciation is also extended to Robert L. Boylestad, whose \ufb01rst edition of Introductory\nCircuit Analysis taught me more about electric circuits than any other book. Other important\ntexts in my electronics studies include the 1939 edition of The \u201cRadio\u201d Handbook, Bernard\nGrob\u2019s second edition of Introduction to Electronics I, and Forrest Mims\u2019 original Engineer\u2019s\nNotebook.\n   Thanks to the staff of the Bellingham Antique Radio Museum, who were generous enough\nto let me terrorize their establishment with my camera and \ufb02ash unit. Similar thanks to the\nFluke Corporation in Everett, Washington, who not only let me photograph several pieces of",
+    "score": 0.408247172832489
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:381",
+    "page_number": 126,
+    "text": "116                                                      CHAPTER 3. ELECTRICAL SAFETY\n\n   \u2022 When in the current-measuring (\u201dammeter\u201d) mode, multimeters have practically no resis-\n     tance between their leads. This is intended to allow electrons to \ufb02ow through the meter\n     with the least possible dif\ufb01culty. If this were not the case, the meter would add extra\n     resistance in the circuit, thereby affecting the current.\n\n\n\n3.10      Electric shock data\n\nThe table of electric currents and their various bodily effects was obtained from online (Inter-\nnet) sources: the safety page of Massachusetts Institute of Technology (website: (https://ehs.mit.edu/workplace\nand a safety handbook published by Cooper Bussmann, Inc (website: (http://www.bussmann.com)).\nIn the Bussmann handbook, the table is appropriately entitled Deleterious Effects of Electric\nShock, and credited to a Mr. Charles F. Dalziel. Further research revealed Dalzie",
+    "score": 0.4007348120212555
+  }
+]

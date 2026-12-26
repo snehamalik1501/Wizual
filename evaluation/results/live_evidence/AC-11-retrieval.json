@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:66",
+    "page_number": 19,
+    "text": "F# or Gb                       369.99\n                     G                                  G                           392.00\n                     G sharp (or A flat)             G# or Ab                       415.30\n                     A                                  A                           440.00\n                     A sharp (or B flat)             A# or Bb                       466.16\n                     B                                   B                          493.88\n                     C                                   C1                         523.25\n\n           Figure 1.11: The frequency in Hertz (Hz) is shown for various musical notes.\n\n    Astute observers will notice that all notes on the table bearing the same letter designation\nare related by a frequency ratio of 2:1. For example, the \ufb01rst frequency shown (designated with\nthe letter \u201cA\u201d) is 220 Hz. The next highest \u201cA\u201d note has a frequency of 440 Hz \u2013 exactly twice as\nmany sound wave cycles per second. The same 2:1 ratio holds true for the \ufb01rst A sharp (233.08\nHz) and the next A sharp (466.16 Hz), and for all note pairs found in the table.\n    Audibly, two notes",
+    "score": 0.604958176612854
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:65",
+    "page_number": 19,
+    "text": "10                                                                              CHAPTER 1. BASIC AC THEORY\n\nHigh-pitch notes such as those produced by a \ufb02ute or whistle consist of the same type of vibra-\ntions in the air, only vibrating at a much faster rate (higher frequency). Figure 1.11 is a table\nshowing the actual frequencies for a range of common musical notes.\n\n                   Note                       Musical designation            Frequency (in hertz)\n                     A                                  A1                          220.00\n                     A sharp (or B flat)             A# or Bb                       233.08\n                     B                                   B1                         246.94\n                     C (middle)                          C                          261.63\n                     C sharp (or D flat)             C# or Db                       277.18\n                     D                                   D                          293.66\n                     D sharp (or E flat)             D# or Eb                       311.13\n                     E                                   E                          329.63\n                     F                                   F                          349.23\n                     F sharp (or G flat)             F# or Gb                       369.99\n                     G                                  G                           392.00\n                     G sharp (or A flat)             G# or Ab                       415.30\n                     A                                  A                           440.00\n                     A sharp (or B flat)",
+    "score": 0.5839328765869141
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:461",
+    "page_number": 159,
+    "text": "\u2126.\nThe upper and lower band edges read from the curve are 281 Hz for fl and 343 Hz for fh. The\nbandwidth is 62 Hz, and the half power points are \u00b1 31 Hz of the center resonant frequency:\n              BW = \u2206f = fh-fl        = 343-281 = 62\n              fl = fc - \u2206f/2 = 312-31 = 281\n              fh = fc + \u2206f/2 = 312+31 = 343\n              Q = fc/BW = (312 Hz)/(62 Hz) = 5",
+    "score": 0.5114903450012207
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:501",
+    "page_number": 175,
+    "text": "166                                                           CHAPTER 7. MIXED-FREQUENCY AC SIGNALS\n\n                                          Graphic Equalizer\n                                                                                             Bargraph displays the\n                                                                                              amplitude of each\n                                                                                                  frequency\n                                                                                               Control levers set\n                                                                                             the attenuation factor\n                                                                                               for each frequency\n                     50    150  300  500   750   1   1.5   3.5   5   7.5   10   12.5\n                      Hz   Hz    Hz   Hz   Hz   kHz  kHz   kHz  kHz  kHz   kHz  kHz\n                                     Figure 7.13: Hi-Fi audio graphic equalizer.\n\n\n                                                           Spectrum Analyzer\n\n                                amplitude\n\n                                                       frequency\n\n            Figure 7.14: Spectrum analyzer shows amplitude as a function of frequency.",
+    "score": 0.5030792355537415
+  },
+  {
+    "document_id": "6e7a988877d44033b0a61f2fc0160494",
+    "chunk_id": "6e7a988877d44033b0a61f2fc0160494:526",
+    "page_number": 184,
+    "text": "s within industrial power\n     systems.\n\n\n7.4     More on spectrum analysis\n\nComputerized Fourier analysis, particularly in the form of the FFT algorithm, is a powerful\ntool for furthering our understanding of waveforms and their related spectral components. This\nsame mathematical routine programmed into the SPICE simulator as the .fourier option is\nalso programmed into a variety of electronic test instruments to perform real-time Fourier\nanalysis on measured signals. This section is devoted to the use of such tools and the analysis\nof several different waveforms.\n   First we have a simple sine wave at a frequency of 523.25 Hz. This particular frequency\nvalue is a \u201cC\u201d pitch on a piano keyboard, one octave above \u201cmiddle C\u201d. Actually, the signal\nmeasured for this demonstration was created by an electronic keyboard set to produce the tone\nof a pan\ufb02ute, the closest instrument \u201cvoice\u201d I could \ufb01nd resembling a perfect sine wave. The\nplot below was taken from an oscilloscope display, showing signal amplitude (",
+    "score": 0.500140905380249
+  }
+]

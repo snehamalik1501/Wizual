@@ -1,0 +1,85 @@
+{
+  "id": 9,
+  "question": "What kind of program creates a text file for circuit simulation?",
+  "reference": "text editor",
+  "page": 73,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1431,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 985
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:217",
+      "page_number": 71,
+      "text": "simulation frequently in order to illustrate important concepts. By ob-\nserving the results of a computer simulation, a student can gain an intuitive grasp of circuit\nbehavior without the intimidation of abstract mathematical analysis.\n   To simulate circuits on computer, I make use of a particular program called SPICE, which\nworks by describing a circuit to the computer by means of a listing of text. In essence, this\nlisting is a kind of computer program in itself, and must adhere to the syntactical rules of\nthe SPICE language. The computer is then used to process, or \u201drun,\u201d the SPICE program,\nwhich interprets the text listing describing the circuit and outputs the results of its detailed\nmathematical analysis, also in text form. Many details of using SPICE are described in volume",
+      "score": 0.6821821928024292
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1488",
+      "page_number": 535,
+      "text": "with many example circuits. There may be more\n\ufb02ashy (graphic) circuit simulation programs in existence, but SPICE is free, a virtue comple-\nmenting the charitable philosophy of this book very nicely.\n\n\nA-1.3       Acknowledgements\n\nFirst, I wish to thank my wife, whose patience during those many and long evenings (and\nweekends!) of typing has been extraordinary.\n   I also wish to thank those whose open-source software development efforts have made this\nendeavor all the more affordable and pleasurable. The following is a list of various free com-\nputer software used to make this book, and the respective programmers:\n\n   \u2022 GNU/Linux Operating System \u2013 Linus Torvalds, Richard Stallman, and a host of others\n     too numerous to mention.\n\n   \u2022 Vim text editor \u2013 Bram Moolenaar and others.\n\n   \u2022 Xcircuit drafting program \u2013 Tim Edwards.\n\n   \u2022 SPICE circuit simulation program \u2013 too many contributors to mention.",
+      "score": 0.6717256307601929
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:233",
+      "page_number": 79,
+      "text": "text-based program such as SPICE is that the text\n\ufb01les dealt with are extremely small compared to other \ufb01le formats, especially graphical formats\nused in other circuit simulation software. Also, the fact that SPICE\u2019s output is plain text means\nyou can direct SPICE\u2019s output to another text \ufb01le where it may be further manipulated. To do\nthis, we re-issue a command to the computer\u2019s operating system to invoke SPICE, this time\nredirecting the output to a \ufb01le I\u2019ll call \u201doutput.txt\u201d:\n\n\n\n\n\n\n\n\n   SPICE will run \u201dsilently\u201d this time, without the stream of text output to the computer\nscreen as before. A new \ufb01le, output1.txt, will be created, which you may open and change\nusing a text editor or word processor. For this illustration, I\u2019ll use the same text editor (Vim)\nto open this \ufb01le:",
+      "score": 0.6573583483695984
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:222",
+      "page_number": 73,
+      "text": "2.9.  COMPUTER SIMULATION OF ELECTRIC CIRCUITS                                                              63\n   Creating a text \ufb01le in a computer involves the use of a program called a text editor. Similar\nto a word processor, a text editor allows you to type text and record what you\u2019ve typed in the\nform of a \ufb01le stored on the computer\u2019s hard disk. Text editors lack the formatting ability of\nword processors (no italic, bold, or underlined characters), and this is a good thing, since\nprograms such as SPICE wouldn\u2019t know what to do with this extra information. If we want\nto create a plain-text \ufb01le, with absolutely nothing recorded except the keyboard characters we\nselect, a text editor is the tool to use.\n   If using a Microsoft operating system such as DOS or Windows, a couple of text editors are\nreadily available with the system. In DOS, there is the old Edit text editing program, which\nmay be invoked by typing edit at the command prompt. In Windows (3.x/",
+      "score": 0.6488522887229919
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:235",
+      "page_number": 81,
+      "text": "2.9.COMPUTER SIMULATION OF ELECTRIC CIRCUITS                                                   71\n\n\n\n\n\n\n\n\n   Once suitably edited and re-saved under the same \ufb01lename (output.txt in this example),\nthe text may be pasted into any kind of document, \u201dplain text\u201d being a universal \ufb01le format\nfor almost all computer systems. I can even include it directly in the text of this book \u2013 rather\nthan as a \u201dscreenshot\u201d graphic image \u2013 like this:\nmy first circuit\nv 1 0 dc 10\nr 1 0 5\n.end\nnode     voltage\n(   1)    10.0000\nvoltage source currents\nname          current\nv           -2.000E+00\ntotal power dissipation            2.00E+01     watts\n   Incidentally, this is the preferred format for text output from SPICE simulations in this\nbook series: as real text, not as graphic screenshot images.\n   To alter a component value in the simulation, we need to open up the netlist \ufb01le (circuit1.cir)\nand make the required modi",
+      "score": 0.565178394317627
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 A text editor is the program used to create the text files required for circuit simulation.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:222",
+        "page_number": 73,
+        "text": "2.9.  COMPUTER SIMULATION OF ELECTRIC CIRCUITS                                                              63\n   Creating a text \ufb01le in a computer involves the use of a program called a text editor. Similar\nto a word processor, a text editor allows you to type text and record what you\u2019ve typed in the\nform of a \ufb01le stored on the computer\u2019s hard disk. Text editors lack the formatting ability of\nword processors (no italic, bold, or underlined characters), and this is a good thing, since\nprograms such as SPICE wouldn\u2019t know what to do with this extra information. If we want\nto create a plain-text \ufb01le, with absolutely nothing recorded except the keyboard characters we\nselect, a text editor is the tool to use.\n   If using a Microsoft operating system such as DOS or Windows, a couple of text editors are\nreadily available with the system. In DOS, there is the old Edit text editing program, which\nmay be invoked by typing edit at the command prompt. In Windows (3.x/",
+        "score": 0.6488522887229919
+      }
+    ],
+    "audit": [
+      {
+        "id": "P4",
+        "reason": "exact",
+        "quote": "Creating a text \ufb01le in a computer involves the use of a program called a text editor.",
+        "recovered": false,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:222"
+      }
+    ],
+    "raw": {
+      "observation": "The text describes the use of a text editor to create files for circuit simulation programs like SPICE.",
+      "claims": [
+        {
+          "id": "P4",
+          "quote": "Creating a text \ufb01le in a computer involves the use of a program called a text editor.",
+          "text": "A text editor is the program used to create the text files required for circuit simulation."
+        }
+      ]
+    }
+  }
+}

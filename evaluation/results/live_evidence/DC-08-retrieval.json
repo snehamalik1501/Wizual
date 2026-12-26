@@ -1,0 +1,37 @@
+[
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:476",
+    "page_number": 155,
+    "text": "ohm\u201d or\nthe \u201dmho.\u201d The reason for this is the proper spelling of the respective scientists\u2019 surnames.\nThe unit for electrical resistance was named after someone named \u201dOhm,\u201d whereas the unit\nfor electrical conductance was named after someone named \u201dSiemens,\u201d therefore it would be\nimproper to \u201dsingularize\u201d the latter unit as its \ufb01nal \u201ds\u201d does not denote plurality.\n     Back to our parallel circuit example, we should be able to see that multiple paths (branches)\nfor current reduces total resistance for the whole circuit, as electrons are able to \ufb02ow easier\nthrough the whole network of multiple branches than through any one of those branch re-\nsistances alone. In terms of resistance, additional branches result in a lesser total (current\nmeets with less opposition). In terms of conductance, however, additional branches results in\na greater total (electrons \ufb02ow with greater conductance):\n     Total parallel resistance is less than any one of the individual branch resistances because",
+    "score": 0.634122371673584
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:577",
+    "page_number": 204,
+    "text": "to form the main \ufb02ow from each successive branch resistor. This fact\nshould be fairly obvious if you think of the water pipe circuit analogy with every branch node\nacting as a \u201dtee\u201d \ufb01tting, the water \ufb02ow splitting or merging with the main piping as it travels\nfrom the output of the water pump toward the return reservoir or sump.\n\n     If we were to take a closer look at one particular \u201dtee\u201d node, such as node 3, we see that the\ncurrent entering the node is equal in magnitude to the current exiting the node:",
+    "score": 0.6145493984222412
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:477",
+    "page_number": 155,
+    "text": "In terms of conductance, however, additional branches results in\na greater total (electrons \ufb02ow with greater conductance):\n     Total parallel resistance is less than any one of the individual branch resistances because\nparallel resistors resist less together than they would separately:\n\n\n                                   Rtotal                   R1                 R2                  R3                  R4\n\n\n                                        Rtotal is less than R1, R2, R3, or R4 individually\n     Total parallel conductance is greater than any of the individual branch conductances be-\ncause parallel resistors conduct better together than they would separately:\n\n\n                                  Gtotal\n                                                          G1                  G2                  G3                  G4\n\n\n                                  Gtotal is greater than G1, G2, G3, or G4 individually\n     To be more precise, the total conductance in a parallel circuit is equal to the sum of the\nindividual conductances:\n       Gtotal = G1 + G2 + G3 + G4\n     If we know that conductance is nothing more than the mathematical reciprocal (1/x) of\nresistance, we",
+    "score": 0.6106364130973816
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:867",
+    "page_number": 323,
+    "text": "rmocouple wires\u2019 resistances so that those wire resistances will have a much smaller\nimpact on the total branch resistance. These resistors are called swamping resistors, because\ntheir relatively high values overshadow or \u201dswamp\u201d the resistances of the thermocouple wires\nthemselves:",
+    "score": 0.5406951904296875
+  },
+  {
+    "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+    "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:432",
+    "page_number": 140,
+    "text": ", let\u2019s look at the other type of circuit, a parallel con\ufb01guration:\n\n\n                                                Parallel\n\n                                                   2          3            4\n                               1\n\n                               +\n                                                     R1          R2          R3\n                               -\n\n                               8\n                                                   7          6            5\n\n   Again, we have three resistors, but this time they form more than one continuous path for\nelectrons to \ufb02ow. There\u2019s one path from 8 to 7 to 2 to 1 and back to 8 again. There\u2019s another\nfrom 8 to 7 to 6 to 3 to 2 to 1 and back to 8 again. And then there\u2019s a third path from 8 to 7 to\n6 to 5 to 4 to 3 to 2 to 1 and back to 8 again. Each individual path (through R1, R2, and R3) is\ncalled a branch.\n\n   The de\ufb01ning characteristic of a parallel circuit is that all components are connected between\nthe same set of electrically common points. Looking at the schematic diagram, we see that\npoints 1, 2, 3, and 4 are all electrically common.",
+    "score": 0.5358514785766602
+  }
+]
