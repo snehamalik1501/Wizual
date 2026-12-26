@@ -1,0 +1,83 @@
+{
+  "id": 3,
+  "question": "What happens to stored energy if water is pumped to a higher level?",
+  "reference": "increases",
+  "page": 26,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1607,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 1375
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:90",
+      "page_number": 26,
+      "text": "16                                      CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n   If the water is pumped to an even higher level, it will take even more energy to do so, thus\nmore energy will be stored, and more energy released if the water is allowed to \ufb02ow through a\npipe back down again:\n                                             Reservoir\n\n                  Energy stored\n                                                            Energy released\n                                    Pump\n\n                                           Pond\n\n                                             Reservoir\n\n              More energy stored\n                                                              More energy released\n\n                                    Pump\n\n                                           Pond\n   Electrons are not much different. If we rub wax and wool together, we \u201dpump\u201d electrons",
+      "score": 0.6944035291671753
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:89",
+      "page_number": 25,
+      "text": "1.4.    VOLTAGE AND CURRENT                                                                                                           15\n\n                                                                     Energy stored\n                                               Reservoir\n\n                                                                          Water flow\n\n                                                                          Pump\n\n                                                                  Pond\n    The in\ufb02uence of gravity on the water in the reservoir creates a force that attempts to move\nthe water down to the lower level again. If a suitable pipe is run from the reservoir back to the\npond, water will \ufb02ow under the in\ufb02uence of gravity down from the reservoir, through the pipe:\n\n                                           Reservoir\n\n                                                                       Energy released\n\n\n                                                              Pond\n    It takes energy to pump that water from the low-level pond to the high-level reservoir,\nand the movement of water through the piping back down to its original level constitutes a\nreleasing of energy stored from previous pumping.",
+      "score": 0.613570511341095
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:91",
+      "page_number": 27,
+      "text": "1.4.VOLTAGE AND CURRENT                                                                        17\n\naway from their normal \u201dlevels,\u201d creating a condition where a force exists between the wax\nand wool, as the electrons seek to re-establish their former positions (and balance within their\nrespective atoms). The force attracting electrons back to their original positions around the\npositive nuclei of their atoms is analogous to the force gravity exerts on water in the reservoir,\ntrying to draw it down to its former level.\n\n\n   Just as the pumping of water to a higher level results in energy being stored, \u201dpumping\u201d\nelectrons to create an electric charge imbalance results in a certain amount of energy being\nstored in that imbalance. And, just as providing a way for water to \ufb02ow back down from the\nheights of the reservoir results in a release of that stored energy, providing a way for electrons\nto \ufb02ow back to their original \u201dlevels\u201d results in a release of stored energy.\n\n\n   When the electrons are poised in that static condition (just like water sitting still, high",
+      "score": 0.5272117853164673
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:122",
+      "page_number": 39,
+      "text": "1.7.CONVENTIONAL VERSUS ELECTRON FLOW                                                          29\n\n\n                                             Reservoir\n                                    2                          1\n\n\n\n                                                                 (energy stored)\n\n                   Waterwheel\n\n               (energy released)\n                                                                 Pump\n                                     3\n                                                                 4\n\n                                                           Pond\n\n   Between points 2 and 3, where the falling water is releasing energy at the water-wheel,\nthere is a difference of pressure between the two points, re\ufb02ecting the opposition to the \ufb02ow\nof water through the water-wheel. From point 1 to point 2, or from point 3 to point 4, where\nwater is \ufb02owing freely through reservoirs with little opposition, there is little or no difference\nof pressure (no potential energy). However, the rate of water \ufb02ow in this continuous system is\nthe same everywhere (assuming the water levels in both pond and reservoir are unchanging):\nthrough the pump, through the water-wheel, and through all the pipes. So it is with simple\nelectric circuits: the rate of electron \ufb02ow is the same at every point in the circuit, although\nvoltages may differ between different sets of points.\n\n1.",
+      "score": 0.48860180377960205
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:95",
+      "page_number": 28,
+      "text": "18                                       CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\n\n                                       Reservoir\n\n                             Drop\n\n                                                               Location #1\n\n                     Drop\n\n\n\n                                                               Location #2\n\n   Because of the difference in the height of the drop, there\u2019s potential for much more energy\nto be released from the reservoir through the piping to location 2 than to location 1.       The\nprinciple can be intuitively understood in dropping a rock: which results in a more violent\nimpact, a rock dropped from a height of one foot, or the same rock dropped from a height of\none mile? Obviously, the drop of greater height results in greater energy released (a more\nviolent impact). We cannot assess the amount of stored energy in a water reservoir simply by\nmeasuring the volume of water any more than we can predict the severity of a falling rock\u2019s\nimpact simply from knowing the weight of the rock: in both cases we must also consider how far\nthese masses will drop from their initial height. The amount of energy released by allowing\na mass to drop is relative to the distance between its starting and ending points. Likewise",
+      "score": 0.4327334761619568
+    }
+  ],
+  "answer": {
+    "answer": "I couldn\u2019t verify an answer in the retrieved passages.",
+    "sources": [],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "quote_mismatch"
+      },
+      {
+        "id": "P3",
+        "reason": "quote_mismatch"
+      }
+    ],
+    "raw": {
+      "observation": "The text describes a reservoir and pump system where water is moved to a higher level, illustrating the relationship between height, stored energy, and released energy.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "If the water is pumped to an even higher level, it will take even more energy to do so, thus more energy will be stored, and more energy released if the water is allowed to \ufb02ow through a pipe back down again:",
+          "text": "Pumping water to a higher level increases the amount of stored energy."
+        },
+        {
+          "id": "P3",
+          "quote": "Just as the pumping of water to a higher level results in energy being stored, \u201dpumping\u201d electrons to create an electric charge imbalance results in a certain amount of energy being stored in that imbalance.",
+          "text": "Pumping water to a higher level results in energy being stored."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": 7,
+  "question": "Who first discovered the mathematical relationship between power dissipation and current through resistance?",
+  "reference": "James Prescott Joule",
+  "page": 56,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1475,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 875
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:175",
+      "page_number": 56,
+      "text": "46                                                                        CHAPTER 2. OHM\u2019S LAW\n\n     If,    E=   IR        and         P = I E\n\n\n                                               2\n    Then,      P =   I(I R)       or     P =  I  R\n   A historical note: it was James Prescott Joule, not Georg Simon Ohm, who \ufb01rst discovered\nthe mathematical relationship between power dissipation and current through a resistance.\nThis discovery, published in 1841, followed the form of the last equation (P = I2R), and is\nproperly known as Joule\u2019s Law. However, these power equations are so commonly associated\nwith the Ohm\u2019s Law equations relating voltage, current, and resistance (E=IR ; I=E/R ; and\nR=E/I) that they are frequently credited to Ohm.\n              Power equations\n\n                         E2\n    P = IE         P =             P =   I2R\n                         R\n\n   \u2022 REVIEW:\n\n   \u2022 Power measured in watts, symbolized by the letter \u201dW\u201d.\n\n   \u2022 Joule\u2019s Law: P = I2R ;",
+      "score": 0.7002650499343872
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:472",
+      "page_number": 154,
+      "text": "Where\ndid that thing come from?\u201d It is truly an odd piece of arithmetic, and its origin deserves a good\nexplanation.\n    Resistance, by de\ufb01nition, is the measure of friction a component presents to the \ufb02ow of\nelectrons through it. Resistance is symbolized by the capital letter \u201dR\u201d and is measured in the\nunit of \u201dohm.\u201d However, we can also think of this electrical property in terms of its inverse:\nhow easy it is for electrons to \ufb02ow through a component, rather than how dif\ufb01cult. If resistance\nis the word we use to symbolize the measure of how dif\ufb01cult it is for electrons to \ufb02ow, then a\ngood word to express how easy it is for electrons to \ufb02ow would be conductance.\n    Mathematically, conductance is the reciprocal, or inverse, of resistance:\n                                      1\n     Conductance =\n                               Resistance\n    The greater the resistance, the less the conductance, and vice versa. This should make\nintuitive sense, resistance",
+      "score": 0.5681037902832031
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:187",
+      "page_number": 61,
+      "text": "in schematic diagrams to designate a non-\n     speci\ufb01c load, rather than an actual resistor.\n\n\n2.6     Nonlinear conduction\n\n         \u201dAdvances are made by answering questions. Discoveries are made by questioning\n     answers.\u201d\n         Bernhard Haisch, Astrophysicist\n\n   Ohm\u2019s Law is a simple and powerful mathematical tool for helping us analyze electric cir-\ncuits, but it has limitations, and we must understand these limitations in order to properly\napply it to real circuits. For most conductors, resistance is a rather stable property, largely\nunaffected by voltage or current. For this reason we can regard the resistance of many circuit\ncomponents as a constant, with voltage and current being directly related to each other.\n   For instance, our previous circuit example with the 3 \u2126  lamp, we calculated current through\nthe circuit by dividing voltage by resistance (I=E/R). With an 18 volt battery, our circuit current\nwas 6 amps. Doubling the battery voltage to 36 volts resulted in a",
+      "score": 0.567924976348877
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:151",
+      "page_number": 47,
+      "text": "weight 1 foot off the ground, or to\ndrag something a distance of 1 foot using a parallel pulling force of 3/4 pound. De\ufb01ned in these\nscienti\ufb01c terms, 1 volt is equal to 1 joule of electric potential energy per (divided by) 1 coulomb\nof charge. Thus, a 9 volt battery releases 9 joules of energy for every coulomb of electrons\nmoved through a circuit.\n\n    These units and symbols for electrical quantities will become very important to know as\nwe begin to explore the relationships between them in circuits. The \ufb01rst, and perhaps most\nimportant, relationship between current, voltage, and resistance is called Ohm\u2019s Law, discov-\nered by Georg Simon Ohm and published in his 1827 paper, The Galvanic Circuit Investigated\nMathematically. Ohm\u2019s principal discovery was that the amount of electric current through a\nmetal conductor in a circuit is directly proportional to the voltage impressed across it, for any\ngiven temperature.",
+      "score": 0.5606307983398438
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:152",
+      "page_number": 47,
+      "text": "Circuit Investigated\nMathematically. Ohm\u2019s principal discovery was that the amount of electric current through a\nmetal conductor in a circuit is directly proportional to the voltage impressed across it, for any\ngiven temperature. Ohm expressed his discovery in the form of a simple equation, describing\nhow voltage, current, and resistance interrelate:\n\n     E = I R\n\n    In this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R).\nUsing algebra techniques, we can manipulate this equation into two variations, solving for I\nand for R, respectively:\n\n           E                       E\n     I =                   R =\n           R                        I\n\n    Let\u2019s see how these equations might work to help us analyze simple circuits:",
+      "score": 0.5417947173118591
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 James Prescott Joule was the first to discover the mathematical relationship between power dissipation and current through a resistance.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:175",
+        "page_number": 56,
+        "text": "46                                                                        CHAPTER 2. OHM\u2019S LAW\n\n     If,    E=   IR        and         P = I E\n\n\n                                               2\n    Then,      P =   I(I R)       or     P =  I  R\n   A historical note: it was James Prescott Joule, not Georg Simon Ohm, who \ufb01rst discovered\nthe mathematical relationship between power dissipation and current through a resistance.\nThis discovery, published in 1841, followed the form of the last equation (P = I2R), and is\nproperly known as Joule\u2019s Law. However, these power equations are so commonly associated\nwith the Ohm\u2019s Law equations relating voltage, current, and resistance (E=IR ; I=E/R ; and\nR=E/I) that they are frequently credited to Ohm.\n              Power equations\n\n                         E2\n    P = IE         P =             P =   I2R\n                         R\n\n   \u2022 REVIEW:\n\n   \u2022 Power measured in watts, symbolized by the letter \u201dW\u201d.\n\n   \u2022 Joule\u2019s Law: P = I2R ;",
+        "score": 0.7002650499343872
+      }
+    ],
+    "audit": [
+      {
+        "id": "P1",
+        "reason": "exact",
+        "quote": "A historical note: it was James Prescott Joule, not Georg Simon Ohm, who \ufb01rst discovered\nthe mathematical relationship between power dissipation and current through a resistance.",
+        "recovered": true,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:175"
+      }
+    ],
+    "raw": {
+      "observation": "The text identifies James Prescott Joule as the discoverer of the relationship between power dissipation and current through resistance.",
+      "claims": [
+        {
+          "id": "P1",
+          "quote": "A historical note: it was James Prescott Joule, not Georg Simon Ohm, who \ufb01rst discovered the mathematical relationship between power dissipation and current through a resistance.",
+          "text": "James Prescott Joule was the first to discover the mathematical relationship between power dissipation and current through a resistance."
+        }
+      ]
+    }
+  }
+}

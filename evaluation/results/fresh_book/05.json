@@ -1,0 +1,85 @@
+{
+  "id": 5,
+  "question": "What is the proper term for opposition to motion of free electrons in a conductor?",
+  "reference": "resistance",
+  "page": 46,
+  "model": "gemini-3.1-flash-lite",
+  "calls": [
+    {
+      "attempt": 1,
+      "status": 200,
+      "tokens": 1197,
+      "version": "gemini-3.1-flash-lite",
+      "ms": 891
+    }
+  ],
+  "tools": [],
+  "matches": [
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:71",
+      "page_number": 19,
+      "text": "is called superconductivity) at ex-\ntremely low temperatures.\n   While the normal motion of \u201dfree\u201d electrons in a conductor is random, with no particular\ndirection or speed, electrons can be in\ufb02uenced to move in a coordinated fashion through a\nconductive material. This uniform motion of electrons is what we call electricity, or electric\ncurrent. To be more precise, it could be called dynamic electricity in contrast to static electricity,\nwhich is an unmoving accumulation of electric charge. Just like water \ufb02owing through the",
+      "score": 0.7101766467094421
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1145",
+      "page_number": 419,
+      "text": "called\nconductors, while those materials impeding the passage of free electrons are called insulators.\n   Unfortunately, the scienti\ufb01c theories explaining why certain materials conduct and others\ndon\u2019t are quite complex, rooted in quantum mechanical explanations in how electrons are ar-\nranged around the nuclei of atoms. Contrary to the well-known \u201dplanetary\u201d model of electrons\nwhirling around an atom\u2019s nucleus as well-de\ufb01ned chunks of matter in circular or elliptical\norbits, electrons in \u201dorbit\u201d don\u2019t really act like pieces of matter at all. Rather, they exhibit\nthe characteristics of both particle and wave, their behavior constrained by placement within\ndistinct zones around the nucleus referred to as \u201dshells\u201d and \u201dsubshells.\u201d Electrons can occupy\n\n                                              409",
+      "score": 0.5913058519363403
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:72",
+      "page_number": 20,
+      "text": "10                                       CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\nemptiness of a pipe, electrons are able to move within the empty space within and between\nthe atoms of a conductor. The conductor may appear to be solid to our eyes, but any material\ncomposed of atoms is mostly empty space! The liquid-\ufb02ow analogy is so \ufb01tting that the motion\nof electrons through a conductor is often referred to as a \u201d\ufb02ow.\u201d\n   A noteworthy observation may be made here. As each electron moves uniformly through\na conductor, it pushes on the one ahead of it, such that all the electrons move together as a\ngroup. The starting and stopping of electron \ufb02ow through the length of a conductive path is\nvirtually instantaneous from one end of a conductor to the other, even though the motion of\neach electron may be very slow. An approximate analogy is that of a tube \ufb01lled end-to-end with\nmarbles:\n\n                                             Tube\n\n                  Marble                                                 Marble\n   The tube is full of marbles, just as a conductor is full of free electrons",
+      "score": 0.5883656740188599
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1346",
+      "page_number": 491,
+      "text": "the \ufb02ow\nof electrons can be opposed by resistance. The amount of \ufb01eld \ufb02ux that will develop in space\nis proportional to the amount of \ufb01eld force applied, divided by the amount of opposition to\n\ufb02ux. Just as the type of conducting material dictates that conductor\u2019s speci\ufb01c resistance to\nelectric current, the type of material occupying the space through which a magnetic \ufb01eld force\nis impressed dictates the speci\ufb01c opposition to magnetic \ufb01eld \ufb02ux.\n\n                                              481",
+      "score": 0.5658658742904663
+    },
+    {
+      "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+      "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:67",
+      "page_number": 18,
+      "text": "8                                        CHAPTER 1. BASIC CONCEPTS OF ELECTRICITY\n\n1.2     Conductors, insulators, and electron \ufb02ow\n\nThe electrons of different types of atoms have different degrees of freedom to move around.\nWith some types of materials, such as metals, the outermost electrons in the atoms are so\nloosely bound that they chaotically move in the space between the atoms of that material by\nnothing more than the in\ufb02uence of room-temperature heat energy. Because these virtually un-\nbound electrons are free to leave their respective atoms and \ufb02oat around in the space between\nadjacent atoms, they are often called free electrons.\n   In other types of materials such as glass, the atoms\u2019 electrons have very little freedom to\nmove around. While external forces such as physical rubbing can force some of these electrons\nto leave their respective atoms and transfer to the atoms of another material, they do not move\nbetween atoms within that material very easily.\n   This relative mobility of electrons within a material is known as electric conductivity. Con-\nductivity is",
+      "score": 0.5519581437110901
+    }
+  ],
+  "answer": {
+    "answer": "Textbook [1] \u00b7 The term for the opposition to the flow of electrons in a conductor is resistance.",
+    "sources": [
+      {
+        "document_id": "896dd836ab8b40eabfd3ba65b2763eff",
+        "chunk_id": "896dd836ab8b40eabfd3ba65b2763eff:1346",
+        "page_number": 491,
+        "text": "the \ufb02ow\nof electrons can be opposed by resistance. The amount of \ufb01eld \ufb02ux that will develop in space\nis proportional to the amount of \ufb01eld force applied, divided by the amount of opposition to\n\ufb02ux. Just as the type of conducting material dictates that conductor\u2019s speci\ufb01c resistance to\nelectric current, the type of material occupying the space through which a magnetic \ufb01eld force\nis impressed dictates the speci\ufb01c opposition to magnetic \ufb01eld \ufb02ux.\n\n                                              481",
+        "score": 0.5658658742904663
+      }
+    ],
+    "audit": [
+      {
+        "id": "P4",
+        "reason": "exact",
+        "quote": "the \ufb02ow\nof electrons can be opposed by resistance.",
+        "recovered": true,
+        "chunk": "896dd836ab8b40eabfd3ba65b2763eff:1346"
+      }
+    ],
+    "raw": {
+      "observation": "The provided text discusses electron flow, conductors, and insulators.",
+      "claims": [
+        {
+          "id": "P4",
+          "quote": "the \ufb02ow of electrons can be opposed by resistance.",
+          "text": "The term for the opposition to the flow of electrons in a conductor is resistance."
+        }
+      ]
+    }
+  }
+}
