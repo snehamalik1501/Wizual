@@ -1,0 +1,12 @@
+{
+  "chrome": "161.0.8219.4",
+  "fixture": "Library.pdf, supplied diagram crop, simulated Gemini",
+  "passed": [
+    "screenshot answer",
+    "PDF citation",
+    "history preview",
+    "compare_sections",
+    "weak evidence",
+    "same document after restart"
+  ]
+}
