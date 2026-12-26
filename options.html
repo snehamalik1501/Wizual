@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>DiagramAI Settings</title>
+<title>Wizual Settings</title>
 <style>
   :root {
     --ink: #ffffff; --ink-2: #faf5fd; --ink-3: #f4e7f8;
@@ -34,11 +34,19 @@
   a { color: var(--amber); }
   .hint { font-size: 11.5px; color: var(--muted); margin-top: 6px; }
   hr { border: none; border-top: 1px solid var(--hairline); margin: 28px 0; }
+  #library { padding:16px; border:1px solid var(--hairline); border-radius:16px; background:white }
+  #library h2 { margin:0; font-size:17px }
+  #books .row { margin-top:12px; border-top:1px solid var(--hairline); padding-top:12px }
+  #books span { flex:1; min-width:0; overflow-wrap:anywhere; font-size:13px }
+  #library button { padding:9px 13px }
+  #library button:disabled { opacity:.55 }
+  #feedback { font-size:13px; margin-top:12px }
+  progress { width:100%; accent-color:var(--amber) }
 </style>
 </head>
 <body>
-  <h1><span class="mark">◆</span> DiagramAI Settings</h1>
-  <p class="lead">DiagramAI shows a small avatar in the corner of every page. Click it to explain, animate, or ask questions about any diagram — it calls Google's Gemini API directly using your own key, stored only in this browser's local extension storage.</p>
+  <h1><span class="mark">◆</span> Wizual Settings</h1>
+  <p class="lead">Wizual shows a small avatar in the corner of every page. Click it to explain, animate, or ask questions about any diagram — it calls Google's Gemini API directly using your own key, stored only in this browser's local extension storage.</p>
 
   <label for="api-key">Gemini API key</label>
   <input id="api-key" type="password" placeholder="AIza…" autocomplete="off" />
@@ -58,7 +66,19 @@
   </div>
 
   <hr />
-  <p class="lead">This extension is fully self-contained: no backend server, no analytics, no data collection. Diagrams you save stay in this browser's local storage. Swap the art in <code>assets/mascot/</code> (<code>waiting.png</code>, <code>thinking.png</code>, <code>listening.png</code>, <code>happy.png</code> for explaining/celebrating) with your own artwork any time — no code changes needed.</p>
+  <section id="library">
+    <h2>Study PDFs</h2>
+    <p class="lead">Search textbooks on this computer. Search runs locally. Review excerpts and the screenshot before sending a question to Gemini.</p>
+    <label for="token">Local server token</label>
+    <input type="password" id="token" autocomplete="off" placeholder="Paste the token printed by the backend">
+    <div class="row"><button id="connect">Connect</button><button class="ghost" id="disconnect">Disconnect</button></div>
+    <label for="pdf">Choose a PDF · up to 25 MiB</label>
+    <input id="pdf" type="file" accept=".pdf,application/pdf">
+    <div class="row"><button id="upload">Upload and index</button><button class="ghost" id="refresh">Refresh</button></div>
+    <p id="feedback" role="status"></p><progress hidden aria-label="Working"></progress>
+    <div id="books"></div>
+  </section>
+  <p class="lead">Saved diagrams stay in this browser.  Swap the art in <code>assets/mascot/</code> (<code>waiting.png</code>, <code>thinking.png</code>, <code>listening.png</code>, <code>happy.png</code> for explaining/celebrating) with your own artwork any time — no code changes needed.</p>
 
   <script src="options.js"></script>
 </body>
