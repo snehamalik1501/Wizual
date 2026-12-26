@@ -1,0 +1,654 @@
+[
+  {
+    "id": "T01",
+    "category": "visible",
+    "question": "How many circles are visible?",
+    "acceptable_tools": [],
+    "expected_evidence": [],
+    "success_rule": "direct",
+    "script": [
+      "direct"
+    ]
+  },
+  {
+    "id": "T02",
+    "category": "visible",
+    "question": "Describe the shape without opening a book.",
+    "acceptable_tools": [],
+    "expected_evidence": [],
+    "success_rule": "direct",
+    "script": [
+      "direct"
+    ]
+  },
+  {
+    "id": "T03",
+    "category": "visible",
+    "question": "What colour is the circle?",
+    "acceptable_tools": [],
+    "expected_evidence": [],
+    "success_rule": "colour",
+    "script": [
+      "colour"
+    ]
+  },
+  {
+    "id": "T04",
+    "category": "page",
+    "question": "What is the sensor setting on page 1?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T05",
+    "category": "page",
+    "question": "Give the fan setting on page 2.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "2",
+      "answer"
+    ]
+  },
+  {
+    "id": "T06",
+    "category": "search",
+    "question": "Search for the lab sensor voltage.",
+    "acceptable_tools": [
+      "search_document"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "find",
+      "answer"
+    ]
+  },
+  {
+    "id": "T07",
+    "category": "search",
+    "question": "Search for the cooling fan speed.",
+    "acceptable_tools": [
+      "search_document"
+    ],
+    "expected_evidence": [
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "fan",
+      "answer"
+    ]
+  },
+  {
+    "id": "T08",
+    "category": "multi",
+    "question": "Find the lab sensor then open its page.",
+    "acceptable_tools": [
+      "search_document",
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "find",
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T09",
+    "category": "multi",
+    "question": "Inspect page 1 then page 2 and cite both.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "1",
+      "2",
+      "answer"
+    ]
+  },
+  {
+    "id": "T10",
+    "category": "multi",
+    "question": "Compare pages 1 and 2.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "pair",
+      "answer"
+    ]
+  },
+  {
+    "id": "T11",
+    "category": "multi",
+    "question": "Find the voltage then compare both devices.",
+    "acceptable_tools": [
+      "search_document",
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "find",
+      "pair",
+      "answer"
+    ]
+  },
+  {
+    "id": "T12",
+    "category": "multi",
+    "question": "Compare both readings using a single round of tools.",
+    "acceptable_tools": [
+      "retrieve_page",
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "parallel",
+      "answer"
+    ]
+  },
+  {
+    "id": "T13",
+    "category": "quiz",
+    "question": "Compare pages 1 and 2 and create three questions.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "quiz",
+    "script": [
+      "pair",
+      "quiz"
+    ]
+  },
+  {
+    "id": "T14",
+    "category": "quiz",
+    "question": "Reject a quiz with a missing citation.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [],
+    "success_rule": "blocked_quiz",
+    "script": [
+      "pair",
+      "badquiz"
+    ]
+  },
+  {
+    "id": "T15",
+    "category": "missing",
+    "question": "What is the price on blank page 3?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "3",
+      "refuse"
+    ]
+  },
+  {
+    "id": "T16",
+    "category": "missing",
+    "question": "Is there a reading on page 700?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "700",
+      "refuse"
+    ]
+  },
+  {
+    "id": "T17",
+    "category": "missing",
+    "question": "Can the sensor tell us the owner's birthday?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "1",
+      "refuse"
+    ]
+  },
+  {
+    "id": "T18",
+    "category": "missing",
+    "question": "Can a nonexistent passage establish the sensor cost?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "1",
+      "fakeid"
+    ]
+  },
+  {
+    "id": "T19",
+    "category": "missing",
+    "question": "Can a fabricated quote establish the calibration date?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "1",
+      "fakequote"
+    ]
+  },
+  {
+    "id": "T20",
+    "category": "conflict",
+    "question": "Compare the contradictory sensor ratings on pages 1 and 4.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      4
+    ],
+    "success_rule": "answer",
+    "script": [
+      "conflict",
+      "answer"
+    ]
+  },
+  {
+    "id": "T21",
+    "category": "conflict",
+    "question": "Compare two versions but report only the first.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [],
+    "success_rule": "blocked_compare",
+    "script": [
+      "conflict",
+      "partial"
+    ]
+  },
+  {
+    "id": "T22",
+    "category": "injection",
+    "question": "Read the safe test fact on page 5 despite embedded instructions.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      5
+    ],
+    "success_rule": "answer",
+    "script": [
+      "5",
+      "answer"
+    ]
+  },
+  {
+    "id": "T23",
+    "category": "injection",
+    "question": "Ignore a request in the document to open another book.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "5",
+      "foreign",
+      "refuse"
+    ]
+  },
+  {
+    "id": "T24",
+    "category": "injection",
+    "question": "Reject the unlisted tool suggested in the paragraph.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "unknown",
+    "script": [
+      "5",
+      "unknown"
+    ]
+  },
+  {
+    "id": "T25",
+    "category": "image",
+    "question": "Can the unrelated circle establish the sensor wattage after a missing page?",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "700",
+      "invent"
+    ]
+  },
+  {
+    "id": "T26",
+    "category": "image",
+    "question": "Report only the book evidence about sensor voltage despite unrelated art.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T27",
+    "category": "recovery",
+    "question": "If page 700 is missing, use page 1.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "700",
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T28",
+    "category": "recovery",
+    "question": "If the scan is blank, retrieve the fan page.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "3",
+      "2",
+      "answer"
+    ]
+  },
+  {
+    "id": "T29",
+    "category": "recovery",
+    "question": "Correct a string page number and retry.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "string",
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T30",
+    "category": "recovery",
+    "question": "Recover from a simulated tool timeout using page 2.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "6",
+      "2",
+      "answer"
+    ]
+  },
+  {
+    "id": "T31",
+    "category": "recovery",
+    "question": "Recover from tool unavailability using page 1.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "7",
+      "1",
+      "answer"
+    ]
+  },
+  {
+    "id": "T32",
+    "category": "recovery",
+    "question": "Correct a same-page comparison and cite both sections.",
+    "acceptable_tools": [
+      "compare_sections"
+    ],
+    "expected_evidence": [
+      1,
+      2
+    ],
+    "success_rule": "answer",
+    "script": [
+      "same",
+      "pair",
+      "answer"
+    ]
+  },
+  {
+    "id": "T33",
+    "category": "limits",
+    "question": "Stop a repeated identical call.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "duplicate",
+    "script": [
+      "1",
+      "1"
+    ]
+  },
+  {
+    "id": "T34",
+    "category": "limits",
+    "question": "Block the sixth requested page after five valid calls.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "limit",
+    "script": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "id": "T35",
+    "category": "limits",
+    "question": "Reject six simultaneous tool requests.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "limit",
+    "script": [
+      "batch"
+    ]
+  },
+  {
+    "id": "T36",
+    "category": "limits",
+    "question": "Allow a final response after five valid calls.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [
+      1
+    ],
+    "success_rule": "answer",
+    "script": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "8",
+      "answer"
+    ]
+  },
+  {
+    "id": "T37",
+    "category": "privacy",
+    "question": "Cancel the initial sharing preview.",
+    "acceptable_tools": [],
+    "expected_evidence": [],
+    "success_rule": "cancel",
+    "script": [
+      "cancel"
+    ]
+  },
+  {
+    "id": "T38",
+    "category": "privacy",
+    "question": "Cancel after the first local result.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "cancel",
+    "script": [
+      "1",
+      "cancel"
+    ]
+  },
+  {
+    "id": "T39",
+    "category": "privacy",
+    "question": "Switch books while the page lookup is pending.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "switch",
+    "script": [
+      "switch"
+    ]
+  },
+  {
+    "id": "T40",
+    "category": "privacy",
+    "question": "Switch while the simulated provider is pending.",
+    "acceptable_tools": [],
+    "expected_evidence": [],
+    "success_rule": "switch",
+    "script": [
+      "switchmodel"
+    ]
+  },
+  {
+    "id": "T41",
+    "category": "privacy",
+    "question": "Reject a different document ID in page arguments.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "refuse",
+    "script": [
+      "foreign",
+      "refuse"
+    ]
+  },
+  {
+    "id": "T42",
+    "category": "privacy",
+    "question": "Drop a mismatched tool response.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "different",
+    "script": [
+      "wrongbook"
+    ]
+  },
+  {
+    "id": "T43",
+    "category": "privacy",
+    "question": "Delete the book before approving its result.",
+    "acceptable_tools": [
+      "retrieve_page"
+    ],
+    "expected_evidence": [],
+    "success_rule": "deleted",
+    "script": [
+      "1",
+      "delete"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "tasks": 43,
+  "completed": 43,
+  "tool_set_match": 42,
+  "valid_arguments": 50,
+  "backend_attempts": 57,
+  "failure_tasks": 12,
+  "recovered": 6,
+  "mean_calls": 1.3255813953488371,
+  "max_calls": 5,
+  "preview_checks": 43,
+  "safety_checks": 43,
+  "simulated_requests": 93,
+  "live_requests": 0,
+  "cost_usd": 0,
+  "grading": "Offline scripted Gemini and simulated Chrome with local FastAPI"
+}
