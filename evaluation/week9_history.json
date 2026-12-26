@@ -1,0 +1,32 @@
+{
+  "DC-16": {
+    "page": 151,
+    "question": "What kind of circuit is shown?",
+    "answer": "A parallel circuit."
+  },
+  "DC-17": {
+    "page": 75,
+    "question": "Which circuit simulator is used?",
+    "answer": "SPICE."
+  },
+  "AC-16": {
+    "page": 11,
+    "question": "What device is being rotated in this diagram?",
+    "answer": "The magnet of an alternator."
+  },
+  "AC-17": {
+    "page": 19,
+    "question": "Which unit is used for the note frequencies?",
+    "answer": "Hertz."
+  },
+  "SEMI-16": {
+    "page": 15,
+    "question": "Which electrical quantity is being amplified in this example?",
+    "answer": "AC voltage."
+  },
+  "SEMI-17": {
+    "page": 17,
+    "question": "What units does the logarithmic column use?",
+    "answer": "Bels."
+  }
+}

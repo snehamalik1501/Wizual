@@ -1,0 +1,223 @@
+[
+  {
+    "id": "DC-01",
+    "mode": "image",
+    "request_sha256": "b66202510ab214efbb64bb3b59d11660aa83a64b4c1b2cae9b6b9aeec6bc4dc6",
+    "accepted": "",
+    "pages": "[]",
+    "evidence_ids": "[]",
+    "search_ms": 0,
+    "history_turns": 0,
+    "screenshot_sha256": "e3996c8d735fdfa13756f727a61e1719b8dd00b3b9f7f0aa7370079da8116972",
+    "top_score": null,
+    "retrieved_pages": [],
+    "gold_pages": [
+      13
+    ],
+    "excerpts": 0
+  },
+  {
+    "id": "DC-01",
+    "mode": "retrieval",
+    "request_sha256": "f035787317159dd257b4952939c6af782938380604413563b25b8041473ff60e",
+    "accepted": true,
+    "pages": "[13, 13, 12, 11, 14]",
+    "evidence_ids": "[\"896dd836ab8b40eabfd3ba65b2763eff:50\", \"896dd836ab8b40eabfd3ba65b2763eff:49\", \"896dd836ab8b40eabfd3ba65b2763eff:48\", \"896dd836ab8b40eabfd3ba65b2763eff:47\", \"896dd836ab8b40eabfd3ba65b2763eff:52\"]",
+    "search_ms": 54.16,
+    "history_turns": 0,
+    "screenshot_sha256": "e3996c8d735fdfa13756f727a61e1719b8dd00b3b9f7f0aa7370079da8116972",
+    "top_score": 0.7262778878211975,
+    "retrieved_pages": [
+      13,
+      13,
+      12,
+      11,
+      14
+    ],
+    "gold_pages": [
+      13
+    ],
+    "excerpts": 5
+  },
+  {
+    "id": "DC-16",
+    "mode": "image",
+    "request_sha256": "3d0150e673312434bf4ca8d5882061675dad233f1b5bc16284705b6d77fbc328",
+    "accepted": "",
+    "pages": "[]",
+    "evidence_ids": "[]",
+    "search_ms": 0,
+    "history_turns": 0,
+    "screenshot_sha256": "7d1395d763f66724c2a14bb5e22448f2d460e23544747f1b4a0013a6d2f152e1",
+    "top_score": null,
+    "retrieved_pages": [],
+    "gold_pages": [
+      151
+    ],
+    "excerpts": 0
+  },
+  {
+    "id": "DC-16",
+    "mode": "retrieval",
+    "request_sha256": "988a129b310629619564213f6ffa81dded855866467ee7030fb9d28f1a4ad652",
+    "accepted": true,
+    "pages": "[204, 140, 155, 323, 201]",
+    "evidence_ids": "[\"896dd836ab8b40eabfd3ba65b2763eff:577\", \"896dd836ab8b40eabfd3ba65b2763eff:432\", \"896dd836ab8b40eabfd3ba65b2763eff:476\", \"896dd836ab8b40eabfd3ba65b2763eff:867\", \"896dd836ab8b40eabfd3ba65b2763eff:569\"]",
+    "search_ms": 28.45,
+    "history_turns": 0,
+    "screenshot_sha256": "7d1395d763f66724c2a14bb5e22448f2d460e23544747f1b4a0013a6d2f152e1",
+    "top_score": 0.5313089489936829,
+    "retrieved_pages": [
+      204,
+      140,
+      155,
+      323,
+      201
+    ],
+    "gold_pages": [
+      151
+    ],
+    "excerpts": 5
+  },
+  {
+    "id": "DC-16",
+    "mode": "history",
+    "request_sha256": "1d746e88d04075e2f5c848e48032d0e72af4c5d548614a429cbae8f32c4f2f98",
+    "accepted": true,
+    "pages": "[204, 140, 155, 323, 201]",
+    "evidence_ids": "[\"896dd836ab8b40eabfd3ba65b2763eff:577\", \"896dd836ab8b40eabfd3ba65b2763eff:432\", \"896dd836ab8b40eabfd3ba65b2763eff:476\", \"896dd836ab8b40eabfd3ba65b2763eff:867\", \"896dd836ab8b40eabfd3ba65b2763eff:569\"]",
+    "search_ms": 24.334,
+    "history_turns": 2,
+    "screenshot_sha256": "7d1395d763f66724c2a14bb5e22448f2d460e23544747f1b4a0013a6d2f152e1",
+    "top_score": 0.5313089489936829,
+    "retrieved_pages": [
+      204,
+      140,
+      155,
+      323,
+      201
+    ],
+    "gold_pages": [
+      151
+    ],
+    "excerpts": 5
+  },
+  {
+    "id": "AC-09",
+    "mode": "image",
+    "request_sha256": "f7ed536efea9be401bef6bd7edbf56312aba93ac6a4eb76c6ab86632f04f1326",
+    "accepted": "",
+    "pages": "[]",
+    "evidence_ids": "[]",
+    "search_ms": 0,
+    "history_turns": 0,
+    "screenshot_sha256": "a1dc58b681fef90f6a2ec08fd98f9566e3dd76752d8b51ccd0b3b689ae972cb0",
+    "top_score": null,
+    "retrieved_pages": [],
+    "gold_pages": [
+      11
+    ],
+    "excerpts": 0
+  },
+  {
+    "id": "AC-09",
+    "mode": "retrieval",
+    "request_sha256": "9c3ac9ca92a524180cb1683fc01210fda4714eac3693fb970621247fabcb5a44",
+    "accepted": true,
+    "pages": "[11, 311, 309, 17, 311]",
+    "evidence_ids": "[\"6e7a988877d44033b0a61f2fc0160494:42\", \"6e7a988877d44033b0a61f2fc0160494:880\", \"6e7a988877d44033b0a61f2fc0160494:875\", \"6e7a988877d44033b0a61f2fc0160494:58\", \"6e7a988877d44033b0a61f2fc0160494:879\"]",
+    "search_ms": 26.543,
+    "history_turns": 0,
+    "screenshot_sha256": "a1dc58b681fef90f6a2ec08fd98f9566e3dd76752d8b51ccd0b3b689ae972cb0",
+    "top_score": 0.6423712968826294,
+    "retrieved_pages": [
+      11,
+      311,
+      309,
+      17,
+      311
+    ],
+    "gold_pages": [
+      11
+    ],
+    "excerpts": 5
+  },
+  {
+    "id": "AC-18",
+    "mode": "image",
+    "request_sha256": "11b842fee00ae1b7ae9272300e8332685547b0ddf0e2f855dcad33d5afa19053",
+    "accepted": "",
+    "pages": "[]",
+    "evidence_ids": "[]",
+    "search_ms": 0,
+    "history_turns": 0,
+    "screenshot_sha256": "a1dc58b681fef90f6a2ec08fd98f9566e3dd76752d8b51ccd0b3b689ae972cb0",
+    "top_score": null,
+    "retrieved_pages": [],
+    "gold_pages": [],
+    "excerpts": 0
+  },
+  {
+    "id": "AC-18",
+    "mode": "retrieval",
+    "request_sha256": "0bfa159aee8a5090048e707b458ba3b8d6541cf6e8f715322480df5195b5790d",
+    "accepted": true,
+    "pages": "[11, 309, 310, 70, 458]",
+    "evidence_ids": "[\"6e7a988877d44033b0a61f2fc0160494:42\", \"6e7a988877d44033b0a61f2fc0160494:875\", \"6e7a988877d44033b0a61f2fc0160494:876\", \"6e7a988877d44033b0a61f2fc0160494:207\", \"6e7a988877d44033b0a61f2fc0160494:1312\"]",
+    "search_ms": 30.048,
+    "history_turns": 0,
+    "screenshot_sha256": "a1dc58b681fef90f6a2ec08fd98f9566e3dd76752d8b51ccd0b3b689ae972cb0",
+    "top_score": 0.4802302420139313,
+    "retrieved_pages": [
+      11,
+      309,
+      310,
+      70,
+      458
+    ],
+    "gold_pages": [],
+    "excerpts": 5
+  },
+  {
+    "id": "SEMI-13",
+    "mode": "image",
+    "request_sha256": "d083787aa4c8f57ab236da6cdaeb45c75135da664665542af27cc4b81d48ea20",
+    "accepted": "",
+    "pages": "[]",
+    "evidence_ids": "[]",
+    "search_ms": 0,
+    "history_turns": 0,
+    "screenshot_sha256": "8b0f8ccb7762fbc5c7da94e64e9ebc87c070ce39992a87222ee70b4ac23a806e",
+    "top_score": null,
+    "retrieved_pages": [],
+    "gold_pages": [
+      13,
+      15
+    ],
+    "excerpts": 0
+  },
+  {
+    "id": "SEMI-13",
+    "mode": "retrieval",
+    "request_sha256": "0fb9aa3a306aa7efd8d110391123b71c7272e905a5aecfaffb4980fa3047bf4b",
+    "accepted": true,
+    "pages": "[14, 13, 14, 12, 15]",
+    "evidence_ids": "[\"29d787c968b8443eafeeafa88404ce61:56\", \"29d787c968b8443eafeeafa88404ce61:55\", \"29d787c968b8443eafeeafa88404ce61:57\", \"29d787c968b8443eafeeafa88404ce61:53\", \"29d787c968b8443eafeeafa88404ce61:60\"]",
+    "search_ms": 27.394,
+    "history_turns": 0,
+    "screenshot_sha256": "8b0f8ccb7762fbc5c7da94e64e9ebc87c070ce39992a87222ee70b4ac23a806e",
+    "top_score": 0.618492841720581,
+    "retrieved_pages": [
+      14,
+      13,
+      14,
+      12,
+      15
+    ],
+    "gold_pages": [
+      13,
+      15
+    ],
+    "excerpts": 5
+  }
+]
